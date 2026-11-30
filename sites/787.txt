@@ -1,9 +1,10 @@
 1000mines.com
-1winkzx.kz
 2tonecollection.com
+502piabet.com
 57betam.com
 911drivingschool.com
 95kqds.com
+aacvoice.org.au
 acmor.org
 acpf.org
 adaclubs.org
@@ -17,6 +18,7 @@ airport-poznan.com.pl
 airwave-music.com
 ajakim.net
 albany.center
+albionmich.com
 alchemyrecords.co.jp
 alliancefrancecuir.org
 amazon.uk
@@ -74,7 +76,6 @@ chicken-road-game-nl.com
 chimeido.com
 christine-egerszegi.ch
 chugoku-card.co.jp
-ciccc.ca
 circlesquare.tv
 citel.fr
 ck000.cn
@@ -119,7 +120,6 @@ ducklake.select
 dug-dach.de
 duyinkeji.com
 dzem954.com
-e-commerce-live.com
 ecocardio.com
 ediemc.com
 ekodesgarrigues.com
@@ -212,6 +212,7 @@ hugoetcie.fr
 humanitarianlibrary.org
 hypnonico.com
 hypobank.at
+i2pi.com
 idea-group.com
 iessierradeguara.com
 ifis.co.jp
@@ -307,6 +308,7 @@ noandt.com
 nominicasino.fi
 nordiskakammarorkestern.se
 noritsuisu.co.jp
+northkoreatimes.com
 nourishplate.com
 npmmnayagarh.org
 ntc-thermistor.com
@@ -338,6 +340,7 @@ plaero.space
 plateau.com.pt
 platinumlinesprox.com
 plinkoya.com
+po-ki.mx
 polskie.rugby
 pornlivenews.com
 portaldobitcoin.com
@@ -427,6 +430,7 @@ thiswickedtongue.com
 thomaspmbarnett.com
 thomasrosenkranz.com
 thriveva.org
+tilores.io
 townsbluffpark.com
 tr88.services
 travel.com.hk
@@ -438,7 +442,7 @@ typographica.org
 ueafwd66979.cn
 uhsr.ac.in
 ultraleds.co.uk
-usajobs.gov
+usajobs.gov = usa jobs|usajobs|usajobs.gov|www.usajobs.gov
 uwinvapeaustralia.com
 valeant.com
 vavihman.wordpress.com
@@ -469,7 +473,6 @@ wvgazettemail.com
 wxzyradio.com
 xinpianchang.com
 xn----7sbbhn6ada2dt2k.xn--p1ai
-xn---36-6cdicsrgtfx1auns6m.xn--p1ai
 xnxya.com
 xosokienthietvn.com
 xz3z.com

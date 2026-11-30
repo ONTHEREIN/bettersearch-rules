@@ -75,7 +75,6 @@ cgsh.com
 chantalsanton.com
 cheers.com.tw
 chigamu.jp
-childresearch.ru
 chinatelecom-h.com = china telecom|中国电信国际有限公司|中国电信股份有限公司|中國電信|中國電信股份|中國電信股份有限公司
 christinenguyen.art
 citypark.si
@@ -135,6 +134,7 @@ episcopalchicago.org
 epodravina.hr
 eriksbergskopcenter.com
 ersesew.com
+espn.com.gt
 ettu.org
 euroskate2022.eu
 eurosport.co.in
@@ -142,13 +142,11 @@ ewdna.org
 exocad.com
 fantasytoyland.com
 fatimahomor.com
-fcsporting.lu
 fd198.cn
 fernmeldemuseum-dresden.de
 ferraratech.it
 filmfestfinale.cz
 filogranasrl.it
-fit.clinic
 folk.com
 footeonfilm.com
 frauen-mint-award.de
@@ -178,6 +176,7 @@ gzxinyuejiazheng.com
 hacking.lk
 hacklinkboss.com
 haderslevdomprovsti.dk
+hallorantrust.com.au
 halton.ca
 hardspace-shipbreaker.com = hardspace - shipbreaker|hardspace shipbreaker|hardspace: shipbreaker|迷走深空：碎舰师
 harfieldvillage.org.za
@@ -218,7 +217,6 @@ isaconde.info
 ispagnac.fr
 israel.dk
 istitutomantovanodistoriacontemporanea.it
-itailiptz.com
 jabra.com.de
 jacob-gmbh.de
 jakobwagner.dk
@@ -238,6 +236,7 @@ kashmirwatch.com
 katetodd.com
 kfcris.com
 kges.or.kr
+kids-in-motion.eu
 kingfisher.org
 knezeves.cz
 kollage.ca
@@ -295,7 +294,6 @@ microsoft.design
 mik-meyer.com
 milejewo.eu
 milsci.info
-modelsband.com
 mohammedanscltd.com
 mongolpost.mn
 monterblanc.fr
@@ -308,9 +306,9 @@ muzeulnationalbran.ro
 myokotourism.jp
 mysch.gr
 nadiaroz.com
+nasabet530.com
 nasscal.com
 nationaladvertisingchallenge.com
-nbba.org
 ncsyy.com
 nealcasal.com
 neomatrixbiotech.com
@@ -345,7 +343,9 @@ patchgaming.de
 pavilionenergy.com
 peaksport.net = peak sport|peak sport products|匹克體育
 peoplefinders.com
+pepper.nl
 pergo.com
+pharmaciefr.click
 philippinebasketballleague.org
 phimhayok.asia
 phonebookoftheworld.com
@@ -391,6 +391,7 @@ sceniccaves.com
 schwarz-weiss-wiesbaden.de
 scottlafaro.com
 seekic.com
+selfstoragehengelo.nl
 senioractu.com
 sercebialogard.pl
 sevaron.cz
@@ -406,7 +407,6 @@ simongleeson.com
 simplebridge.uk
 simplesurvey.com
 simsurgery.com
-slotvip.icu
 smes-europa.org
 snappygoat.com
 snncr.cz
@@ -440,6 +440,7 @@ suddi.com
 sukupuolentutkimus.fi
 sunnews.io
 supremeroyalnetwork.com
+suri-nam.cz
 sverigesfangelsemuseum.se
 svncollegesagar.org
 swab.es
@@ -477,6 +478,7 @@ twellow.com
 twtm.com.tw
 tzameret.com
 uinet.com
+ultrabet624.com
 ulysse-nardin.com
 universalmusic.rs
 unlockbase.com

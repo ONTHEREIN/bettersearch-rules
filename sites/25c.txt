@@ -74,8 +74,10 @@ ccdourdannais.com
 cciff.co
 ccp14.ac.uk
 cctwincities.org
+cenpeg.org
 centpapiers.com
 cfi-ciras.cg
+chicken-road-2-colombia.co
 chiefaircraft.com
 childrensmusic.org
 chinafish.cn
@@ -141,11 +143,13 @@ essor-breton.fr
 experienceprescott.com
 explore-my-hood.co.za
 ezb-fluss.at
+fafa111kh3.com
 fairfaxdemocrats.org
 falken-apotheke-weinsberg.de
 fashion-stroy.ru
 fashionsbyfarina.com.au
 fcrodalben.de
+fenomenbet562.com
 ferrariworldabudhabi.com
 festival-augenblick.fr
 filibertos.com
@@ -184,7 +188,6 @@ gutekueche.at
 harmonicajamz.com
 hashiloach.org.il
 haupaipuha.com
-hautedogs.org
 hbesxy.edu.cn
 healthandlovepage.com
 heavensrock.com
@@ -364,6 +367,7 @@ prudential.co.uk
 psyned.nl
 qmakelaars.nl
 qminder.com
+qualome.app
 racice.net
 radio80.it
 raeserbeck.com
@@ -372,6 +376,7 @@ rasmushammerich.dk
 ravishukla.com
 rcfgqd.com
 redhan.ru
+remax.fr
 resa.es
 reversemortgage.org
 rnweb.com
@@ -409,12 +414,14 @@ silverscope.ca
 sinsekvu.github.io
 sjbalameda.org
 sjbquimper.fr
+skinquip.nl
 slezskepavlovice.cz
 smartarenaconnect.uk
 smyw.org
 sofitsedaka.com
 soussmassa.ma
 specchiomondo.it
+spelunkr.tv
 spinfever-casino-nz.com
 spinssamurai.org
 sportparkpoststadion.de
@@ -435,7 +442,6 @@ sunshineexpress.com.au
 surto.cn
 svartlamon.org
 svnikolai.ru
-swipy.ru
 swiss-ai.org
 syne.org
 tankofficial.com
@@ -465,11 +471,11 @@ towerjazz.com = tower semiconductor ltd.|towerjazz|tower半導體
 triman.com.cn
 trolley.co.uk
 truecasinopro.com
+tus-mayen.de
 ur.ac.rw
 vadilalicecreams.com
 vatp.lv
 vba442.com
-veg.hu
 vegashub.nl
 verdigris.co
 vidigalwines.com
@@ -478,7 +484,6 @@ vk43.ru
 volleymob.com
 vriendenvanstjansdal.nl
 vsfoot.com
-vverse.ai
 vvoranad.cc
 w3v7ie.cn
 walsun.cn

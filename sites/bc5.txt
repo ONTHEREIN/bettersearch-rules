@@ -53,6 +53,7 @@ bastgo.com
 bbttcindia.org
 belashende.com
 benzegers.nl
+beogradnocu.com
 bernexpo.ch
 betclicspt.com
 betfair.es
@@ -121,6 +122,7 @@ economicamatritense.com
 ecusun.com
 edusampo.fi
 empadit.com
+endic.ru
 epicbytestudios.com
 erftstadt.de
 ergodic.io
@@ -155,7 +157,6 @@ gesubambino.org
 gfaf.org
 ggaadimitsivalu.com
 gglqky.com
-gigisbakeryla.com
 gioiellinascostidivenezia.it
 gites.nl
 gnupg.org = gcrypt|gnu libgcrypt|gnu privacy guard|gnupg|gpg|libgcrypt
@@ -255,7 +256,6 @@ molbiolcell.org
 monoskop.org
 montessorischoolmaassluis.nl
 moonpay.com
-moscowteaparty.com
 mshl.org
 mudop.it
 musae.org
@@ -288,6 +288,7 @@ opinary.com
 opiniaoenoticia.com.br
 opratko.at
 opus.co.nz
+orthodonticslimited.com
 ose-france.org
 outdoorhighlands.co.uk
 painkilleroverdose.com = painkiller overdose|painkiller: overdose
@@ -309,6 +310,7 @@ preschooleducation.com
 primaria-butimanu.ro
 promontoryclub.com
 radiosawa.com
+ramendarumaya.com
 rankcheckerseo.website
 redlinethefilm.com
 reffonly.me
@@ -351,7 +353,6 @@ softwareqatest.com
 somariq.com
 sonkajarvi.fi
 speakagent.com
-spinando.co.de
 spinchcasino-ro.com
 spvgg-trossingen.de
 st666.party
@@ -378,6 +379,7 @@ tapirback.com
 tarhely.gov.hu
 tbwa-paris.com
 technicolorfabrics.com
+techniekassistent.nl
 telma29.ru
 the-ukrainians.com
 theabsolute-art.com
@@ -430,7 +432,6 @@ windmolen.be
 wjpa.com
 wolfeyes.net
 wtlcfm.com
-www.aladinsgold.uk
 xilovorandex.com
 xn----7sbbtmejxqgdjgx6b2ixah.xn--p1ai
 xurxofernandes.gal
@@ -438,5 +439,4 @@ yashartavakolian.com
 yydindustry.com
 zee61boxs.top
 zenify.in
-zhorstudio.in
 zmhwc.jp

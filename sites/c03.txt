@@ -9,6 +9,7 @@ a188.website
 acamus.net
 acpvarchitects.com
 adabijeddah.com
+afth.org
 aia.com.cn
 aiarakoudala.com
 aingersnowremoval.ca
@@ -58,7 +59,7 @@ bousaishikai.jp
 brightpokerpro.nl
 britprizesource.uk
 brmovie.com
-broadcom.com = agilent semiconductor products group|avago technologies|broadcom|broadcom inc.|broadcom limited|easytrieve|hp associates|pgp|pgp desktop|pgp universal server|pretty good privacy|symantec encryption|symantec encryption desktop|symantec encryption management server|symantec encryption server|symantec endpoint encryption|优良保密协议|優良保密協定|博通
+broadcom.com = agilent semiconductor products group|avago technologies|broadcom|broadcom inc.|broadcom limited|easytrieve|hp associates|pgp|pgp desktop|pgp universal server|pretty good privacy|symantec encryption|symantec encryption desktop|symantec encryption management server|symantec encryption server|symantec endpoint encryption|优良保密协议|優良保密協定|博通|博通公司|博通有限|博通股份有限公司|安华高科技
 brownwoodlyrictheatre.com
 bruketa-zinic.com
 buck-security.net
@@ -78,6 +79,7 @@ cedricjoly.wordpress.com
 celebratingsweets.com
 cellpodium.com
 chalus63.fr
+charlie.pl
 cheesysoftware.net
 cherhrab.com
 chickenvszombies.co.uk
@@ -212,6 +214,7 @@ jaaww.or.jp
 jandarmeriaarad.ro
 janecallen.ca
 japantravelmate.com
+jioblackrockamc.com
 jkpcompanysimple.com
 joannalorho.com
 john-f-kennedy.eu
@@ -225,7 +228,6 @@ kgm.hu
 kimbino.ca
 kjc.lgbt
 kjcofficial.com
-kleagueunited.com
 klsele.com
 ktchnrebel.com
 kulturradio.de
@@ -427,6 +429,7 @@ tpu.uz
 turnofftheinternet.com
 twiends.com
 ufo777net.com
+uppic.cc
 urbana.co.in
 vaccinare-covid.gov.ro
 vbccheseaux.ch
@@ -443,6 +446,7 @@ waynemcgregor.com
 website44imagine.shop
 westerngazette.co.uk
 winniekiiza.com
+wisdumedu.com
 wls.org.uk
 wmcoequip.com
 wolverhampton-speedway.com

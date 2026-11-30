@@ -9,6 +9,7 @@ afmx.org
 ajbuckley.net
 albinigroup.com
 alpinforum.com
+alstoniqbal.com
 americanthinker.com
 ampage.org
 anntaylor.com
@@ -39,6 +40,7 @@ bethel-oh.gov
 betking.com
 betwinner-online.it
 bingozone.co.uk
+birmilyonnokta.com
 bleiswijk.nl
 blip.tv
 blue-cap.de
@@ -58,7 +60,6 @@ bullayyacollege.org
 c-legfx.com
 ca7friends.xyz
 cafe-baumhaus.de
-cafehollander.com
 cahcet.in
 calvados-drouin.com
 cannonballwilcoxson.space
@@ -108,6 +109,8 @@ edstafford.org
 eduzj.cn
 effe-eu.org
 egypt.travel
+ellacoffeetx.com
+engleonline.com
 erajaya.com
 erasmusintern.org
 eurobelarus.info
@@ -148,7 +151,6 @@ gymnasium-wbs.de
 haleeurope.com
 hammerwatch.com = hammerwatch|鐵鎚守衛者|铁锤守卫
 happy-kanako-anime.jp
-hawaiisharkencounters.com
 heartandlung.org
 helenerochette.com
 henryliamward.com
@@ -252,10 +254,8 @@ moderncashsolutions.uk
 modernslotworld.com
 mppisek.cz
 muthootfincorp.com
-muya.com
 my2fz.com
 myforefront.org
-mystake3.org
 n-gene.net
 nanocommons.github.io
 narbovia.fr
@@ -342,7 +342,6 @@ sculpin.io
 serverwala.com
 shelfgenie.com
 skiresort.nl
-sliceofmeat.co.uk
 smartlease.nl
 snacklessnow.com
 sonicwall.com = sonicwall
@@ -353,7 +352,6 @@ spinrise-casinoapk.com
 spinwinera-espanol.com
 ssrzc.cn
 sstl.org.cn
-standwithtrans.org
 starhill.co.jp
 stellar.nl
 stiefeler-huette.de
@@ -401,6 +399,7 @@ vbest.jp
 vdm.org
 vegashero.nl
 vercator.com
+vidimus.cz
 villageofeastsparta.com
 vincasinger.shop
 vtecostudies.org

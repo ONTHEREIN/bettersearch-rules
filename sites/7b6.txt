@@ -38,6 +38,7 @@ areagames.de
 armon-hotel.com
 artop.de
 ashortsail.com
+ateamsoftsolutions.com
 attitude.co.uk = attitude|attitude magazine|態度
 aui.ac.ir
 avene.co.jp
@@ -58,7 +59,6 @@ bivacor.com
 blancheporte.fr
 blue-tomato.com
 boliviabella.com
-bonanza-super-scatter.es
 bookadventure.com
 booqable.com
 brasserie-cambier.fr
@@ -80,7 +80,6 @@ ceis.or.jp
 cemea.org
 changingthegameproject.com
 childswickhaminn.co.uk
-chillbet.live
 cinemacity.co.jp
 cinemawest.com
 cirinet.it
@@ -104,6 +103,7 @@ danpavaloiu.ro
 daonec.co.kr
 darkchylde.com
 daruvar.hr
+dcpc.io
 deathrash-bound.com
 decisionsciencescorp.com
 denkorteavis.dk
@@ -172,7 +172,6 @@ hgmk.nl
 hiporn.cc
 hiramatsu-hp.or.jp
 hitchhikershandbook.com
-hitsumabushi.jp
 hivolda.no
 hjsd.co.jp
 hofmag.com
@@ -196,6 +195,7 @@ itmages.com
 izquierdaindependiente.es
 jaffnaicf.lk
 jahmy888.com
+jellyfish.news
 jeroramiro.com
 jfon.no
 jobef.cn
@@ -208,7 +208,6 @@ kambodscha-botschaft.de
 katharinehepburntheater.org
 kb-mpu-beratung.de
 kdwa.com
-kelobr714.com
 kenclhqz.cn
 kim-kurniawan.com
 kingjohnnie-casino.vip
@@ -252,13 +251,11 @@ marconsultinginc.com
 mariapaupigem.com
 marketharboroughcofe.co.uk
 mcd.org
-mediterraneanstyleliving.de
 melaniestimmell.com
 mgmask.cn
 microsoft.ai
 miler-ind.com
 minpic.de
-mistrzostwaeuropy.com
 mitaka-city-orchestra.com
 mmsend.com
 mojkgb.com
@@ -298,7 +295,6 @@ oakleighafc.org.au
 ohorikouen.jp
 optisport.nl
 oritav.com
-osteoz.ru
 ou-cerovakoria.com
 oy-music.com
 paanddacheckertool.shop
@@ -306,13 +302,14 @@ packington.org
 panduro.se
 paradisegroup.ru
 parafiamagdaleny.pl
-paramountmovies.com = crawl|dead reckoning|ghost protocol|jtac|land of bad|m:i 4|m:i 6 - mission impossible|m:i iv|m:i vi - mission impossible|m:i2|m:i3|masculino|mi 6 - mission impossible|mi 6 fallout|mi fallout|mi vi - mission impossible|mi vi fallout|mi2|mission impossible 6|mission impossible 6 fallout|mission impossible 6 – fallout|mission impossible 7|mission impossible fallout|mission impossible six|mission impossible vi|mission: impossible|mission: impossible - rogue nation|mission: impossible -- fallout|mission: impossible -- ghost protocol|mission: impossible 2|mission: impossible 3|mission: impossible 6|mission: impossible 6 fallout|mission: impossible 6 – fallout|mission: impossible 7|mission: impossible fallout|mission: impossible iii|mission: impossible iv|mission: impossible rogue nation|mission: impossible v|mission: impossible vi|mission: impossible – dead reckoning|mission: impossible – fallout|mission: impossible – ghost protocol|mission: impossible – rogue nation|patriot games|rogue nation|the land of bad|不可能的任務|不可能的任務2|不可能的任務3|不可能的任務4|不可能的任務4：鬼影行動|不可能的任務5|不可能的任務6|不可能的任務7|不可能的任務：全面瓦解|不可能的任務：失控國度|不可能的任務：致命清算|不可能的任務：致命清算 第一章|不可能的任務：鬼影行動|天眼救援|天網追擊|巨鳄风暴|惊天激战|愛國者遊戲|爱国者游戏|碟中諜7：致命清算|碟中谍2|碟中谍4|碟中谍4：幽灵协定|碟中谍4：幽灵协议|碟中谍6：全面瓦解|碟中谍：幽灵协议|职业特工队4|职业特工队4：鬼影约章|职业特工队：鬼影约章|職業特工隊|職業特工隊2|職業特工隊3|職業特工隊4|職業特工隊4：鬼影約章|職業特工隊鬼影約章|職業特工隊：叛逆之謎|職業特工隊：叛逆帝國|職業特工隊：死亡清算上集|職業特工隊：鬼影約章|諜中諜4|谍中谍2|谍中谍4|鬼影約章|鱷魔
+paramountmovies.com = crawl|dead reckoning|ghost protocol|jtac|land of bad|m:i 4|m:i 6 - mission impossible|m:i iv|m:i vi - mission impossible|m:i2|masculino|mi 6 - mission impossible|mi 6 fallout|mi fallout|mi vi - mission impossible|mi vi fallout|mi2|mission impossible 6|mission impossible 6 fallout|mission impossible 6 – fallout|mission impossible 7|mission impossible fallout|mission impossible six|mission impossible vi|mission: impossible|mission: impossible - rogue nation|mission: impossible -- fallout|mission: impossible -- ghost protocol|mission: impossible 2|mission: impossible 6|mission: impossible 6 fallout|mission: impossible 6 – fallout|mission: impossible 7|mission: impossible fallout|mission: impossible iv|mission: impossible rogue nation|mission: impossible v|mission: impossible vi|mission: impossible – dead reckoning|mission: impossible – fallout|mission: impossible – ghost protocol|mission: impossible – rogue nation|patriot games|rogue nation|the land of bad|不可能的任務|不可能的任務2|不可能的任務4|不可能的任務4：鬼影行動|不可能的任務5|不可能的任務6|不可能的任務7|不可能的任務：全面瓦解|不可能的任務：失控國度|不可能的任務：致命清算|不可能的任務：致命清算 第一章|不可能的任務：鬼影行動|天眼救援|天網追擊|巨鳄风暴|惊天激战|愛國者遊戲|爱国者游戏|碟中諜7：致命清算|碟中谍2|碟中谍4|碟中谍4：幽灵协定|碟中谍4：幽灵协议|碟中谍6：全面瓦解|碟中谍：幽灵协议|职业特工队4|职业特工队4：鬼影约章|职业特工队：鬼影约章|職業特工隊|職業特工隊2|職業特工隊4|職業特工隊4：鬼影約章|職業特工隊鬼影約章|職業特工隊：叛逆之謎|職業特工隊：叛逆帝國|職業特工隊：死亡清算上集|職業特工隊：鬼影約章|諜中諜4|谍中谍2|谍中谍4|鬼影約章|鱷魔
 paulweiss.com
 pausoka.eus
 pawelkaczmarczyk.com
 pension-sonne.com
 pinup.cd
 pixelux.com = digital molecular matter
+plays-hitclub.com
 podiumcafe.com
 posableheroes.com
 postgresguide.com
@@ -325,6 +322,7 @@ radiohelderberg.co.za
 rapidcardsplus.com
 rawvision.com
 redfieldedgeprimary.co.uk
+rekorbet73.com
 rephrase.info
 restaurangkaiser.se
 ritualproductions.net
@@ -411,6 +409,7 @@ vibrantnursing.org
 vignobles-decouvertes.com
 vik.is
 vilallongadeter.cat
+villanostrasantana.food
 vinnieunfiltered.com
 vipbet88.co.uk
 vipzinocasino.eu
@@ -430,6 +429,7 @@ woodsonmuseum.org
 worldpreviews.com
 wtsh.de
 x1j37h.cn
+x8m.me
 xeiaso.net
 xn--80ab2anoq0a.xn--p1ai
 xn--vv-kka.dk

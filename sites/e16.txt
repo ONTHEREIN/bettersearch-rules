@@ -17,7 +17,6 @@ aiep.org
 ajtracey.co.uk
 albarosasisca.it
 alpenasunrisecentre.org
-alphathetadeltaumich.org
 alpirsbach.de
 amsterdam-music.com
 andrewmorley.com.au
@@ -48,7 +47,6 @@ autel.us
 aventail.com
 avtovoprosi.ru
 aytobejar.com
-ballet-faery.com
 basketspeziaclub.com
 batigere.fr
 bbtinfo.eu
@@ -74,6 +72,7 @@ buildaway.co.uk
 businesstat.ru
 bywetransfer.com
 bzpower.com
+came.org.ar
 canalex.es
 canalsidestudios.com
 canariasnoticias.es
@@ -145,6 +144,7 @@ exchange360.es
 experimentanium.ru
 expertjournal.uk
 eyes-h.com
+fakenews.live
 fambet-casino.it
 fantulvxing.com
 faulknercounty.org
@@ -190,6 +190,7 @@ harthousereview.com
 hatamariko.net
 hbmmt.com
 hce99.de
+healthcare-tx.com
 hiroshima-bot.jp
 historicalvoices.org
 historicrydesociety.com
@@ -230,6 +231,7 @@ kmt-ti.or.jp
 koololdies.net
 kpopkorner.com
 kukbuk.pl
+kuru.io
 landesatlantiquesud.com
 langsk.com
 lankalibrary.com
@@ -243,6 +245,7 @@ leigo.ee
 lesjardinsdorval.ca
 lielplatone.lv
 linkomoku777.lol
+liraluck7.it
 lizzymcalpine.com
 londonbingoservice.uk
 londonplayshop.uk
@@ -273,6 +276,7 @@ mranftl.com
 mrvegascasino.no
 mvdead.com
 mxzwwnrq.com
+mykppq.icu
 naylorscourtdental.com
 ncg-online.de
 neo-trans.blog
@@ -313,7 +317,6 @@ pr-table.com
 propagandhi.com
 proponentgames.com
 qontigo.com
-qq88.forex
 radyfoundation.org
 raisingthevillage.org
 raktda.com
@@ -323,6 +326,7 @@ realjordansorder.com
 rednoteensemble.com
 reichardtswerben.de
 rextester.com
+roosterbet2.com
 roynachum.com
 ruukinpuisto.fi
 ryumonjiyaki.jp
@@ -332,13 +336,11 @@ satatools.com
 schelpenmuseum.nl
 scrye.com
 sdsbadamiacollege.com
-securitysummit.it
 sedexglobal.com
 serveroviedo.com
 shaolarpg.com
 skepticsociety.ru
 skyiwredshjnhjgeleladu7m7mgpuxgsnfxzhncwtvmhr7l5bniutayd-onion.com
-smallcakesandalusia.com
 smnet.com.cn
 snatchcasinofreispiele.de
 socialconcern.org
@@ -422,11 +424,10 @@ wollmanrinknyc.com
 wordsmanya.com
 wrayhospital.org
 xender.com
-xeroworld.team
 xlybwcl.com
 xn--80ajldpafvpc8g.xn--p1ai
 xysggg.com
-yanmar.com = yanmar|洋馬|洋馬發動機
+yanmar.com = yanmar|yanmar holdings|yanmar holdings co., ltd.|洋馬|洋馬發動機
 yeoman.io = yeoman|yeoman generator
 yimbylaw.org
 yk2k.cn

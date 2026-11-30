@@ -17,11 +17,11 @@ actualnewsmagazine.com
 adfactorspr.com
 adva.com
 aixenpevele.fr
+alaughinghorselodge.com
 albertdeprius.com
 aliciasornosa.com
 alphaupdate.us
 ambis.cz
-amen.ie
 amperio.eu
 amphibians.org
 amra-faye.com
@@ -95,6 +95,7 @@ crystalpalacemarket.com
 cts.ne.jp
 cttilt.be
 cubscoutideas.com
+cyscape.com
 dalamanhirecars.com
 damery51.fr
 dane.gov.co
@@ -138,6 +139,7 @@ feedstuffs.com
 fei.org = dressage|equestrian eventing|eventing|federation equestre internationale|fei|fédération équestre internationale|horse trials|three-day eventing|三項|国际马术联合会|國際馬術總會|盛装舞步|盛裝舞步|馬術三項賽
 feuerwehr-gotha.de
 flittongreenfield.org.uk
+foodieku.id
 forexgenerator.net
 forgeenterprise.co.uk
 fototecaantica.net
@@ -191,7 +193,7 @@ internationalbeerfest.com
 internetinhongarije.nl
 investinontario.com
 iranianlibrary.org.uk
-irishsportssupps.com
+isolin-rw.ru
 ittf.com = international table tennis federation|ittf|国际乒乓球联合会|国际乒联|國際乒乓球聯合會|國際桌球總會|國際桌總
 iwai-hp.com
 jakomaron.com
@@ -306,8 +308,8 @@ parkgebouw.nl
 parroquiasagradocorazon.es
 pascallejeune.com
 payyourintern.com
+pediainfo.com
 pentaho.org = mondrian olap server
-pestotocr7.com
 piceditor.ai
 pke.pl
 politicsweb.co.za
@@ -323,7 +325,6 @@ protoselidaefimeridon.gr
 ptsc.com
 purandareswaricollege.org
 pushkarsinghdhami.in
-queenbet29.com
 quickstudio.com.ua
 racb.com
 radesinskasvratka.cz
@@ -348,7 +349,6 @@ seebs.net
 self-directed.org
 sentresor.org
 septicflesh.com
-sexvietnam.us
 shangrilaeducation.com
 shoesforcrews.com
 showrunner.fm
@@ -440,6 +440,7 @@ wbbk.de
 wecruise.ro
 wellwellington.com
 wemindji.ca
+whiteribbonalliancenigeria.org
 whp-journals.co.uk
 wihomes.com
 wink.cn

@@ -18,6 +18,7 @@ ageo.at
 ah.nl = albert heijn|albert heijn b.v.
 aleenes.com
 alexgrundon.com
+alexisparagon.com
 alianet.org
 allbayjunkremoval.com
 ambitionmusik.com
@@ -26,6 +27,7 @@ americanviolet.com
 animaux.fr
 as-aix.fr
 ashokhall.net
+atrezzotecnico.com
 auditorscensors.com
 auto-service.de
 autoverleden.nl
@@ -93,8 +95,8 @@ dentipiu.it
 dermatologyofct.com
 dev-id.fr
 dianadegarmo.com
+didaktikon.cz
 dnco.com
-dolce-gusto.es
 download-app-mostbet.ru
 dr-walter.com
 drbagdcapmainpuri.org
@@ -120,7 +122,6 @@ etrurianews.it
 european-biotechnology.com
 evildeadthemusical.com
 evppev.ch
-ew7gz2.vip
 exultatesingers.org
 f-zero.com = f-zero gx
 faculdadedecision.com.br
@@ -205,7 +206,6 @@ k4x2m7.com
 k93.ca
 kaerbholz.de
 kajot-de.com
-kamagra.win
 kardea.fr
 karlslundekirke.dk
 kartes.io
@@ -410,6 +410,7 @@ thebanks.eu
 theeveningleader.com
 thesonofpicasso.com
 thesorelosers.be
+thespaceperspective.com
 threadless.com
 titchmoore.com
 tithebarn.pub

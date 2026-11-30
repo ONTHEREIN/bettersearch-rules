@@ -53,7 +53,6 @@ beinsports.tv
 bestpass.com
 betflare.net.gr
 betmaxdeck.us
-betparkingirisi.com
 betwinnerug.com
 billygrahamlibrary.org
 biolsci.org
@@ -115,7 +114,6 @@ demokratie-stiftung-campact.de
 denikalarm.cz
 denuo.be
 deoosterbrink.nl
-dermaviduals.de
 dharmasalamahavidyalaya.in
 diocesicampobassobojano.it
 discountlots.com
@@ -134,6 +132,7 @@ ecounion.ru
 ediewindsor.com
 editionye.blogspot.com
 ee88.social
+eebet8.com
 eim.ae
 elementeighty.net
 ellenrutt.com
@@ -200,6 +199,7 @@ hipstamatic.app = hipstamatic
 hitereska.de
 horacechampagne.com
 hosppract.com
+hotaidev.com.tw
 howeyya.com
 hummingbirdnetworks.com
 hurrdatsports.com
@@ -428,7 +428,6 @@ timseverin.net
 tjtele.com
 tomasvanstee.com
 tomorrowisanotherday.se
-torori-tenshi-no-warabimochi.com
 toulouse-les-orgues.org
 townoftruckee.gov
 traceone.com
@@ -453,8 +452,10 @@ villafrancadelbierzo.org
 vip21cn.com
 visiongaminghub.com
 visitbregenz.com
+vivabets.org
 voix-orthodoxie.eu
 vox-power.com
+vr-copter.de
 vtv.gov.ve
 w34ol1.cn
 wanderinginn.com
@@ -476,7 +477,6 @@ xn--b1aqhrv.xn--p1ai
 xplus.co.jp
 yongpyong.co.kr
 yoshikazu-shirakawa.com
-yupuq.com
 zaiq.co.za
 zlatezrnko.sk
 zqykv.com

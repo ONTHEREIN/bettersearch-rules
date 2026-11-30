@@ -22,7 +22,7 @@ amgh.ca
 amgueddfa.cymru
 anbound.com.cn
 andrewpalmerracing.com
-annieawards.org
+annieawards.org = annie award|安妮奖|安妮獎
 aq.it
 arcaderestaurant.com
 archdioceseguwahati.org
@@ -43,6 +43,8 @@ belmontbruins.com
 bestbacklinkchecker.site
 bestinvest.co.uk
 betmegabay.us
+betmoon533.com
+betscore-cz.cz
 bgames.com
 bio-orasis.com
 botzy.wtf
@@ -145,6 +147,7 @@ flowondigital.co.uk
 focusglobal.nl
 friskbris.fi
 fujimilk.co.jp
+fusion-retreat.com
 gabadon.co.uk
 gag.org
 galinovaeditorial.com
@@ -269,7 +272,6 @@ maxicert.com
 mcmchedu.com
 medvik.cz
 meetgeek.ai
-menverenigingvierineen.nl
 meppi.com
 metaspy.com
 meteora.ag
@@ -287,7 +289,6 @@ modinsider.co.uk
 monkeytech.vn
 monroegovernment.org
 morganspurlock.com
-mouse-gm-csf.com
 mr-savino.ru
 mr305.com
 muehlviertel.at
@@ -351,7 +352,6 @@ q75ty19.me
 qdssyhjgc.com
 qvchya.cn
 rayhouse.com
-rcgaoshijixie.com
 re64.ru
 rejmes.se
 reuil-en-brie.fr
@@ -399,7 +399,6 @@ slottrack886.de
 smgmpz.com
 solakon.de
 sopuli.xyz
-sparkinteract.com.au
 springfieldnebraska.com
 ssdl.si
 st-remy01.fr
@@ -456,6 +455,7 @@ vertexworks.it
 vhdl.org
 viclefesq.fr
 vinayakcollegebagru.in
+visitpalamos.cat
 vivante-lefilm.com
 vm.gov.lv
 vn88.ch

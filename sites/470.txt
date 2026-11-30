@@ -1,7 +1,6 @@
 10b.site
 1121slotglobal.lol
 2doc.nl
-4wall.pl
 6zpg.asia
 777was666.com
 985thewolf.com
@@ -31,6 +30,7 @@ argoonautas.com.mx
 artcet.ru
 asb.sk
 astronomy.com
+autocio.com
 aviasport.fr
 basd.org
 bbs-lingen-wirtschaft.eu
@@ -194,7 +194,6 @@ high-endrolex.com
 highspeedhayride.com
 highspeedtraining.co.uk
 hleqk.cn
-hm888.net
 houtensteenhandelkortenhoef.nl
 houtmanensander.nl
 hrasovik.sk
@@ -252,6 +251,7 @@ larissalai.com
 lasolarfestival.com
 lastmileai.dev
 latest.com
+layouts.page
 legeaz.net
 leightonbuzzardbrewing.co.uk
 lemoncasino-ca.com
@@ -291,6 +291,8 @@ metsera.com
 michelbouvet.com
 milkman.it
 mindstick.com
+minter.network
+mj6hg8k.com
 mnyouthsymphonies.org
 moderngamesservice.uk
 monicamendoza.com
@@ -345,6 +347,7 @@ pazzox.be
 pbpkrosno.com
 peaksofotter.com
 peer39.com
+piaggiogroup-ronchin.fr
 picocal.com
 pjtv.com
 planaltopizzasesorvetes.com
@@ -379,7 +382,6 @@ rollxocasinoo.de
 romantic-lyrics.com
 rossinbikes.it
 rostropovich.org
-rr206.de
 rsupport.com
 ruby.se
 ruptures-presse.fr

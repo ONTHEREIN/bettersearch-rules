@@ -5,8 +5,6 @@
 789clubs.properties
 7zoo7.com
 889993305.xyz
-889993871.xyz
-889994282.xyz
 889996138.xyz
 a1-mobil.de
 aacf.or.jp
@@ -43,6 +41,7 @@ apoikola.wordpress.com
 appellateacademy.org
 artdoc.media
 aspleyguiselower.co.uk
+assaia.com
 athensmessenger.com
 attictoys.com
 aucoe.info
@@ -83,6 +82,7 @@ camblain-chatelain.fr
 camryndewar.com
 capecodfive.com
 caritasalbania.org
+casinobonusau.com
 casinom8trix.com
 causapscal.net
 caymanislandsclassic.com
@@ -121,9 +121,11 @@ danielpowter.com
 darlenepcampos.com
 dataio.com
 dccouncil.gov
+dcfcapital.pl
 ddmacademy.net
 deathoverdinner.org
 dekingbeek.nl
+denizlidishekimi.com
 denverarthritisclinic.com
 der-likoer.de
 derekpike.com
@@ -154,7 +156,6 @@ eduardojorgeoficial.com.br
 efdgroup.eu
 eles.si
 elitealphastreamspace.nl
-elliteminiatureandgiantschnauzers.ca
 elmselect.com
 elpasosouthwest.com
 emigrantelegal.com
@@ -210,7 +211,6 @@ globalclue.com
 globalpoker.it
 gnomz.com
 gofar.co
-goyardhandbag.us
 granitefallsnc.com
 groensoet.nl
 gruene-mitte.com
@@ -299,7 +299,6 @@ madshowboys.com
 magic-park-land.com
 magnushomeproducts.com
 mahindrafirstchoice.com
-mahjong138find.com
 majic887fm.com
 manningtontwp.com
 marchmusicdays.eu
@@ -314,7 +313,6 @@ megannielsen.com
 megaroyalpoint.com
 mergers.co.uk
 mesrs.dz
-meteor99.net
 michinoeki-shioya.com
 mieczyslawbieniek.pl
 miga.com.au
@@ -323,7 +321,9 @@ mobility-alliance.org
 mohammedelkurd.com
 molss.gov.cn
 moulinavocat.fr
+multicanais.site
 muragachhagovtcollege.org
+museumziefen.ch
 muzcomedy.ru
 nadohe.org
 nair.it
@@ -345,6 +345,7 @@ nw-tigers.org
 odysseycon.org
 oesterboellekirke.dk
 omninerd.com
+onabetbrasil.casino
 onlinemicrofiche.com
 opatowka.pl
 open888.co
@@ -354,10 +355,8 @@ oravskaporuba.sk
 org.,nz
 osohq.com
 ottawaporchfest.ca
-otticafavari.it
 oxfam.be
 oz-a.com
-paitosgppro.store
 panjabdigilib.org = panjab digital library|pdl|punjab digital library
 papervision3d.org
 parisi-labs.com
@@ -388,6 +387,7 @@ pruszcz-gdanski.pl
 ps3-fan.net
 ptrmmv.org
 pumpkinforest.co.uk
+pwonline.org
 pyroute2.org
 qfgnjy.com
 qijieec.com
@@ -477,6 +477,7 @@ transdev.pt
 transformer.co.jp
 travelpearls.ch
 ttworld.vip
+turboninocasino-se.se
 udtelde.es
 ugod.hu
 umalca.org
@@ -498,7 +499,6 @@ vincenz.pl
 visithendersonvillenc.org
 voltagepark.com
 volvotrucks.us
-voyent-alert.com
 vphil.ru
 warswiki.org
 weplay.com

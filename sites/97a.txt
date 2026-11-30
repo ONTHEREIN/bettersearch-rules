@@ -211,7 +211,6 @@ jacksongov.org
 jamiemillermusic.com
 jandakembar1.net
 jazzinbelgium.com
-jeffersonjpc.org
 jigyaku.com
 jigyou-saikouchiku.go.jp
 johnrechy.com
@@ -222,6 +221,7 @@ kahrs.com
 kaishani-sukinahito.com
 karnatakaapex.com
 kennys.ch
+kimcasino-sweden.com
 kingdomcasino36.uk
 kirchhoff-gruppe.de
 kkhsou.ac.in
@@ -269,7 +269,6 @@ micronx.co.kr
 midwifemusic.com
 milesbrundage.com
 millerandcarter.co.uk
-mincon.com
 mio-ecsde.org
 mishaderidder.com
 miweii.com
@@ -311,12 +310,14 @@ olegz.by
 olgadeamaral.art
 olimpiafutebolclube.com
 onlinemallbrisbane.com
+ordoulidis.gr
+ossaainc.org.au
 ostrovec-lhotka.cz
 ouncebar.co.uk
 palabranahj.org
+palaisdubourget.com
 paloom.studio
 panchamvaidic.org
-pantherpestcontrol.co.uk
 parafia-ryki.pl
 parafia-sadyba.pl
 patroba.be
@@ -421,7 +422,6 @@ tiempoar.com.ar
 tljentgens.com
 toadsplace.com
 tokunana.jp
-tommeetippee.co.uk
 trademarklawyermagazine.com
 tramwaylehavremetro.fr
 trendmodern.co.uk
@@ -490,5 +490,6 @@ zappts.com.br
 zeebanglacinema.com
 zerosuicidealliance.com
 ziegel.at
+zolobet-casino.com
 zone-energy.jp
 zupnijabrestanica.si

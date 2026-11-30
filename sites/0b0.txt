@@ -1,6 +1,4 @@
 1813voelkerschlacht.eu
-1xbetpromocode.so
-2sqyzy.vip
 38p.asia
 4players.de = 4p.de|4players|4players.de
 5sim.net
@@ -95,7 +93,6 @@ chessarbiter.com
 chickenroad-bg.com
 china-mcc.com
 chinaapple.cc
-chromaticawards.com
 cityofnorthlasvegas.com
 classicnewyorkhistory.com
 cm-penedono.pt
@@ -116,11 +113,11 @@ dayonefertility.com
 delassus.com
 dhjkv.top
 digitalpoint.com
+dizicehennemi.live
 dkcoks.org
 dlspw.com.cn
 domino.ai
 dondespermatozoides.fr
-dorotaartjes.nl
 dr-wahibkfarah.netlify.app
 drautomobiles.com
 driquet.com
@@ -129,7 +126,6 @@ drtvalve.com
 drwinskill.com
 duezguen-tv.com
 dynamiccontractsconsultants.com
-e88.college
 edgardop.com
 egerlaender.de
 eleekg.com
@@ -139,6 +135,7 @@ endlesspools.com
 enriquelazaro.com
 entre2.org
 enve.com
+epiminder.com
 esl-bits.net
 esstrellatvsf.com
 exakta.se
@@ -185,6 +182,7 @@ hbjfoundation.qa
 health2conf.com
 healthathome.com.np
 heima.com
+heimatverein-gommern.de
 helenannaflanagan.com
 heth.me
 highdeserttestsites.com
@@ -195,7 +193,7 @@ honorflight.org
 html5-templates.com
 hyonteisseura.fi
 hzwmhp.com
-ibm.com = aix|ami|ami pro|amí|analyst's notebook|bigfix|bluemix|connect:direct|cp-370|cplex|datastage|dos/vse|gpfs|hcl bigfix|hcl sametime|hlasm|ibm aix|ibm big fix|ibm bigfix|ibm bluemix|ibm cobol|ibm cognos 8 business intelligence|ibm domino|ibm engineering rhapsody|ibm general parallel file system|ibm high level assembler|ibm home page reader|ibm i|ibm ilog cplex|ibm information management system|ibm informix|ibm infosphere datastage|ibm lotus approach|ibm lotus domino|ibm lotus freelance graphics|ibm lotus organizer|ibm lotus sametime|ibm lotus smartsuite|ibm lotus word pro|ibm rational application developer|ibm rational appscan|ibm rational clearcase|ibm rational doors|ibm rational rose xde|ibm rational software architect|ibm spss statistics|ibm tivoli storage manager|ibm viavoice|ibm websphere|ibm websphere portal|ibm信息管理系統|ibm資訊管理系統|ibm通用並行檔案系統|ibm通用并行文件系统|ims|informix dynamic server|k42|lotus approach|lotus domino|lotus organizer|lotus sametime|lotus smartsuite|lotus superoffice|lotus word pro|lotus wordpro|maximo|mvfs|pacbase|rational appscan|rational clearcase|rational doors|rational rhapsody|rational synergy|sametime|security appscan|spss|spss软件|ssps|synergy|telelogic doors|tem|tivoli endpoint manager|tivoli software|tpf|transaction processing facility|tsm|unix system services|vm/370|vm／cms|vse|websphere portal|wordpro|z/os|z/virtual system environment|z/vm|z/vse|كيف اخبارك|社会科学统计包|統計產品與服務解決方案|统计产品与服务解决方案
+ibm.com = aix|ami|ami pro|amí|analyst's notebook|bluemix|connect:direct|cp-370|cplex|datastage|dos/vse|gpfs|hcl sametime|hlasm|ibm aix|ibm bigfix|ibm bluemix|ibm cloud video|ibm cobol|ibm cognos 8 business intelligence|ibm domino|ibm engineering rhapsody|ibm general parallel file system|ibm high level assembler|ibm home page reader|ibm i|ibm ilog cplex|ibm information management system|ibm informix|ibm infosphere datastage|ibm lotus approach|ibm lotus domino|ibm lotus freelance graphics|ibm lotus organizer|ibm lotus sametime|ibm lotus smartsuite|ibm lotus word pro|ibm rational application developer|ibm rational appscan|ibm rational clearcase|ibm rational doors|ibm rational rose xde|ibm rational software architect|ibm spss statistics|ibm tivoli storage manager|ibm viavoice|ibm watson media|ibm websphere|ibm websphere application server|ibm websphere portal|ibm信息管理系統|ibm資訊管理系統|ibm通用並行檔案系統|ibm通用并行文件系统|ims|informix dynamic server|k42|lotus approach|lotus domino|lotus organizer|lotus sametime|lotus smartsuite|lotus superoffice|lotus word pro|lotus wordpro|maximo|mvfs|pacbase|rational appscan|rational clearcase|rational doors|rational rhapsody|rational synergy|sametime|security appscan|spss|spss软件|ssps|synergy|telelogic doors|tivoli software|tpf|transaction processing facility|tsm|unix system services|ustream|ustream.tv|vm/370|vm／cms|vse|websphere portal|wordpro|z/os|z/virtual system environment|z/vm|z/vse|كيف اخبارك|社会科学统计包|統計產品與服務解決方案|统计产品与服务解决方案
 icecasino-no.top
 ichijinsha.co.jp = ichijinsha|issaisha|studio dna|yuru yuri|yuruyuri|一迅社|摇曳百合|摇曳百合♪♪|輕鬆百合|輕鬆百合♪♪|轻松百合|轻松百合♪♪
 ihmiset.fi
@@ -322,6 +320,7 @@ oeft.at
 officinegaribaldi.it
 oitasymphony.com
 olivefieldmedia.it
+onepagefree.com
 oneshotleft.com
 orik.cz
 palhistory.com
@@ -376,6 +375,7 @@ room.com
 rqyz.com
 rsd407.org
 rtx.com = raytheon|raytheon technologies|raytheon technologies corporation|rtx|rtx corporation|雷神技术公司|雷神科技公司|雷神科技集团
+rubah4damp.com
 rubius.com
 ruris.ro
 rvh.dk
@@ -433,7 +433,6 @@ stpatricks.ie
 stpetersindependent.org.uk
 strikelaneprimary.co.uk
 sugou.jp
-supra.fr
 swiftcornerslot.it
 tacticsesports.de
 tagarumovie.com
@@ -456,7 +455,6 @@ thompsonspoint.com
 timbraden.co.uk
 timolewandovsky.de
 tjande.com
-toxicasinoonline.de
 tpvl.tw
 transoil.by
 trendspot.cz
@@ -502,7 +500,7 @@ wzxinde.com
 xiclassadmission.gov.bd
 xrossdreams.com
 yakuyoke.or.jp
-yellow.com.mx
+yaohuihuang.com
 yibaiweifs.com
 yokohamashakyo.jp
 yourclassical.org
@@ -510,6 +508,7 @@ zamek-film.com
 zaym-ili-kredit.ru
 zencasinocenter.ca
 zenjackpotpro.com
+zepfcenter.org
 zjstkhsmcn.cn
 zlavomat.sk
 zoloft.cyou

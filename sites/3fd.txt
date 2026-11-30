@@ -1,9 +1,7 @@
 1ccc.asia
-20betcup.com
 365calend.ru
 63qq.website
 88999211.xyz
-889993895.xyz
 account.microsoft.com
 activeadvisorlife.nl
 adlerortho.com
@@ -41,7 +39,6 @@ autosalon-singen.de
 autovision-tradition.de
 ayasdi.com
 ayine.com.br
-bahainews.ca
 baotangphunu.org.vn
 barcodestalk.com
 bbcsouthafrica.com
@@ -74,6 +71,7 @@ brookindiana.com
 busforfun.com
 bushflash.com
 businesspostexaminer.com
+buyextenze.com
 buzz4congress.com
 ca33newss.xyz
 cadena100.es
@@ -121,6 +119,7 @@ deergear.com
 defuse.ca
 delodom.com
 deped-divisionofborongancity.com
+dhi-roma.github.io
 dicelab.uk
 dictation.io
 die.gov.tr
@@ -217,7 +216,6 @@ kateflatt.com
 kazantzakispublications.org
 ker.com
 kirchenzeitung.de
-knowyourwallet.io
 kressurs.no
 ktz.cc
 kunsten.dk
@@ -303,8 +301,8 @@ omtl.org
 oostrotex.be
 openlaszlo.org = openlaszlo
 orchidsandsweettea.com
+orifields.com
 osna-live.de
-owoce-warzywa.com
 parisscholarpublishing.org
 parkprimaryschool.com
 paroissesstjeandillacmartignas.fr
@@ -316,7 +314,6 @@ petraclass.net
 pgfc.fr
 phikaps.org
 philharmonia.org
-philippe-eveilleau.fr
 phoenixsandt.com
 pimpmyspace.org
 pitchpublishing.co.uk
@@ -417,7 +414,6 @@ theater-amerang.de
 thebarstewardsons.com
 thehungergamespdf.ru
 themoviesat.com
-theonewatchesws.com
 thereadyset.com
 theviaduct-shoreditch.com
 thueringer-literaturtage.de
@@ -444,6 +440,7 @@ velvetnestdrive.it
 vetnetsite.org
 viasona.cat
 videoclipitaliaawards.com
+viewawards.do
 ville-lunion.fr
 visit-halkidiki.gr
 visitwinchester.co.uk
@@ -470,7 +467,6 @@ xoticpc.com
 xtratuf.com
 yenisabah.az
 yeoldebowlinggreenbradwell.co.uk
-yhrm.org
 yokota-museum.jp
 zenb.jp
 zeroken.jp
@@ -480,4 +476,3 @@ ztbnews.kz
 zu96l.cn
 zubairkhalid.com
 zxdljxck.com
-zzrc.com.cn

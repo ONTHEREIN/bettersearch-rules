@@ -72,7 +72,6 @@ carasana.de
 carrotday.com
 casepeer.com
 casinokingcircle.us
-caspbio.com
 castanaiowa.com
 catedralaltapatagonia.com
 catsj.jp
@@ -138,7 +137,7 @@ eloisekleinhealy.com
 emanuelafolliero.it
 empirescort.com
 engineer-nitk.org
-enspired-trading.com
+entrechtung.ch
 er-co.com
 esoterische-philosophie.de
 europeanoptics.org
@@ -247,6 +246,7 @@ literaturmuseum-tschechow-salon.de
 livelihoods.eu
 liztwist.co.uk
 lockin.com
+luewu.de
 lumencraft.nl
 lycee-saintgabriel.fr
 maerkische-schule.de
@@ -347,7 +347,6 @@ radiovaticana.cz
 randstad.com.sg
 realadvisor.com
 realfoodtraveler.com
-realrouhani.com
 rebitlgbt.org
 reputationdefender.com
 reynoldsbrands.com
@@ -363,6 +362,7 @@ sams.pt
 santagemazaragoza.es
 sauerburger.de
 scalaria.com
+schoollife.org.ua
 sdcivc.edu.cn
 seeclickfix.com
 selbsthilfeschweiz.ch
@@ -373,7 +373,6 @@ shamanofficial.ru
 shatunov.com
 shawmusica.com
 shibuyabunka.com
-shinegame.top
 shipday.com
 shopversona.com
 shopwithscrip.com
@@ -403,7 +402,6 @@ stopaids.org
 story.fr
 sumandey.com
 suncanihvar.com
-sunprecautions.com
 sunwin97.art
 surreysportspark.co.uk
 swiss-german-dixie-corporation.de
@@ -437,13 +435,13 @@ updatestimme.de
 upg.gal
 urbanmegashop.uk
 usa33beats.xyz
+va88.rent
 vannesoc.com
 vectren.com
 vellescot.fr
 vetengl.com
 videotron.ca
 vifsinrf.ru
-vintagemanhouse.com
 vion.fr
 vipulnaik.com
 virginiehocq.be
@@ -454,7 +452,6 @@ voghera-airport.it
 vorwaertsnordhorn.de
 w88zoro.com
 walter-lochmann.com
-wargapoker5.live
 washcampus.edu
 wattignieslavictoire.fr
 wellingtonschool.org
@@ -464,7 +461,6 @@ windowizards.com
 windsorlockshistoricalsociety.org
 world.rugby = 2017 six nations championship|international rugby board|international rugby football board|irb|irfb|world rugby|世界橄協|世界橄榄球联合会|世界橄欖球總會|世界欖球協會
 worldnewsday.org
-wpsgha.com
 wudpecker.io
 xingtanlife.cn
 xn--80adypkng.xn--p1ai
@@ -472,7 +468,6 @@ yakyobemberg.com
 ynarts.cn
 youbadit.fr
 yvonnelacet.nl
-zigzag777bet.com
 zirnkilton.com
 zorabetcasino-bg.com
 zserge.com

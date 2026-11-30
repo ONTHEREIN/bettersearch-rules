@@ -7,7 +7,6 @@
 889994040.xyz
 a1steam.com
 a2hx3xhxo5.cn
-aboutsocialanxiety.com
 aboutyou.si
 acid-drinkers.com
 adheos.org
@@ -23,6 +22,7 @@ aloys-theytaz.ch
 alpenstadtmuseum.de
 alterinfo.net
 alwinkuchler.com
+alwosta.tn
 amaterasu.jp
 amigos.org
 andrealangforddesigns.com
@@ -77,6 +77,7 @@ carlosarenillas.es
 carlosbetancourt.com
 casino-ntrld.com
 casinonovayard.us
+casinoplus254.com
 casoolas.de
 cbrc.gov.cn
 cbsprinsjohanfriso.nl
@@ -102,7 +103,6 @@ daijisen.jp
 dailyasianews.com
 daisymodels.ru
 dajiyuan.com
-dalida-show.com
 danandrews.com.au
 dashboard.net
 datoselsalvador.org
@@ -141,6 +141,7 @@ equomadrid.org
 erotictonaughty.com
 estiatoriomilos.com
 eterritoire.fr
+ewire.com
 fallriverhistorical.org
 fedconnect.net
 felixracing.se
@@ -191,7 +192,6 @@ heisuanwangbaijiu.com
 helenbond.co.uk
 hgxxdc.com
 hinckley-bosworth.gov.uk
-hiphelpt.nl
 hitachivantara.com = pentaho
 hizeshin.co.jp
 homestead-acres.com
@@ -235,7 +235,6 @@ keyhealthcare.com
 kimhabers.com
 kingstonmethodist.org
 kisaragi-co.jp
-klinikaimpuls.com
 krakendigital.lat
 kvn.ru
 la-ferme-electrique.fr
@@ -254,6 +253,7 @@ lightuptheweb.in
 lilimaya.net
 lilytungcrystal.com
 littlemermaid.jp
+luckycapone.ca
 luckydaily.us
 mabce.com
 mabuktogel.boutique
@@ -339,7 +339,7 @@ puamun.com
 punchdrunkcritics.com
 punters.com.au
 pushpodium.co.uk
-qanda.ai
+qanda.ai = qanda|qanda app
 qsm.com
 raimbeaucourt.fr
 rapidbi.com
@@ -399,7 +399,6 @@ sunflower-labs.com
 surfits.de
 susanmckeown.com
 sv-fischen.de
-sydneypooldraw.com
 szod.hu
 tablesviolenceconjugale03.com
 taiseido.co.jp
@@ -409,6 +408,7 @@ telerama.com
 tellwut.com
 the-alley.jp
 theabmenterprises.com
+thecolu.mn
 thefire.org
 theflightclub.it
 thelastcastle.com
@@ -460,7 +460,6 @@ wasserkraft-sanna.at
 watersmeet.co.uk
 wattpad.com = wattpad
 webfail.at
-webwinkelcentro.nl
 weebnb.com
 weilfamilyfoundation.org
 wetmachine.com

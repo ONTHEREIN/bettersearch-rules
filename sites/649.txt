@@ -140,6 +140,7 @@ fooddrinkdestinations.com
 foodmaxx.com
 footballsamoa.ws
 frankensteinbros.com
+freaktakes.com
 freepatterns.com
 freieslabor.org
 funnewjersey.com
@@ -155,14 +156,12 @@ glguitars.com = g&l guitars|g&l musical instruments
 globalgoodscenter.shop
 gmb.nl
 grandcalais.fr
-guidaprestitiveloci.it
 gustavogiannini.com
 gzarts.edu.cn
 halfordstdfgame.co.uk
 handlebarsjs.com = handlebars
 harvestcafecoffee.com
 hays.de
-hbclma.com
 heilbronner-camping-club.de
 hellviktangen.com
 hezeribao.com
@@ -206,6 +205,7 @@ keitelegroup.fi
 keywestindiefest.com
 kinosemily.cz
 kipt.pt
+kirche-fischerhude.de
 kism.com
 kmet1490am.com
 kondrac.cz
@@ -392,7 +392,6 @@ smallcharityweek.com
 smiltene.lv
 smok.be
 sobam.com.br
-solarninovinky.cz
 soniamarpez.com
 soyafureaikoen.com
 spinawayslots.com
@@ -470,7 +469,6 @@ wsdtorun.pl
 wtax.com
 wuhanyxzscq.cn
 xn--4dbqabadj0c0ag7bb.xn--4dbrk0ce
-xoilackvd.tv
 y101radio.com
 y1k3rd.cn
 yesmfb.com

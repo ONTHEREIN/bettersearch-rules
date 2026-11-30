@@ -254,7 +254,6 @@ labellogic.nl
 lacanadaonline.com
 laco.de
 ladspa.org = ladspa
-lagatamaulavermuteria.com
 laserbeast.com
 law.gov.au
 lcca.lv
@@ -267,7 +266,6 @@ limpgas.com.br
 lockright.uk
 londonpokerstudio.uk
 luray.fr
-lzympf.com
 macload.cn
 mafia-casino-jeux.com
 mairiedechaux.fr
@@ -375,7 +373,6 @@ saintgermainlegaillard.fr
 saintmartinenbresse.fr
 saladinos.com
 sarahhonig.com
-scribesoftimbuktu.com
 sdi-inc.com
 secureage.com
 seishokaichi.jp
@@ -383,6 +380,7 @@ sekitei.to
 selmauniversity.edu
 sentinelguard.io
 serchen.com
+shamil-alyadin.com
 shopper.com
 sightlineclimate.com
 silvercitygalleria.com
@@ -454,7 +452,6 @@ vagelis.lt
 vans.fr
 varesh.aero
 vejrup.dk
-venus.ai
 vertigotheatre.com
 vetiqpetcare.com
 virhistory.com

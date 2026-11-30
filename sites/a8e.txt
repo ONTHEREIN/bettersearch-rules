@@ -18,7 +18,6 @@ agrozdrav.by
 airserenbe.com
 airweave.jp
 alliedpress.co.nz
-alreadypretty.com
 altlinux.org = alt linux
 altmark-klinikum.de
 andigital.com.ar
@@ -37,13 +36,13 @@ astoncofe.co.uk
 astra-honda.com
 atgj.net
 atl-systems.co.jp
+atlasbet540.com
 atlasinsulationfl.com
 aubakirova.kz
 autobach.de
 automarket.pl
 automobile-sportive.com
 azbit.com
-badsuelze.de
 bambergschools.org
 bancosol.ao
 bank24.ru
@@ -167,6 +166,7 @@ gatesofolympus-nl.com
 gdao.org
 geodetski-vestnik.com
 getmesa.com
+gimuenchen.de
 giorgosalkaios.com
 girotrip.com.br
 glosa.org
@@ -174,7 +174,6 @@ godot.hu
 gojo-sin.info
 goldenstatefilmfestival.com
 golkom.ru
-goodbarry.com
 grupocoringa.com.br
 gsogeneva.ch
 gympan.de
@@ -313,7 +312,6 @@ mysapo.net
 mythtv.org = .nuv|mythtv|nuv
 mzntrzcianka.pl
 nagoya-wu.ac.jp
-narkologicheskaya-klinika-tolyatti0.ru
 nass.co.uk
 nationalaxe.com
 nba.gov.cy
@@ -343,7 +341,6 @@ pamfleti.net
 pasio.net
 paul-rand.com
 pbo-dpb.ca
-pbpasimedan.org
 peacemakergame.com = peacemaker
 pennytylerxxx.com
 penzambia.org
@@ -356,7 +353,6 @@ pharmateca.ru
 pharoscontrols.com
 phoebebridgers.com
 phoosi.com
-plantpoweredkitchen.com
 ponyandtrapcullompton.co.uk
 postakosoves.com
 pr.tn
@@ -388,12 +384,14 @@ rugeleyacademies.org.uk
 rups.nl
 rusgeology.ru
 ryasap.org
+s2g.in
 saalihoki.ee
 sabinerevaultdallonnes.com
 samiyabashir.com
 sankei-sp.co.jp
 sanko.edu.tr
 sato-mi.com
+satsumadesigns.com
 sawardega.com
 sbermegamarket.ru
 sccm.cn
@@ -454,7 +452,6 @@ thevasini.com
 thevisionfeast.com
 thistlegolf.co.uk
 time4betskuwait.app
-tobifudo.jp
 tornbanner.com = chivalry : medieval warfare|chivalry: medieval warfare|騎士精神：中世紀戰爭|骑士精神：中世纪战争
 toyinfalolaprize.com
 tranquilamv.com
@@ -462,6 +459,7 @@ travelobiz.com
 travelsmith.com
 tta.or.jp
 tumbleliving.com
+tundr.tech
 tyre-shopper.co.uk
 unterthingau.de
 upward.jp
@@ -482,6 +480,7 @@ w-hs.de
 w9q1g9.cn
 waterandhealth.at
 wbg-stassfurt.de
+websepex.com
 weffe.net
 winbaycasino.de
 windworld.com

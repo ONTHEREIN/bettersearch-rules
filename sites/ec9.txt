@@ -19,6 +19,7 @@ alte-herberge.ch
 altogardapower.eu
 amc-club.at
 amcar.no
+ameralabs.com
 amohealthcare.store
 amt-hagenow-land.de
 ankaraprojeler.sbs
@@ -30,7 +31,6 @@ appms.cn
 archeologico.org
 armotex-brand.ru
 arrowintmedia.com
-astmafonds.nl
 atfirstlight.net
 austingrad.edu
 austrialpin.at
@@ -67,6 +67,7 @@ bthvn2020.de
 bugs.co.kr = bugs!|bugs! music site|nhn bugs
 caanet.org
 cananerguder.net
+capitaljournal.net.ua
 carlyle.com = carlyle|carlyle group|the carlyle group|凯雷集团|凱雷集團|卡萊爾集團
 carstar.com
 casinololajack.sk
@@ -189,12 +190,14 @@ hd-hyundaies.co.kr
 heimatbuehne-paderborn.de
 hellocare.com.au
 hermes-schleifmittel.com
+hexos.com
 hl-users.com
 hochofen-bundschuh.at
 hooghlycollegiateschool.org
 hyakkarou.jp
 hyperclutchx.com
 hzmxdvip.cn
+icnetworks.org
 ifk.be
 igembagdonasarni.org
 ijtte.com
@@ -225,7 +228,6 @@ juniusmusic.com
 juste-j.com
 juznevesti.com
 kamikazejazz.blogspot.com
-kanuhura.com
 kawaneonsen.jp
 kerlink.com
 khp.cz
@@ -372,6 +374,7 @@ sarvvamthefilm.com
 schwabenitzky.com
 scil.jp
 seresco.es
+serviciossocialescantabria.org
 session.de
 shizzio.com
 siegesa.ga
@@ -382,7 +385,6 @@ simformalaysia.com
 sindicatoperiodistas.es
 sjz6z.com
 smvam.org
-snapqa.in
 socialismnow.org
 sociologygroup.com
 sokolfm.cz
@@ -429,7 +431,6 @@ trainsignal.com
 traveldecourcey.com
 trumpetmouthpiece.com
 tweller.com
-twinkywincasino.org.uk
 u491gik.com
 uchirestaurant.ca
 usa33abouts.top
@@ -438,7 +439,6 @@ utladyvols.com
 vadisturner.com
 vectorhouse.nl
 verifi.com
-vibet77.org
 videotage.org.hk
 vie-economique.com
 ville-baziege.fr
@@ -454,6 +454,7 @@ webdelsol.com
 whatvan.co.uk
 winnerbase.uk
 winspirit-kazino.net
+winspiritcasino-ch.ch
 wklw.com
 wmart.kz
 wolf-garten.com

@@ -1,7 +1,6 @@
 01zero-one.co.uk
 1xbet-site.co
 31kouqiang.com
-33-podelki.ru
 61wvjy2z.cc
 889993647.xyz
 a0ao2.cn
@@ -47,6 +46,7 @@ bell.com
 belvederehotel.com
 beslenkofte.com
 besthotelsbristol.com
+betboo513.com
 bethmannschule.de
 betifyglobal.co.uk
 bibliotheque-petlura.com
@@ -79,6 +79,7 @@ camra.org.uk
 caringpets.org
 carrigallen.com
 casinomhub.com
+casinosoftware-au.com
 ccis-rsk.ma
 cen-auvergne.fr
 cffmc.org
@@ -114,9 +115,11 @@ deblock.com
 deepnetexplorer.com
 delcotex.de
 delhipsychiatricsociety.org
+deposit1000.org
 derbyderbyderby.it
 deutschhaus.de
 diapsida.org
+diedeusterkeller.de
 digitalhealth.net
 digizen.org
 dijiwasanctuaries.com
@@ -134,6 +137,7 @@ education-ci.org
 eibonlafuries.co.uk
 electionresources.org
 emarox.com
+enjoymachinelearning.com
 eyecatchingwebs.com
 fabioriva.com.br
 faithtalk995.com
@@ -230,12 +234,14 @@ kibulimuslimhospital.com
 kituhay.com
 klostermachern.de
 knihovna-radotin.cz
+konuksever.net
 koonwarravillageschool.org
 kopekofficial.com
 la-provence-verte.net
 landwise-nfm.org
 lapeyrugue.fr
 lapossession.re
+las-vegas-casino-hu.com
 latteluxurynews.com
 lebanontn.org
 leegebruch.de
@@ -320,6 +326,7 @@ peterlenz.com
 pfingstturniersvamtzellde.wordpress.com
 pgarena.co.nz
 philology-journal.ru
+piggybetcasino.es
 pkrich888.com
 plainlybrief.us
 plantonspourlavenir.fr
@@ -329,6 +336,7 @@ pr-format.ru
 pra-corp.com
 prairiestage.com
 prembau.at
+price-pottenger.org
 projecttranquil.com
 purenest.au
 qhql.gov.cn
@@ -385,7 +393,7 @@ sol.no
 solawi-luisenhof.com
 sons.cz
 sorvag.fo
-spacecom.mil
+spacecom.mil = spacecom|u.s. space command|united states space command|usspacecom|美國太空司令部|美國太空指揮部
 sparkledger.co.uk
 specialtyfood.com
 sphinx.pl
@@ -444,7 +452,6 @@ valinux.com
 valmarchiori.tv
 vantroi.com
 varreddes.fr
-vegarecipes.com
 viajesmarsans.com
 victoriahem.se
 videoton.hu = videoton|维迪奥顿

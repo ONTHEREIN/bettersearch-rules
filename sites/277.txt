@@ -22,9 +22,9 @@ appcrawlr.com
 ardaghmetalpackaging.com
 ariejan.net
 arslanmusic.ru
-astra-ux.com
 aurorahdr.com
 avangard-sp.ru
+aviator-offical.fit
 awrad.org
 axandus.fr
 azbukainterneta.ru
@@ -84,7 +84,6 @@ consumercomplaints.in
 corejackpotlounge.nl
 cosmoknights.space
 cotthosting.com
-cowboyspinro.com
 createthedawn.wordpress.com
 croix-rouge-fr.ch
 croslandmoor-airfield.co.uk
@@ -110,7 +109,6 @@ dornholzhausen-rhein-lahn.de
 downandderby.com
 drenthe.nl
 drkennysunmboye.co.uk
-dtyregdf.top
 dziennikzachodni.pl
 e8a9c23d.com
 edgarlabellamayor.com
@@ -137,7 +135,7 @@ focusprime.nl
 foedevarestyrelsen.dk
 foodbagtoday.com
 forte.net
-frankensaurus.com
+frankchiarulli.com
 fujifilm-x.com
 gef.de
 gemeinde-schieren.de
@@ -274,6 +272,7 @@ objeq.io
 odderhaandbold.dk
 odiyanacentre.org
 omnitrust.gr
+onbir.tv
 onoma.fi
 opencobalt.net = open cobalt
 openprinting.github.io = common unix printing system|cups
@@ -372,6 +371,7 @@ spacedesigner3d.com
 sparta-florbal.cz
 spinationals.eu
 spinaways.ca
+sportingbull-pl.pl
 springcreekonline.com
 stadtwerke-brunsbuettel.de
 steadycore.us
@@ -396,6 +396,7 @@ territoire-de-beaurepaire.fr
 testing-gh.cn
 thaigirlswild.com
 thehousecafe.com
+thevictorianemporium.com
 tiendasdaka.com
 tigranarakelyan.com
 timirbulatov.ru

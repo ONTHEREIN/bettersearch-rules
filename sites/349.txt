@@ -70,7 +70,6 @@ broomfieldacademy.com
 budgetblinds.com
 bwu.edu.cn
 c-plusplus.de
-cafewegener.de
 capitolhillblue.com
 captionscut.com
 carnivalincoal.com
@@ -85,7 +84,6 @@ ccpnigeria.org
 cct-tz.org
 celebritycarsblog.com
 centscotdocufest.org
-cerodosbe.com
 cetortosa.com
 cflex.com
 ch-rodez.fr
@@ -124,7 +122,6 @@ domtoto.com
 donaldharington.com
 dorfkirche-marzahn.de
 dozeu-iidaya.com
-dragonballzgames.info
 e2win.io
 eakademia.online
 easygameeasylife.com
@@ -178,14 +175,15 @@ goodcharamel.com
 goss-brussels.com
 greenjoy.nl
 greenvalue-sa.com
+greyniose.io
 grottedelasalamandre.com
 gsmprjct.com
 gst.dk
 gtcocalcomp.com
 guldfageln-arena.se
 happiness-ldh.jp
+hardysjewellers.com
 healthspace.com
-heartmindandseoul.com
 helenaliceberger.com
 helgaolshvang.com
 hermanbrood.nl
@@ -193,6 +191,7 @@ history.org.uk
 holytrinitycathedral.net
 homemgrilo.com
 hoop.la
+hotbetcasino-au.com
 hotissuemedical.com
 houseofrose.co.jp
 hqls.com
@@ -204,6 +203,7 @@ ie0ih.cn
 ilovehandles.com
 imagga.com
 iosart.com
+isaiowa.org
 isjadakar.com
 iterable.com
 ivanpanasenko.com
@@ -252,6 +252,7 @@ lesliedowdall.com
 leuc11.fr
 levizjabashke.al
 liling.gov.cn
+lode88.consulting
 lost-weekend.net
 lovelove6.com
 luckyhour-casino-de.com
@@ -267,7 +268,6 @@ martinboykan.com
 masto.nyc
 maudeleonardcontant.com
 meineapotheke.de
-melbet73049.online
 mercedes-benz.hu
 mesotheliomaveterans.org
 metasearch.com.ua
@@ -284,6 +284,7 @@ mostbetsitez.com
 motor24.pt
 mschedl.eu
 mucknellabbey.org.uk
+museartai.com
 museomelilla.es
 musicke-mirth.de
 mydailyimpact.com
@@ -315,7 +316,7 @@ ogi.lg.jp
 oil-profits.com
 omeglatv.net
 onwin1729.com
-openxpki.org
+openxpki.org = openxpki
 opgaurl1.com
 orin.com
 orsacu.org
@@ -329,6 +330,7 @@ pdfgear.com
 peasedev.org
 pgscience.org
 pigbusiness.nl
+pirots-3-game.com
 pixia.jp = pixia
 plantentuinmeise.be
 playpro360.co.uk
@@ -394,6 +396,7 @@ sigweb.org
 sixfeetunder.com
 slepov.org
 slotxo888th.co
+snaphanen.dk
 socwomen.org
 sofiasofiasofia.com
 sos-jamaica.org
@@ -480,7 +483,6 @@ xyzbookmarks.com
 yanncunha.com.br
 ylqajs.com
 yodobashi-kyoto.com
-yzyxcy.com
 zapatacomputing.com
 zee61drives.de
 zee61movies.shop

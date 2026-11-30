@@ -13,7 +13,6 @@ airqualitynow.eu
 aitosys.com
 ak-wh.cz
 albertapolitics.ca
-alpha-crucis.com
 alseedawifood.com
 altitude.tv
 americanaci.org
@@ -96,6 +95,7 @@ dapsdbg.com
 data.gov.kg
 david-wilson.net
 davidmozny.cz
+dengronne.dk
 designspongeonline.com
 destinationstjohns.com
 devilsfilm.com
@@ -144,6 +144,7 @@ gdhchina.com
 gdrckj.com
 geetadutt.com
 gem24k.com
+geminiapifreetier.com
 getastra.com
 gflute.com
 ginaranheimbjerkan.com
@@ -217,6 +218,7 @@ l-l.ch
 lac.org.tw
 lacorrespondancedelapresse.fr
 laley1079.com
+larpaweb.org
 leap.ac.uk
 legie100.com
 letemps.com.tn
@@ -230,6 +232,7 @@ lnghw.cn
 londonjackpotreview.uk
 lotus-cars.jp
 lspl.ch
+luckybet155.com
 luckyvortex.nz
 ludocorpus.org
 maanation.com
@@ -278,10 +281,8 @@ nichicon.com
 no4peterville.co.uk
 noisolation.com
 nonstopdogwear.com
-nor.ge
 northdownshospital.co.uk
 notesdavenir.fr
-notiziescientifiche.it
 notlaura.com
 noves.fr
 npc.org
@@ -357,6 +358,7 @@ rune-jakobsen.com
 russa24-attestats.com
 rwcruises.com
 sabaikolaghubitta.com
+sacrideo.us
 samarkandtour.com
 samwoolfe.com
 samyounghoopz.com
@@ -406,7 +408,6 @@ stylooo.ir
 swehg.com
 swisspass.ch
 szs-ruska.cz
-tavqino.shop
 techarena.co.ke
 tesolife.com
 tewkesburyabbey.org.uk
@@ -421,6 +422,7 @@ tqz1.com
 transpressnz.com
 transrock.com.au
 trapster.com = trapster|trapster.com
+trattoriasoldano.it
 trekmovie.com = trekmovie.com
 trezefc.com.br
 twoo.com = twoo.com

@@ -39,7 +39,6 @@ axcapital.ae
 axe.com = axe|axe音乐|lynx
 ayuntamientoubrique.es
 azaleafilmfestival.com
-azgives.org
 babylonbee.com = the babylon bee|巴比伦蜜蜂
 baccala-compagnia.com
 bahamut.jp = blood of bahamut|巴哈姆特之血
@@ -55,7 +54,6 @@ bibliotheekwestachterhoek.nl
 bigm.com.cn
 bikestream.cz
 biota.org
-bitstore.tech
 blackcruise.us
 blqc-china.com
 bobenheim.de
@@ -75,10 +73,12 @@ caioterra.com
 callforce.global
 cambridge-community.org.uk
 canouan.com
+capactix.com
 cbsderegenboogleens.nl
 centrostudibarocco.it
 chargeupeurope.eu
 checkerdapa.online
+chitrani.co.in
 christianlight.org
 christophorus-records.de
 chushou.tv
@@ -146,6 +146,7 @@ femiparty.org
 feria-alicante.com
 fetchrewards.com
 fhfaoig.gov
+fiestabet-au.com
 findtutorials.com
 floyddomino.com
 flugplatz-daun.de
@@ -201,16 +202,15 @@ hcnsw.org.au
 hdky.edu.cn
 head-fi.org
 heckenretter.org
-henryclayspublichouse.com
 herosa.org
 hhloans.com
+hi88media.com
 hobbshousebakery.co.uk
 holmrisb8.com
 horizonjackpot.it
 horkyulitomysle.cz
 howequipmentworks.com
 hs-schmalkalden.de
-hubet.graphics
 huparts.com
 huseyncavid.az
 hwhfoundation.org
@@ -317,7 +317,6 @@ my.blog
 myfavoritemurder.com
 myriadgroup.com
 namenjesukirche.de
-napster.ai
 nathanjrobinson.com
 nazanin.es
 nepaltourstravel.com
@@ -373,7 +372,6 @@ raiffeisenfonds.at
 rayansax.com
 rcbi-online.org
 redwoods.edu
-rentalmotorbandung.info
 resilience-jp.biz
 revuenioques.fr
 ridecell.com
@@ -434,7 +432,7 @@ taleabeer.com
 tarj.org
 tatscru.net
 tatyshly.ru
-tcl.tk = expect
+tcl.tk = expect|tkhtml
 tcmuni.ch
 tedunderwood.com
 teisnach.de
@@ -465,7 +463,7 @@ tx-board.de
 typescript-eslint.io
 typografie.info
 uelsmann.net
-ufalive191.com
+uferlan.es
 ultramixer.com
 uni-vt.bg
 universitymagazine.ca
@@ -479,6 +477,7 @@ valleymusictravel.com
 vanityfairlingerie.com
 velke-borove.sk
 via-arquitectura.net
+vidsgrid.com
 visit-nagasaki.com
 voala.org
 vodskovmotionscykelclub.dk

@@ -18,7 +18,7 @@ ampainsoc.org
 andybaldwin.co
 anoregsp.org.br
 aobr.org
-aprs.org
+aprs.org = aprs|automatic packet reporting system|自动位置回报系统
 aquawin-casino.co.de
 archipanic.com
 aritzomusei.it
@@ -69,7 +69,6 @@ cbp.com.au
 cceprk.com
 ccpa-accp.ca
 ccrstudies.com
-cdsxcfs.com
 cellsum.com
 celstra.ie
 ceufast.com
@@ -169,6 +168,7 @@ fuq.com
 futureocean.org
 gahof.org
 gala.games
+galabet796.com
 galway.net
 gamblincolors.com
 gascityindiana.com
@@ -191,6 +191,7 @@ guidedelcervino.com
 gwtr.cz
 haendelgym.de
 haiyanjxpx.com
+halvi.io
 healthcarecouncil.com
 hemmeromloop.nl
 heshbon.com
@@ -242,7 +243,6 @@ ladderinsider.com
 lanxian.gov.cn
 launcestonairport.com.au
 lavandsounds.com
-lettorexml.it
 letv.com
 leyla-aliyeva.az
 lift.technology
@@ -334,6 +334,7 @@ privecasinoo.com
 purechocolate.lv
 quantcad.com
 rabe.ch
+rabotaspa.com
 radco.be
 radiodalnice.cz
 raoulwallenberg.net
@@ -349,7 +350,6 @@ restaurantnews.com
 revelop.com.au
 revuestarlight.com
 ridecj.com
-rideiea.org
 rinkiin.fi
 ritztheatrenj.com
 riverbendal.com
@@ -359,6 +359,7 @@ rst.gov.ru
 rtcg.me = rtcg|蒙特內哥羅廣播電視台
 ruiboqian.com
 runinfo.nl
+ruralclimatenetwork.org
 ryanobermeyer.com
 saga.org
 saintphilbertdebouaine.fr
@@ -389,6 +390,7 @@ socauxsmbmienphi.com
 socialmoms.net
 solid-recruitment.nl
 sosa.org.tw
+spectrumanalytic.com
 speiding.no
 spherasports.com
 spinxtide.us
@@ -417,10 +419,8 @@ thegravesmovie.com
 thegroove.org
 thewilliamsburghotel.com
 thisissigrid.com
-thomas-services.com
 thrive.ac
 timdekay.com
-tinoelana.com
 tisej.com
 tkww.hk
 tomst.com
@@ -438,6 +438,7 @@ usa7mays.xyz
 usd332.org
 usrevelfootball.com
 uu888.forum
+verdictsearch.com
 vermeulen-trappen.nl
 vhsl.org
 vickygruyters.com
@@ -466,6 +467,7 @@ wrestleview.com
 yghtfc.com
 yilibabyclub.com
 yiyoudali.com
+ylbangonline.com
 yoctopuce.com
 yourhalifaxnow.ca
 yyooeoi.com

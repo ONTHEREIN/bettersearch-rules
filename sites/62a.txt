@@ -52,6 +52,7 @@ bits-hochschule.de
 bjoernkircheisen.de
 bleedingfool.com
 blinksale.com
+bluelinepharmacy.com
 bmrs.ie
 bo.hu
 boavistasportclub.com.br
@@ -67,6 +68,7 @@ calmtexts.us
 calyptix.com
 cambodianfootball.com
 car-keytrust.com
+casinosfellow.com
 casinotogelonline.com
 catholic-aliwal.org
 cb-smith.com
@@ -142,7 +144,6 @@ erbswiesen.de
 estersegarra.com
 etrilabs.com
 euro-poppers.nl
-exeedcollege.com
 fairmort.com
 fambet-casino-it.com
 fastgpt.cn
@@ -155,11 +156,13 @@ five-group.co.jp
 fivesprockets.com
 flickrum.se
 flirtbees.live
-fluidapp.com
+fluidapp.com = fluid
+fly88fly.com
 foreningssparbanken.se
 forest.brussels
 forestgrove-or.gov
 foreztival.com
+forschungsvereinigung-programmiersprachen.de
 fraudcomplaints.net
 fraza.ua
 freddyforay.com
@@ -213,7 +216,6 @@ hotel-adlerhof.de
 hrcc.gr
 hs6100.dk
 icfia.org
-iekdelta.gr
 ig0vxm.cn
 ijvlms.com
 iliumsoft.com
@@ -241,7 +243,6 @@ kasiawilk.com
 katellkeineg.com
 kawashimaai.com
 kechiks.com
-kfz-deutsch.at
 kinbets-italia.it
 kingstreenews.com
 kissrocks.com
@@ -402,7 +403,6 @@ scag.gov
 scholarlydata.org
 scriborapulse.com
 scrsp.net
-serverprofis.net
 setup.nl
 shikiho.jp
 shiningmom.com
@@ -455,7 +455,6 @@ thrivegroup.ca
 toex.co.jp
 tokiomarinekiln.com
 torreypeters.com
-totallybamboo.com
 townofdoverwi.co
 truegamers.it
 tsilibooks.com
@@ -478,6 +477,7 @@ viednica.com
 vincennes.org
 violencegenderandhealth.ca
 vividzone.uk
+vlabstatic.com
 vulinitu.com
 vzz1410.online
 w062b9.cn

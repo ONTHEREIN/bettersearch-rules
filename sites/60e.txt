@@ -41,7 +41,6 @@ azpitituluak.eus
 bag-familienerholung.de
 barkeleyschool.com.br
 bbp168.me
-bcgame-android.com
 bcvytis.lt
 bearo-casino.co.nl
 bellskitchen.online
@@ -59,6 +58,7 @@ boisbeckett.org
 boltonhouse.com
 boux-sous-salmaise.fr
 brevardlibraryfoundation.org
+britainnews.net
 bsquared.media
 bundesverband-finanzdienstleistung.de
 c9zui.com
@@ -92,10 +92,8 @@ corti.ai
 coyjrvqh.cc
 cryptowisser.com
 ctl.net
-cuddl.com
 customertalk.nl
 dailymotion.pl
-danielcompton.net
 deaplanetalibri.it
 derilinx.com
 diademafarma.it
@@ -110,9 +108,11 @@ domanin.eu
 dontgiveafox-film.de
 dp.lt
 dsos.co.id
+duckprods.com
 duee.net
 dunfermlinepress.com
 ecap.es
+ecdi.org
 echelonfront.com
 economista.com.mx = economista|el economista|eleconomista.com.mx|經濟學家|經濟學家報|经济学家|经济学家报
 efrc.org
@@ -126,6 +126,7 @@ emsos.org
 endsessions.com.mx
 envigadofc.co
 erbree.fr
+escapementmagazine.com
 esflamenco.com
 etfgist.com
 eva-siewert.de
@@ -156,6 +157,7 @@ fundacionparalasalud.org
 fundart.com.br
 gabrielacamposphotography.com
 gaijin.com
+galabet435.com
 galataperform.com
 gamesofsouls.com
 genetic-programming.com
@@ -169,7 +171,6 @@ gobettygo.com
 goldeneurocasino-ro.com.ro
 goldenforumtoday.nl
 golfinfluence.com
-graduatebyhilton.com
 grandval.ch
 grundschule-sachsenweg.de
 h19nb.com
@@ -185,6 +186,7 @@ henrywhipple.co.uk
 hgss.co.uk
 hiltonmilwaukee.com
 homeagain.com
+hongxiai.com
 hoorn2016.nl
 hppolice.gov.in
 hubert.com
@@ -224,6 +226,7 @@ klebuposten.no
 knabenkantorei.ch
 kofos.or.kr
 komedia.co.uk
+konstant.de
 kqbd3.tv
 krless.cz
 kspc.org.tw
@@ -246,7 +249,6 @@ livingmusic.com
 loisjohnsonmusic.com
 londonstakeguide.uk
 longfa1997.com
-lotterysambad.tv
 ludzaspils.lv
 lumiproxy.com
 lunor.com
@@ -317,7 +319,6 @@ pfaflup.com
 photosteron.com
 pinco-uzbekistan.com
 piraeus.org
-platinumxescort.com
 platooningensemble.eu
 polyfilm.at
 presidency.gr
@@ -349,7 +350,6 @@ robertharding.com
 rockefellerfoundation.org
 romanmayer-group.com
 rs-kitzingen.de
-rus.com.ar
 ruudkuijer.nl
 rwth-ebc.github.io
 saintfirmindesbois.fr
@@ -401,13 +401,13 @@ surala.jp
 swcsd.us
 swepstoneparishcouncil.org.uk
 syfy.es
+szveoxs.com
 tamarosborn.com
 techmoths.com
 technik-profis.de
 teepr.com
 telfordsteamrailway.co.uk
 tessan.io
-textfromtospeech.com
 tfh-bochum.de
 thaidiner.com
 the-saleroom.com
@@ -423,7 +423,6 @@ threadingmyway.com
 tiberiumalliances.com = command & conquer: tiberium alliances|命令与征服：泰伯利亚联盟
 time-medical.com
 tiptop-medan.com
-tmhgreenville.com
 tochilin.ru
 tomtuesdaydinner.com
 tonbridgecastle.org
@@ -451,6 +450,7 @@ vbv.at
 vedenska.ru
 vermontstudiocenter.org
 veropedia.org = veropedia
+versoskincare.com
 vijaytv.in
 virginiatraveltips.com
 virtualfocus.de

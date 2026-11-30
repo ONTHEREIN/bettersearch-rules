@@ -14,7 +14,6 @@ airweave.ai
 ajdukovicaleksandrija.com
 akkoma.social = akkoma
 alexcont.com
-alo8.games
 alphacentercentral.nl
 amsab.be
 andypape.dk
@@ -66,6 +65,7 @@ buildlix.pk
 ca-project.ru
 caha.org.au
 candlerhistoricalsociety.org
+captcha.eu
 carlbrook.org
 carnavaldeveracruz.org
 cashcryptohelp.com
@@ -80,7 +80,6 @@ cippe.com.cn
 cities-today.com
 citvenezuela.org
 coffeestar.my
-coinexplorers.com
 communitygroup.org.uk
 comparesoft.com
 concursosjcm.com.br
@@ -105,6 +104,7 @@ deswater.com
 dfcufinancial.com
 dhv.de
 diamantebyboogie.com
+digipedia.pl
 dn88.review
 dns.no
 drainrightservices.com
@@ -148,7 +148,6 @@ forestafossile.it
 fortuneluck.nl
 fotowa.com
 francoisegrard.com
-freybet236.com
 fsf.fo
 fuegen.at
 fungaldiversity.org
@@ -166,12 +165,12 @@ giants-live.com
 ginga.info
 gist.in
 glasgowtigersfootball.com
-gnfoods.com.vn
 go941.com
 goepj.kr
 gosfordhouse.co.uk
 gourmetchocolatenbg.com
 gpsofficiel.org
+guardian.security
 gzfern.com
 h-takarajima.com
 h-therma.cz
@@ -183,7 +182,6 @@ hexcel.com
 hibla.ru
 hickoryfurniture.com
 hico-tx.com
-histrionicstheatre.co
 hm888.online
 hokkaido-airports.co.jp
 honam.ac.kr
@@ -193,6 +191,7 @@ hradzborov.sk
 hsoy.org
 humancomputation.com
 hydroxychloroquine.guru
+ialarm.ch
 iav-orleans.com
 icafoodshelf.org
 ictp.it
@@ -233,7 +232,6 @@ kag-bergisch-land.de
 karenbriggsviolin.com
 kassandrahowk.com
 kaufmannrepetto.com
-khgnwtcw.cc
 khvs.ch
 kjoer.no
 kkboxset.com
@@ -296,7 +294,6 @@ moremonuments.org
 movexplatform.ca
 mrgaypride.es
 museodellamacchinadascrivere.org
-museumsnytt.no
 my.club
 myflightime.com
 nabtesco.com
@@ -396,6 +393,7 @@ sitestat.com
 slotslife360.co.uk
 sodero.fr
 softakensoftware.com
+soul-kitchen.fr
 sozialisten.de
 spinmamajatek-hu.com
 staatstheater-braunschweig.de
@@ -403,11 +401,13 @@ stanbridgeprimary.co.uk
 ste-anne.org
 stmaximin38.fr
 stolnica.si
+stoppingpoints.com
 stvincentspune.com
 subs.com
 sunwin.deals
 svetlans.cz
 swhosting.com
+syt.ru
 tactics.ne.jp
 taipeiexchanges.com
 takaoka-shinkin.co.jp
@@ -416,7 +416,6 @@ taylermalsam.com
 terengganu.gov.my
 thanihumanitarian.org
 thecardiologyadvisor.com
-thedambook.com
 thehouseofsmiths.com
 thenas.org.uk
 thenorwichsociety.org.uk
@@ -430,7 +429,6 @@ thieledaniel.de
 thorcentral.com
 tom.travel
 tonyzielinski.com
-toolkit.com
 topnews.de
 toryo.or.jp
 touchepasamapote.be
@@ -476,6 +474,7 @@ womeninit.ru
 womensausopen.com
 wpsm.com
 wreakhavochorrorfilmfest.com
+xoilactv24h.io
 xumuren.com
 yarcube.ru
 yelp.com.mx

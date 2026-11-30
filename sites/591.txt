@@ -5,7 +5,6 @@
 90253430.xyz
 abrahamhegy.hu
 acbase96seveso.it
-actiprosoftware.com
 adl.com.tr
 aduzav.com
 aeps.es
@@ -14,7 +13,6 @@ ai-checker.nl
 aladom.fr
 ald-monaco.org
 alexander-marcus.com
-alexmaccaw.co.uk
 alicefryling.com
 all-connect.jp
 allenjoie.fr
@@ -136,7 +134,6 @@ domforum.de
 dominique-lemaitre.fr
 drdemetriusmoore.com
 drunkenbirdsfilm.com
-dvmnews.com
 dydpjxl.com
 easypanme.com
 eeif.org
@@ -153,7 +150,6 @@ eso1.com
 eurocasmedica.com
 europeecologie.eu
 eveningsphere.com
-ex88bs.com
 f2a.org
 f600.cn
 faculdadedinamica.com.br
@@ -171,6 +167,7 @@ floridahumanities.org
 flowerdesign.cz
 fondazioneamendola.it
 fortsheridan.com
+fpv24.com
 franziskuswerk.de
 fundforteachers.org
 futureonline.uk
@@ -254,7 +251,6 @@ leerdammer-summerclub.fr
 lelocle.ch
 leshalles69.fr
 lickelevator.com
-lincahqq.net
 llm.lv
 llproducts.com
 longhoo.net
@@ -293,7 +289,6 @@ mz6.net
 natashamuhanji.com
 natural-dog-health-remedies.com
 ncttjj.com
-ndali.app
 needhamchurch.org.uk
 nevsehir.edu.tr
 nextnetworkdirect.nl
@@ -334,6 +329,7 @@ parquelaaraucana.cl
 partnershipagainstcancer.ca
 payloadgrind.com
 pentanglepromotions.com
+phzgz3i.mom
 pjlabs.com
 playfestival.de
 pmg.lv
@@ -347,7 +343,6 @@ projectnewsoasis.com
 pulseapp.com
 pum-tech.co.kr
 pzzmd.cn
-qmixers.com
 quanted.ai
 rambles.net
 rebootbox.cz
@@ -384,6 +379,7 @@ shritaijaleducations.com
 shzu.edu.cn
 sianpottok.com
 simonwatkinson.com
+sivasxbayanlar.xyz
 skai-verwaltung.de
 slodrive.si
 slotsobserverupdatehub.us
@@ -392,7 +388,7 @@ smsticket.cz
 sneakersbistrovt.com
 sofitelmacau.com
 sohnokai.com
-sonypictures.com = 20 million miles to earth|after earth|cave|columbia tristar motion picture group|daddy day camp|deuce bigalow: european gigolo|don't breathe 2|dumb money|fifth element|finding forrester|ghostbusters: frozen empire|le cinquieme element|le cinquième élément|prom night|ratchet & clank: going mobile|rent|resident evil|resident evil: the final chapter|sony pictures motion picture group|sony pictures releasing|spmpg|stealth|stuart little|stuart little 2|the cave|the fifth element|the grudge 2|the mothman prophecies|the muppets take manhattan|the replacement killers|the smurfs 2|the swan princess|一家之鼠|一家之鼠超力仔|吉屋出租|吉屋出租電影版|咒怨2|哈拉猛男秀2：歐亞種馬|地球過後|天蛾人|天蛾人的預言|天鵝公主|奶爸集中營|屏住呼吸2|布公仔揚威百老滙|心灵访客|心靈訪客|惡靈古堡6：最終章|惡靈古堡的電影系列|惡靈古堡系列電影|惡靈古堡：最終章|憨直舞男2之欧洲种马|憨直舞男2之歐洲種馬|戇直舞男2|捉鬼敢死隊：冰封魅來|智能殺機|暫時停止呼吸2|替身杀手|木偶出征百老匯|木偶出征百老汇|末日1000年|機戰未來|海盜王之超級無敵大作戰|海賊天團3d|爸爸閉夏令營|玩謝華爾街行動|生化危機系列電影|生化危機：終極屍殺|異底洞|神奇海盗团|笨錢效應|第五元素|精灵鼠小弟|精灵鼠小弟2|精靈鼠小弟|索尼影业电影集团|索尼影业集团|索尼影業娛樂電影集團|索尼影業發布|索尼影業集團|索尼影業電影集團|索尼影視娛樂電影集團|索尼影視影業集團|索尼影視集團|索尼影視電影集團|索尼影视娱乐发行公司|索尼影视娱乐电影集团|绝密飞行|與你共舞|舞夜驚魂|蓝精灵2|藍精靈2|藍色小精靈2|血仍未冷|超能敢死队：冰封之城|追命慌言|重返地球|隔窗友緣|魔窟|魔鬼剋星：冰天凍地
+sonypictures.com = 20 million miles to earth|after earth|cave|columbia tristar motion picture group|daddy day camp|deuce bigalow: european gigolo|don't breathe 2|dumb money|fifth element|finding forrester|ghostbusters: frozen empire|i know what you did last summer|le cinquieme element|le cinquième élément|prom night|ratchet & clank: going mobile|rent|resident evil|resident evil: the final chapter|sony pictures motion picture group|sony pictures releasing|spmpg|stealth|stuart little|stuart little 2|the cave|the fifth element|the grudge 2|the mothman prophecies|the muppets take manhattan|the replacement killers|the smurfs 2|一家之鼠|一家之鼠超力仔|吉屋出租|吉屋出租電影版|咒怨2|哈拉猛男秀2：歐亞種馬|地球過後|天蛾人|天蛾人的預言|奶爸集中營|屏住呼吸2|布公仔揚威百老滙|心灵访客|心靈訪客|惡靈古堡6：最終章|惡靈古堡的電影系列|惡靈古堡系列電影|惡靈古堡：最終章|憨直舞男2之欧洲种马|憨直舞男2之歐洲種馬|戇直舞男2|捉鬼敢死隊：冰封魅來|是誰搞的鬼|智能殺機|暫時停止呼吸2|替身杀手|木偶出征百老匯|木偶出征百老汇|末日1000年|機戰未來|海盜王之超級無敵大作戰|海賊天團3d|爸爸閉夏令營|玩謝華爾街行動|生化危機系列電影|生化危機：終極屍殺|異底洞|神奇海盗团|笨錢效應|第五元素|精灵鼠小弟|精灵鼠小弟2|精靈鼠小弟|索尼影业电影集团|索尼影业集团|索尼影業娛樂電影集團|索尼影業發布|索尼影業集團|索尼影業電影集團|索尼影視娛樂電影集團|索尼影視影業集團|索尼影視集團|索尼影視電影集團|索尼影视娱乐发行公司|索尼影视娱乐电影集团|绝密飞行|與你共舞|舞夜驚魂|蓝精灵2|藍精靈2|藍色小精靈2|血仍未冷|超能敢死队：冰封之城|追命慌言|重返地球|隔窗友緣|魔窟|魔鬼剋星：冰天凍地
 spottrupborg.dk
 stadt-ruedesheim.de
 starvisiontech.com
@@ -406,7 +402,6 @@ superguide.com.au
 supersurvey.com
 suricata.io = suricata
 susquehannahealth.org
-swedenborgdigitallibrary.org
 swim3.ru
 swisse.com.au
 symfuni.dk
@@ -423,6 +418,7 @@ the-horns-of-happiness.com
 the4.co
 thearzner.com
 theaterregensburg.de
+theblowup.co
 theoccidentalnews.com
 theshins.com
 ticons.pl
@@ -452,6 +448,7 @@ viewmodern.uk
 viggoslots-casino-fr.com
 villageofmilladore.com
 villerest.fr
+vindstort-casino.net
 viratti.ru
 virellasweets.com
 vitema.gov

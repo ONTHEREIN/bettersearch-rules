@@ -16,6 +16,7 @@ aldobravo.cl
 alibaba-inc.com
 alliancebank.com.my
 alloresto.fr
+alphastructural.com
 am970wwyo.com
 amberspanks.com
 amerika21.de
@@ -32,6 +33,8 @@ autreche.fr
 aux-ltd.co.jp
 azendo.co
 azulaodocariri.com
+bahiscasino502.com
+bahiscasino505.com
 barryprigat.com
 basixonline.net
 bazitainspeksindo.com
@@ -307,9 +310,9 @@ nahoumcohen.com
 nanaimoblues.ca
 narrenzunft-tettnang.de
 narumiya-online.jp
-nateland.com
 nationalopera.gr
 naturegrid.org.uk
+nearlend.io
 neko-tomo.net
 netjaunt.com
 netne.net
@@ -337,11 +340,9 @@ outlyer.com
 pankasz.hu
 patriciacelan.com
 pdfprof.com
-penaltyshootoutgame.de
 pesser-shop.de
 philipcordery.fr
 pipacastello.com
-pkvgamesresmi.com
 plumbersandpipefitterslocalunion94.com
 plundervolt.com
 polinagriffith.com
@@ -447,7 +448,7 @@ treehouseyokohama.com
 trespaderne.com
 trinityonhale.ca
 tristancabello.com
-tsv1860.de
+tsv1860.de = 1860 munich|1860慕尼黑|1860慕尼黑足球俱乐部|1860慕尼黑足球俱樂部|1860慕尼黑足球會|tsv 1860 münchen|慕尼黑1860|慕尼黑1860足球俱乐部
 turnbackhoax.id
 twopointhospital.com
 ukhca.co.uk

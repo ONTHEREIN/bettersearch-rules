@@ -14,7 +14,6 @@ aleksanbk.netlify.app
 allan-bergius.de
 allianz.ru
 alqudstheory.org
-alt-link.me
 ambafrance.org
 americanobserver.press
 ameritech.net
@@ -56,7 +55,6 @@ bestelitelinepoint.nl
 bichong.top
 biesdorf-center.de
 bigvinrecords.com
-bionj.org
 birkintree.com
 bitmymoney.com
 bitsgap.com
@@ -116,7 +114,6 @@ cwanderson.org
 cybervexar.com
 cyberwize.com
 cyclingwithoutage.org
-dailynohu2.com
 danchmielinski.com
 danidaniels.com
 danielschlegel-umweltstiftung.org
@@ -132,7 +129,6 @@ distriktstandvarden.se
 diyaudio.com
 dmv.nl
 dorchester-abbey.org.uk
-doublestarkasina.sk
 drchecker.net
 drpdc.org
 dutyfree24.com
@@ -144,6 +140,7 @@ elfhosted.com
 elisabethrodrigues.com
 elusa.fr
 endofthefork.com
+endsan.com
 entityframeworktutorial.net = ado.net ef|ado.net entity framework|entity framework
 env3d.org
 epaper.fi
@@ -284,7 +281,6 @@ mbhci.org
 mcc.es
 mclanahan.com
 mehdikarampour.com
-metabet143.com
 meurtrieres.com
 mgb.gov.ph
 mha.co.uk
@@ -299,6 +295,7 @@ mostshocking.tv
 mpti.ru
 mrplay-de.com
 mrrebates.com
+museum-eslohe.de
 muzeum-valasskeklobouky.cz
 mws.sg
 mylittleparis.com
@@ -362,7 +359,6 @@ raion.io
 raizo.com.my
 ratesetter.com
 readingcinemas.com.au
-redspin-australia.com
 reindeermetal.org
 renardy.com
 restaurantrebel.dk
@@ -385,6 +381,7 @@ scvistula.soccer
 seaman.or.kr
 selkbagusa.com
 serrestaurantecr.com
+setrabet650.com
 sheet.new
 shknet.de
 simgavan.ru
@@ -472,7 +469,7 @@ wascholtenschool.nl
 wbihtv29.com
 wenxian.gov.cn
 westernwatersheds.org
-weverse.io = enhypen|seven|weverse
+weverse.io = enhypen|seven|sophiakimmartinez|weverse
 wildmadagascar.org
 willvarley.com
 worldcupvargarda.se

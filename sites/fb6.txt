@@ -78,7 +78,6 @@ chathamthisweek.ca
 chatsworth.com.sg
 chaucerplc.com
 checkmatjiujitsu.com
-cherylrichardson.com
 chickenroad2jeux.fr
 chinasprout.com
 christdenied.com
@@ -104,6 +103,7 @@ country1053.ca
 crowdcube.com = crowdcube|crowdcube.com
 csauct.in
 cuc.ca
+curvetomorrow.com.au
 dacheckerfree.website
 darkai-lab.com
 dcscience.net
@@ -132,7 +132,6 @@ elizabethwarren.com
 enconvo.com
 entasyonline.com
 erickuijpers.nl
-europenews.co
 falknerhaus.at
 familyservices.org.au
 fashionbalilegian.com
@@ -175,6 +174,7 @@ goldmax360.com
 gosdat.online
 gplx.gov.vn
 grandhotelsiva.it
+grandmondial-ontario.com
 graniteymca.org
 greenbelly.co
 greenhouseschoolwebsites.co.uk
@@ -319,6 +319,7 @@ odeonpoliteama.it
 oelhaus-h-r.de
 oerterp.nl
 ogurahirokazu.com
+oleron.fr
 onecash365.com
 openarena.ws = openarena
 oppodigital.com
@@ -332,7 +333,6 @@ pennywarner.com
 pioneerplace.com
 plaindealer-sun.com
 plantmuseum.com
-play178-f88ab.com
 pocketsband.net
 podiumwrap.co.uk
 poeson.ch
@@ -357,7 +357,6 @@ rfe.dk
 riseupsinging.org
 rkmhos.org
 rndworks.com
-romancasino1.org
 rooseveltcounty.com
 rosecourthtl.co.jp
 rotarymeansbusiness.org
@@ -379,11 +378,9 @@ sdtbu.edu.cn
 sdwu.edu.cn
 seicane.com
 septiemefactory.com
-sevenplaycasino-au.com
 shirakavia.am
 shreksuperslam.com = shrek superslam|史瑞克超級衝擊|怪物史莱克2|怪物史莱克：超级撞击
 shzxaa.top
-sibyllenbad.de
 sinar.ru
 sirromet.com
 slingocasinotipsuk.com

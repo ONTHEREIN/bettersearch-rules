@@ -41,6 +41,7 @@ at-jam.jp
 atlantkommitten.se
 aubonheurdujour.net
 austere.org
+autoid.pl
 autonlab.org
 avtokampi.si
 ayjackson.ca
@@ -65,7 +66,6 @@ bexley.fr
 bgmonline.net
 billysband.ru
 bitbo.io
-bitext.com
 biuronogalska.pl
 bjseedu.com
 blaisendala.com
@@ -90,6 +90,7 @@ britvipstore.uk
 bruno-sanfilippo.com
 busrc.com
 bustingbrackets.com
+bydunton.com
 cambojanews.com
 cancercareontario.ca
 captainchain.co.uk
@@ -131,6 +132,7 @@ crusadocasino.ca
 crystalpresspath.nl
 ctrlv.cz
 currentsnewmedia.org
+daga88.wiki
 datajitu.help
 davidelacara.nl
 degantel.nl
@@ -159,6 +161,7 @@ etcvenues.com
 eugeniogiani.it
 euroganaderia.eu
 euville.fr
+fatbtc.com
 fbstib.org
 fcmamer32.lu
 feministcurrent.com
@@ -175,13 +178,13 @@ forum-studie.de
 fsxwwj.com
 ftm-cgt.fr
 fundacioneducacioncatolica.com
-furniturepick.com
 fusepoint.com
 futurea.de
 fx.land
 gaijin.at
 garysinisefoundation.org
 gavang4.tv
+gem88.fun
 geniebench.ai
 getmashed.net = mashed|mashed: drive to survive|mashed: fully loaded
 gloriavictisgame.com
@@ -257,6 +260,7 @@ kennethsnelson.net
 keyingredient.com
 kezina.ru
 kiinteistotahkola.fi
+king88.luxe
 kipawa.ca
 kishorebiyani.com
 kitchenkocktailsusa.com
@@ -369,6 +373,7 @@ pravonapravdu.sk
 premiersoundfactory.com
 primepathpoint.com
 prviet.com.vn
+pshistoricalsociety.org
 pwkvmc.com
 qube2game.com
 radio19.it
@@ -376,6 +381,7 @@ radiofrance-podcast.net
 rakumachi.co.jp
 raleighmag.com
 rangerdesign.com
+rcasino-uk.com
 rdv-iitd.com
 recyclivre.com
 regent.edu
@@ -400,9 +406,11 @@ san-clemente.org
 sanriku-broadnet.co.jp
 santabrigida.es
 satellitezone.co.uk
+sbobet.rest
 schahina-gambir.de
 scriven.com
 scsita.org
+scunci.com
 sdcl.org
 seaman.com.ua
 secretrecordslimited.com
@@ -410,7 +418,6 @@ seedskidsworship.com
 seonnahong.com
 shirofan.com
 shmoer.com
-sikkimmgames.com
 simbucentral.com
 sjsy04.com
 slotexocasino-ca.com
@@ -439,7 +446,6 @@ takamoto-katsuta.com
 tannenhof.de
 technischweekblad.nl
 techxetra.org
-terminales.fr
 termosystem.pl
 tffk.no
 thaihippoair.com
@@ -490,6 +496,7 @@ viessmann-climatesolutions.com
 view.co.uk
 virtualcasino-fr.com
 visitukraine.today
+vizebet386.com
 volksuniversiteitamsterdam.nl
 vvveb.com
 w7s888.cn
@@ -500,6 +507,7 @@ watervillepediatrics.com
 wauiz.com
 wilkes.edu
 winspiritau.com
+woinos.ch
 wowcasinos.ro
 writersofthewest.net
 xotsrcf.com
@@ -513,4 +521,3 @@ zailaboratory.com
 zee7questions.top
 ziporyn.com
 zonadecomfort.ro
-zuppler.com

@@ -176,12 +176,12 @@ gkservices.com
 global-taxfree.com
 globalconsultingedu.com
 globalworlddirect.nl
+goldenagegamers.com
 guidesocietyblog.uk
 gutsandgoals.com
 gwttllc.com
 hageten.com
 hamptonhigh.org.uk
-hargabumi.com
 hartrans.gov.in
 hasuiketoru.jp
 hatefreeheroes.com
@@ -210,7 +210,6 @@ imafestival.co.uk
 implementationscience.com
 impressive.com.au
 in-pro.de
-infinit.sh
 infuse.com
 inkedblade.net
 inmantheatre.org
@@ -368,7 +367,6 @@ quadram.ac.uk
 queensbp.org
 radmetron.com
 rakoo-casino.com.de
-ravaslot.net
 rebekkaowe.dk
 rec.gov.by
 recruitit.ru
@@ -418,6 +416,7 @@ sol-seraph.com
 spbsseu.ru
 springpod.com
 squadcard.app
+stack.directory
 stadt-hofheim.de
 stanthonyshs.org
 starcasino-de.com.de

@@ -102,7 +102,6 @@ dacheckers.space
 daisycms.org = daisy
 datanormandie.fr
 defillama.com
-delphos.co
 derechaim.com
 dgac.cl
 dgwmp.de
@@ -125,8 +124,8 @@ essayontime.com
 euro-youth-hotel.at
 evinfrastructurenews.com
 exploringthenorth.com
-fairlandsdental.co.uk
 family-game-online-be.com
+fastort.at
 fbu.org.uk
 fcaarau.ch
 fcm47.fr
@@ -268,6 +267,7 @@ mavlink.io
 maydayrescue.org
 meganhmackenzie.com
 meister-bafoeg.info
+mekavo.com
 melsc.co.jp
 metronomefestival.cz
 mid-wayregional.com
@@ -304,6 +304,7 @@ nohu.clothing
 non.world
 norsk-tysk-selskap.no
 norwichknights.co.uk
+nostr.at
 nurbits.com
 nyhfr.com
 ocabc.org
@@ -334,6 +335,7 @@ pcd.org.hk
 peacock-panache.com
 peopleapp.com
 pessoacomdeficiencia.gov.br
+pinkbirdblog.com
 plaidonline.com
 planetwin365casino-de.de
 plegt-vos.nl
@@ -420,7 +422,6 @@ szhkzsgc.com
 taletrailsphere360.com
 taylor.com
 teenmag.com
-telecomtw.com
 tenbytwenty.com
 textrazor.com
 theburningdead.com
@@ -432,7 +433,6 @@ thns.org
 tickethome.at
 tiesihulan.com
 tinyfun.io
-tnfnorth.com
 toormix.com
 tourdefrancegokkennl.com
 tracks-movie.com
@@ -477,6 +477,7 @@ yekaterinburg1.ru
 yourcatholicradiostation.com
 yrt188.cn
 yuheimiura.com
+zeko010.com
 zentyal.org
 zombillionnl.nl
 zvk-dbr.de

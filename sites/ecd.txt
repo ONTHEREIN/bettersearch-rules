@@ -11,6 +11,7 @@ acemaddox.com = flying tigers: shadows over china
 admiralbet-app.co.it
 adnanalsayegh.com
 adventuringgentleman.wordpress.com
+aelert.net
 aguri-p.com
 aire.aero
 ajmedicals.in
@@ -25,6 +26,7 @@ annanorth.net
 area120.com
 arona.travel
 ashleyleewong.com
+assolutamente.org
 atlantasharks.com
 atlasschuhe.de
 atm.pl
@@ -70,7 +72,6 @@ cglife.com
 challenge-des-moniteurs.fr
 chanellesladics.com
 checkingoutmywigwam.com
-chicken-road.black
 chrisbeetles.com
 chromecast.com = chromecast|google chromecast
 ci.com
@@ -94,7 +95,6 @@ damagedbug.com
 damienthorne.com
 darkhopethegame.com
 debbiidawson.com
-democracyweb.org
 democratsofindianriver.org
 deutsches-spionagemuseum.de
 didier-lodieu.fr
@@ -158,7 +158,6 @@ gdfsgfdb.cn
 gdjs.org
 glynhopkin.com
 goldenwagerplus.com
-goliathcannagar.com
 gordaolanches.com.br
 gordiscos.com
 gorspa.org
@@ -226,7 +225,6 @@ lambdageneration.com
 langfarms.com
 lantern.io = lantern|蓝灯|藍燈
 laserklinik.de
-laundrysofasidoarjo.com
 laurentbouty.com
 lbah.com
 leader.co.jp
@@ -358,6 +356,7 @@ sjzc.edu.cn
 skydisc.jp
 slotsofvegas-ca.ca
 slrclub.com
+smartcredit.io
 sobinvestigacao.com
 sol-casinos.com
 solidspinsonline.nl
@@ -367,6 +366,7 @@ spelklubbencasino-se.se
 spirefterskole.dk
 springbok-uk.com
 stanhopeumc.org
+startupmoldova.digital
 stcatherines.net.au
 stmargaretmary.co.uk
 storno.co.uk
@@ -405,6 +405,7 @@ uib.ai
 urbancoinpulse.uk
 uscgq.com
 valetrecords.com
+vantagequill.com
 vapiano.lt = vap marketing gmbh|vapiano|vapiano se
 vavada55365.shop
 veltins.de

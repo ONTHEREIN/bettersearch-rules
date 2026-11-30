@@ -25,7 +25,7 @@ alice8833.com
 alldh.cn
 almapost.nl
 alphacentermedia.it
-americasarmy.com = aa3|america's army|美國陸軍|美國陸軍系列|美國陸軍遊戲|美國陸軍遊戲系列|陸軍遊戲計畫
+americasarmy.com = aa3|america's army|america's army 3|美國陸軍|美國陸軍系列|美國陸軍遊戲|美國陸軍遊戲系列|陸軍遊戲計畫
 amisdupeintreandreeven.com
 andy-crouch.com
 annalena-baerbock.de
@@ -44,7 +44,6 @@ aspnetjournals.org
 astemplates.com
 atalante.fr
 auriumax.com
-australiancasinosusingpoli.com
 austswim.com.au
 avantihotel.vn
 avporn.co
@@ -136,7 +135,6 @@ deepbook.tech
 dekalash.com
 devengreen.com
 devoxx.co.uk
-dinamobet2.com
 dipago.de
 disk-image.com
 djluckandmcneat.com
@@ -149,6 +147,7 @@ dragonhammer.com
 dragonsrfc.wales
 dreamingandsleeping.com
 dsemh.cn
+dsoswaykanan.org
 dtvtabak.de
 dust514.com = dust 514|dust 514 recruitment ads|eve: dust 514|塵埃514|尘埃514
 dvarmalchus.org
@@ -183,6 +182,7 @@ formancity.org
 fpa.com.br
 francoise-laroche.be
 fritz-winter-stiftung.de
+fromagesdesavoie.fr
 fungki.com
 gabrielfigueroa.com
 game-mill.com
@@ -211,10 +211,10 @@ hbydsy.com
 heimdallresearch.com
 help.org
 hobbie-rhodo.de
-homecrest.com
 horicketrubicky.cz
 hotel-podzamcze.com
 howtomonetizeyouraudience.com
+hrpolska.pl
 humana.com = humana|美國哈門那公司
 hyperechelon.com
 hypergambleplus.com
@@ -317,7 +317,6 @@ mikechambers.com
 mindclick.store
 missfit.ru
 mitula.co.uk
-mobro.io
 modernartoxford.org.uk
 montanagrill.com.br
 mostbet-az-oyun.com
@@ -329,7 +328,6 @@ mulberry-handbagsoutlet.org.uk
 multimediatechnology.at
 mymarky.ai
 mymcmurray.com
-myrtoapostolidou.com
 mzcr.cz
 nanohub.org
 nasrblog.ir
@@ -358,6 +356,7 @@ orangefldemocrats.com
 ormsund.no
 ourresearch.org
 pakistan.org.au
+palibu.org
 palixfoundation.org
 palladianroutes.com
 pamelahudson.net
@@ -387,6 +386,7 @@ r3plica.space
 randx-super.ru
 randyblue.com
 rb-illustrierte.at
+recruitment.news
 relyance.ai
 rentassistance.us
 rjnet.jp
@@ -450,6 +450,7 @@ stoneberry.com
 street-workout.kz
 subethaedit.de = subethaedit
 sumajestadmibandaelmexicanodecasimiro.com
+sunwin79.cc
 supersuper.com.hk
 suyuanleathers.cn
 tagomago.pl
@@ -461,6 +462,7 @@ temona.co.jp
 teplakuhnya.space
 terraderemences.com
 textnotizen.ch
+thelaprobateexpert.com
 thewoodfieldarms.com
 thomasius-club.de
 tidalravefestival.com
@@ -471,7 +473,7 @@ tomdunham.com
 toteme-studio.com
 toufikroyhan.com
 trafficpayment.com
-traveltrustit.com
+trutex.com
 tudortrust.org.uk
 twinkl.ca
 twsd-sa.de
@@ -525,6 +527,7 @@ zdravie.sk
 zeus-casino.com.ar
 ziegelei-museum.ch
 zimmer-group.com
+zj-jtest.com
 zora-bern.ch
 zpkz.kz
 zzgxrc.com

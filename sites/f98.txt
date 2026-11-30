@@ -4,7 +4,6 @@
 250free.com
 52455571.com
 542upup.tw
-567betvole.com
 66kbet.top
 abbeyprimary.co.uk
 acadie.ca
@@ -37,6 +36,7 @@ arthez-de-bearn.fr
 artofbowradio.com
 associazione-portasoprana.it
 auroraborealis.org
+automations.pro
 automne-en-normandie.com
 autonomicneuroscience.info
 ayeshagamiet.com
@@ -44,6 +44,7 @@ baurs.com
 bbiius.com
 bedetheque.com
 bedoma.se
+belzhd.info
 bernardherrmann.org
 bernardpras.fr
 bestadvisor.com
@@ -59,7 +60,6 @@ bordeaux7.com
 bottomlineinc.com
 boxing-tvs.fi
 br4science.com.br
-brinkleyfarms.com
 britgoldbridge.uk
 buergerstiftung-holzkirchen.de
 bukmekerexpert.com
@@ -71,8 +71,8 @@ canaldailyspot.nl
 capllebanon.org
 carloferreri.com
 casamuseoluigirossi.ch
+casino-aldi.com
 casino-circus.com
-casinoslot171.com
 cdnasynthesiskit.com
 cdrlabs.com
 cecchina.com
@@ -147,7 +147,6 @@ f5wc.com
 fantagio.kr = fantagio|fantagio entertainment
 fantastichandyman.co.uk
 farelhaus.ch
-fast-withdrawal-casino-in-canada.com
 fc-biberg.de
 fibroregistry.org
 fooddiscoveryapp.com
@@ -188,7 +187,6 @@ hallmarkchannelpress.com
 hanoimoi.com.vn
 hanwang.com.cn
 happy-jokers.ch
-hashiona.com
 hatchtide.co.uk
 havlikovaapoteka.cz
 hb88ti.com
@@ -214,6 +212,7 @@ independentespanol.com
 interactiveintel.com
 intgovforum.org
 iqsha.ru
+irpin.com
 isteconference.org
 istoreto.it
 izobilnoe-sp.ru
@@ -280,7 +279,6 @@ microformats.org
 mimesis-republic.com
 mindef.gov.bn
 molecularmedicineireland.ie
-mompamper.com
 monasteriodesobrado.org
 monkeymartonline.org
 moonwalk.ee
@@ -306,7 +304,6 @@ nielsvanderleest.com
 nirs.org.au
 njrcentre.org.uk
 novartis.com.br
-nrgbets.uk
 nyirgelse.hu
 oacc.cc
 obeclubisa.sk
@@ -424,7 +421,7 @@ sv-borussia-hannover.de
 tantaperu.com
 techiquira.com
 techrrival.com
-tecno-mobile.com = tecno mobile
+tecno-mobile.com = hios|tecno mobile
 textspuren.ch
 thebestchefawards.com
 thebunker.net
@@ -470,6 +467,7 @@ weberforsenate.com
 websitex5.com
 westfallschools.com
 wisia.de
+worldlytreasuresliquidators.com
 wubook.net
 wueck.de
 wurmbergturm.de

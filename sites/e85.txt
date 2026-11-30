@@ -23,7 +23,6 @@ alienantfarm.com
 allresco.com
 alstark.xyz
 alternatives-rurales.org
-althea-groupe.com
 altoadigewines.com
 ambbet.limited
 amigo959fm.com
@@ -35,6 +34,7 @@ annamccarthy.de
 another.co
 anthemtrust.uk
 antwerpgymnastics2013.com
+apfs.pt
 armedandgelatinous.com
 arrivalguides.com
 arrowmoc.com
@@ -163,6 +163,7 @@ ericwjon.es
 erytech.com
 eseltz.com
 esgtoday.com
+euro-schulen.de
 euti.org
 evisakenya.net
 fadeinpro.com = fade in
@@ -177,9 +178,7 @@ folschviller.fr
 forj.network
 fotografics.be
 freemuslims.org
-frenchkiss.com.im
 fullerdata.com
-futbol-libre.net
 gatesofolympusslot-hr.com
 gemeentemaastricht.nl
 gemeinde-eurasburg.de
@@ -245,7 +244,6 @@ karajanx.com
 kbs-kyoto.co.jp = kbs kyoto|kbs kyōto|kbs京都|kyoto broadcasting system|京都放送
 kdktsports.com
 kentlaw.edu
-keonhacai18.io
 keymachine.de
 khadamatweb.com
 kingofbzcc.com
@@ -287,12 +285,13 @@ lucanowag.com
 lugotto.it
 lukaholmegaard.dk
 lv8888cash.com
-lyonstreetfoodfestival.com
 magaz-kris-perehod-sbp.ru
+makrobet461.com
 manomano.com
 marabinajaimes.com
 marcel-adam.de
 massshootingtracker.org
+medscannet.ru
 meduzamusic.net
 melvin-gibbs.com
 mendable.ai
@@ -314,13 +313,16 @@ moz-dok.by
 mrpacho.net
 mxcity.cn
 mysnip.de
+mytra.ai
 narkolog-na-dom-balashiha13-3.ru
+navyleaders.com
 neolabgamepro.com
 newsdigitalmag.co.uk
 nextace.it
 nfsa.cz
 ngatiapakura.co.nz
 nicolafano.it
+nikatrash.art
 ninedee.com
 niyama.ru
 njpublicradio.org
@@ -351,7 +353,6 @@ pennmike.com
 phox.fr
 phumelela.com
 pillowsforthepeople.com
-piramida24.com.ua
 planika.it
 playnetbet.co.uk
 plazadeco.se
@@ -397,17 +398,16 @@ rosneft.com = rosneft|rosneft oao|俄罗斯石油公司|俄羅斯石油
 rotaract.kz
 rwxvf.cn
 sageneif.no
-saharmag.com
 sainstec.com
 sajamacut.band
 salinslesthermes.fr
 samuelemerino.com
 santiaoliaotian.com
-saverocity.com
 savethewhales.org
 scappooseairport.com
 scasd.org
 scoutsvictoria.com.au
+scyqcloud.com
 securecore.es
 senateurcabanel.com
 seoguru.nl
@@ -448,7 +448,6 @@ tekniknyanser.se
 tempsite.ws
 teploobmennik.ru
 ternant.fr
-thapcocdinhduong.com
 thayarunde.eu
 theatreworldawards.org
 thechangeupmovie.com
@@ -482,7 +481,6 @@ velkeripnany.sk
 viciousbiscuit.com
 videohistoryproject.org
 villemoisan.fr
-vinosdeabona.com
 voiron-international-short-film-festival.com
 vyvod-iz-zapoya-krasnoyarsk63.ru
 wendybird.com.au

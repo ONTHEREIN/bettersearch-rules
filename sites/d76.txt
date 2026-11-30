@@ -6,9 +6,11 @@ absolutemgmt.com
 acluhi.org
 adirondackgirlatheart.com
 admnburasy.ru
+adzuna.in
 aegis-hedging.com
 agrikomp.com
 akademiaplywania.com.pl
+aksharganeshkala.com
 albertocont.com
 alerteserieux.fr
 alexboylan.com
@@ -22,7 +24,6 @@ ancients.info
 andechacarreno.blogspot.com
 andrewklobucar.com
 angsterpecs.hu
-anixinyc.com
 ansfoundation.org
 antiquity.ac.uk
 aonehiphop.ru
@@ -37,14 +38,13 @@ aytovillamartindedonsancho.es
 az.ru
 bad-hoenningen-vg.de
 balmuda.com
-bbdy38.com
 beatricevallexxx.com
 beetween.fr
 belitsoft.com
 belusa.sk
 beneluxspoor.net
+benrrys-plaza.com
 bermuda.ch
-betwaycasinofrance.com
 bibbase.org
 bike-teile.de
 bisacn.com
@@ -66,7 +66,6 @@ britfruitjournal.uk
 browncow-mansfield.co.uk
 bukaprediksi.com
 buncit188.com
-buongiorno1982.com
 bushraansari.com
 buy-business-manager-verified.org
 bvhi.org
@@ -86,10 +85,10 @@ cefaleias-spc.com
 ceitec-sa.com
 celinaweil.de
 cemataro.com
+centiro.com
 chadsrogers.com
 chargeyourcar.org.uk
 checkersarena.io
-chickenroadsspelen.nl
 chinahkphoto.com.hk
 chojno.pl
 ciefc.com
@@ -192,6 +191,7 @@ gratis.be
 grecotel.com
 guyon-avocat.fr
 hailiang.com
+hatayruzgari.com
 havencpc.co.uk
 havnensperle.dk
 hbjszz.com
@@ -199,6 +199,7 @@ herecomesthesunblog.net
 heron.at
 herspaceholiday.com
 hetbrouwdok.nl
+hits.news
 horizonsteps.fr
 hotel.com
 hoteltermemerano.it
@@ -309,7 +310,6 @@ nelsonhenricks.com
 networkmarket.uk
 newsload.ca
 ninhbinh.gov.vn
-nknkhk.com
 novaexchange.com
 nspjkety.pl
 nye-casinoer.dk
@@ -429,7 +429,7 @@ techicoo.com
 tenderlovingempire.com
 thedemlabs.org
 thedials.co.uk
-ti-media.com
+ti-media.com = international publishing corporation|ipc media|ipc media社|ipc媒体|ipc媒體|ti media|time inc. uk|ti传媒|ti媒体|ti媒體|国际出版公司
 tif.se
 tinho.net
 tintra.net

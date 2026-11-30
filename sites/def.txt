@@ -29,7 +29,6 @@ anet.be
 angkawin.sbs
 appatdeloup.ch
 arsu.kz
-asut.ch
 athis.fr
 auriac-sur-vendinelle.com
 balatonfenyves.hu
@@ -67,7 +66,7 @@ cardmates.ua
 carequality.org
 carolinaarthritis.com
 casaovellablava.com
-cashpotjocuri.ro
+casino-zonder-cruks-netherlands.nl
 castanet-tolosan.fr
 cbfs.com.br
 cbnrp.com.br
@@ -115,7 +114,6 @@ e-theca.net
 eastfremantlelacrosse.com
 ebookbrowse.com
 ecowapp.org
-edebiyatfakultesi.com
 eklohotels.com
 electionprojection.com
 elegia.fr
@@ -129,6 +127,7 @@ estin.dz
 evml.ee
 evolvingearth.org
 existenz.no
+extelinsights.com
 exterio.ca
 fab.industries
 fabianruperti.com
@@ -360,7 +359,6 @@ pleasingfungus.com
 pleasuresnow.com
 poclad.org
 pokecardex.com
-polarstudios.se
 politeamapc.com
 ponsonbyarms.com
 pouncelight.games = tiny glade
@@ -387,8 +385,10 @@ rmhcrochester.org
 rosiamontana.org
 rubeandrake.com
 ryannapoleon.com
+s8top.win
 sab.com = sab|sabb|saudi awwal bank|saudi british bank|沙地英國銀行|沙特英国银行|沙特英國銀行
 saintsabina.org
+saltcorn.com
 sannidalil.no
 sartorius-lab.ru
 sarugbylegends.com
@@ -430,7 +430,6 @@ stevnsfort.dk
 stockfreeimages.com
 stpr.com
 sugarlands.com
-symplax.app
 t-tanimoto.net
 tactustherapy.com
 tamemap.net
@@ -453,6 +452,7 @@ toolonvesa.fi
 topnutritioncoaching.com
 topsmarkets.com
 totogaming.org.ro
+tourbon.com
 transparencia.org.ve
 traveldeal.nl
 tropical-islands.de

@@ -35,8 +35,10 @@ atbjunkies.com
 average.org
 awesomeokanagan.com
 aytogarrafedetorio.es
+bachelorsdegreecenter.org
 badacsonytordemic.hu
 badfamilypov.com
+bandsaboutmovies.com
 bankingdecision.com
 banks-designs.com
 barbara-ungepflegt.com
@@ -55,7 +57,7 @@ bitt.com
 blagatunde.hu
 blockbusterdigest.co.uk
 bluemsx.com = bluemsx
-bluewaysw.de = geos
+bluewaysw.de = breadbox ensemble|freegeos|geos|geoworks ensemble|new deal office|pc/geos|pc/geos ensemble
 bmmcrg.com
 bobbyhadz.com
 boiledbhoot.org
@@ -118,21 +120,18 @@ distribfilms.com
 divanoprod.com
 divinefire.net
 divisionbyzero.se
-dmeofamericainc.com
 dobrichov.cz
 docc-borsbeek.be
 domperycin.com
 drgreene.com
 drivelo.be
 drumloopai.com
-dynamicgridcouncil.com
 e-mihara.info
 eanrw.eu
 edenred.co.uk
 edetailing.cn
 egston.com
 eijerkamp.nl
-eipss-eg.org
 ejidv.cn
 el-zarape.com
 elong.com = elong|艺龙|艺龙网|藝龍|藝龍網
@@ -143,7 +142,6 @@ entrevras.ru
 equalityhumanrights.com
 esos-project.com = enterprise storage os
 esquerravalenciana.com
-euphoria-wins.org.uk
 evas-arche.de
 eventim.com.br
 exeterfalcons.com
@@ -204,7 +202,7 @@ indonesie.nl
 inputs-outputs.org
 ioc-unesco.org
 iriwf.ir
-it-hotels.com
+itechate.com
 ivorycast.co.uk
 j-streetjazz.com
 jackbit.ro
@@ -235,7 +233,6 @@ ksmacha.pl
 kvarnstrands.com
 ladywellprimary.org.uk
 laurasoltis.com
-le-caprice-lyon.fr
 leafloftvillage.com
 leandroerlich.com.ar
 leclairdegenie.com
@@ -264,7 +261,6 @@ mattcalvert.com.au
 maxpinchard.fr
 mdx.cat
 meadvillelibrary.org
-medicarevideoguide.com
 melbet545256.top
 mercuryeng.com
 meteo-ploeger.de
@@ -277,10 +273,10 @@ miyamoto-net.net
 modernreelsspace.com
 mods.org
 moveboks.dk
-mrnewton.net
 muezzastore.com
 muny.org
 museodelcanal.com
+mybargains.directory
 mybikaner.com
 mycitymed.com
 mytastegroup.com
@@ -305,7 +301,6 @@ oberuzwil.ch
 oerei.nl
 olarila.com
 omroeptilburg.nl
-online-audiokniga.com
 opedge.com
 opendataforsomalia.org
 openflights.org
@@ -389,8 +384,6 @@ spp.rs
 spp.sk = slovenský plynárenský priemysel|slovenský plynárenský priemysel, a.s.|spp
 staceyapp.com
 startpeople.fr
-staytunedmag.com
-sunwinn.click
 sus09.de
 sy242yy.com
 szakacsi.hu

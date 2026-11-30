@@ -1,4 +1,3 @@
-00257.co
 44tonnes.com
 889993249.xyz
 933nashicon.com
@@ -9,6 +8,7 @@ abentertainment.tv
 acker.co
 acmel.nl
 adamdejans.com
+adobsicianjurkota.com
 advokatwatch.no
 afraid.movie
 agroinfo.bg
@@ -37,6 +37,7 @@ athleticclub.com.br
 atlasgaming.ca
 atlasmolding.com
 atriyaindustry.com
+auto64.ru
 avep.es
 avermont.us
 azivmedics.com
@@ -47,7 +48,6 @@ beallsinc.com
 beingpeterkim.com
 beverleyhigh.net
 bezruci.cz
-bezvavlasy.cz
 bhag.de
 bigin.io
 billionphotos.com
@@ -198,6 +198,7 @@ hansegede.dk
 harefieldprimaryschool.net
 hashtelegraph.com
 hautetime.com
+hedonia.com
 hellobrink.co
 herverenoh.com
 highdapachecker.site
@@ -252,7 +253,6 @@ laligaclub.com.cn
 landevennec.fr
 landofpuregold.com
 lapatriaenlinea.com
-lasting-winz.org
 lazerdim700.com
 leartik.eus
 legalforce-cloud.com
@@ -263,7 +263,6 @@ liberation.com
 lilith.com = afk journey|剑与远征：启程|劍與遠征：啟程
 linstranslations.com.br
 linuxmusicians.com
-literature.org.cn
 littledavidwilkins.com
 lloydslistdcn.com.au
 lnsjkx.com
@@ -278,6 +277,7 @@ mairie-taulignan.fr
 malankaraorthodoxchurch.in
 maruhan.co.jp
 masllorenc.cat
+maxbetcasino-ro.com.ro
 maylingsu.com
 mcewenforiusd.com
 mejorescasinos-online-argentina.com
@@ -310,7 +310,6 @@ nanit.com
 nazara.com
 nbjf.no
 neorollpointzone.nl
-neutrinos.com
 newmont.com = newmont corporation|newmont mining corporation|紐蒙特礦業|紐蒙特礦業公司|纽蒙特矿业
 nextflywebdesign.com
 nfljerseybrand.com
@@ -365,7 +364,6 @@ robertpisar.cz
 roca.pl
 roumu.com
 rupto.ru
-sabercultural.com
 saihokukan.com
 samorzad.gov.pl
 sand.ee
@@ -456,9 +454,8 @@ valentim.pt
 vekbearing.com
 verifiedmovers.com
 vfactory-web.jp
+viggoslotscasino365fr.com
 viitasaarenseurakunta.fi
-vik-energies.fr
-voceplatforms.com
 volse.no
 waldronlab.io
 wca-sa.org

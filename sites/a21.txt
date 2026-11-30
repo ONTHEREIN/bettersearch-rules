@@ -103,7 +103,6 @@ colasricard.net
 colegioelmolino.com
 coles.com.au = coles|coles supermarkets|coles超級市場
 comprar-cartadeconducao.com
-configbellaenglish.com
 consertasmart.com
 coronelli.org
 coubon-mairie.fr
@@ -166,6 +165,7 @@ flagfen.org.uk
 foreignbulletin.co.uk
 francescopaola.com
 freeaikeyapi.com
+freybet152.com
 friends.ca
 fundacionazara.org.ar
 furrondy.net
@@ -182,7 +182,6 @@ glassdoor.at
 glcnmusic.org
 gnossmusic.com
 godawex.eu
-goldspin.games
 gollerbach.de
 gonzalezinfo.com
 goodfound.in
@@ -203,6 +202,7 @@ haywardwilliams.com
 hdradio.vn
 healthchecks.io
 healthpartners.com
+heatedaffairs.com
 henryakissinger.com
 heroescare.org
 hidalgocounty.us
@@ -222,6 +222,7 @@ investra.io
 ioscm.com
 ipm.edu.mo
 isen-nantes.fr
+jaabets.nl
 jaakkimansanomat.fi
 jbtools.com
 jennholloway.com
@@ -250,6 +251,7 @@ kenyaembassyisrael.com
 kesythe.gr
 ketorecipeswap.com
 keunhong.com
+kidsdecoshop.nl
 kingriot.us
 kingsacademy.org
 kingslandceacademy.co.uk
@@ -282,11 +284,9 @@ ligier.fr
 lindenwoods.cc
 litpremia.by
 luceram.fr
-lucky-dollar.co
 luckybetcasino.dk
 lutontownladiesfc.co.uk
 lwn3d.com
-mansion-m88.com
 marcoshair.nl
 mariaederaspadoni.it
 marinemammalscience.org
@@ -380,7 +380,6 @@ plattformproduktion.se
 playgroundequipment.com
 plinko-predictor.ca
 polarsolutions.ca
-popsads.link
 popsugar.com = popsugar|popsugar inc|popsugar inc.|popsugar.com|流行糖果|糖粉
 popularask.net
 ppwh.org.uk
@@ -430,6 +429,7 @@ slocat.net
 slotworld24.de
 smartgamingsolutions.uk
 smirnenski1882.com
+soccerreportextra.com
 soikeo.life
 soscambodia.org
 southsidepride.com
@@ -442,8 +442,6 @@ sptc-spb.ru
 sql-server-performance.com
 st-thuribe.net
 stada.ru
-stfiacreorleans.fr
-strategycreatesflow.click
 studiohero.cloud
 sujatanutrilive.com
 sundns.com
@@ -466,7 +464,6 @@ thesmellofsuccess.net
 thetimebeing.com
 thisisthetcson.wordpress.com
 threecorners.com
-thriftyfamilytravels.com
 to-be.it
 topware.pl
 toramusic.com.au
@@ -492,7 +489,6 @@ vegashero-hr.com
 velkakunraticka.cz
 videas.fr
 villaorangere.com
-visitalexbay.org
 vivli.org
 voixdefemmes.org
 weeropkantoor.nl

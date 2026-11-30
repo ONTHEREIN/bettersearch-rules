@@ -69,7 +69,6 @@ buddysongs.com
 buderus-steel.com
 budzow.pl
 bureauingenieurs.ch
-casina-casino.co.pl
 casiniacasino-fi.com
 cdalfaro.com
 celsiuscasinoonline.app
@@ -217,7 +216,6 @@ islampurgovtpolytechnic.org
 jakarta.ee = j2ee|jakarta ee|jakarta faces|jakarta server faces|java 2 platform, enterprise edition|java ee|java platform, enterprise edition|javaee|javaserver faces|java平台企业版|jsf|企业版的java平台
 jessieharrold.com
 jewish.am
-jiayouhy.com
 jivanduduk.com
 job-k.com
 joods.nl

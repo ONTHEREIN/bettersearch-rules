@@ -1,7 +1,7 @@
 1000corks.com
 1000libraries.com
 1xbet-russe.com
-3ds.com = 3ds|3dvia|catia|dassault systèmes|dassault systèmes se|delmia|dymola|icem surf|simulia|virtools|德美亞|达索系统|電腦輔助三維概念互通應用程式
+3ds.com = 3ds|3dvia|biovia discovery studio|catia|dassault systèmes|dassault systèmes se|delmia|discovery studio|dymola|icem surf|simulia|virtools|德美亞|达索系统|電腦輔助三維概念互通應用程式
 4jstudios.com
 aachener-bank.de
 aadhavarjuna.com
@@ -55,7 +55,6 @@ biomanantial.com
 blogclair.fr
 blogrenanda.com
 bloom.host
-bomba77.net
 bonia.com
 booi-ca.com
 brauereimuseum-lueneburg.de
@@ -68,6 +67,7 @@ caea.gov.cn
 camerontradingpost.com
 canalsanbovo.net
 carlosmorett.com
+casadiriposoacquavivapietragalla.it
 caseyjmusic.com
 census.de
 centralcompressors.com
@@ -84,7 +84,6 @@ cirps.it
 cityofmillbrook.org
 cixug.es
 claudiaundalexx.de
-clockwyse.io
 comunaulies.ro
 comunesaliceto.it
 comunitamontanavalnerina.it
@@ -93,6 +92,7 @@ consumered.org
 coppercowcoffee.com
 corecornerbet.it
 cozia.ro
+cryptoburgers.co.uk
 ctmgroup.com.tw
 cvbxhgam.com
 d2pass.com
@@ -117,12 +117,12 @@ drifttravel.com
 dutchfashionfoundation.com
 dynamicluckypath.it
 eastsideusd.org
+easyshoe.nl
 ebalbharati.in
 ecl-alma.com
 eddywymeersch.com
 ejmo.org
 ekazoo.ru
-eldoradocountyweather.com
 elisabettagregoraci.it
 emiliogordoa.com
 encoresapphire.com
@@ -131,6 +131,7 @@ enginefocus.org.ua
 estorilsolcasinos.pt
 eucora.be
 eurowings.com = eurowings|eurowings gmbh|ewg|欧洲之翼|欧洲之翼航空|歐洲之翼
+experiencesouthlaketexas.com
 explodingrabbit.com = super mario bros. crossover|混合马里奥
 facesofhaiti.online
 fast.design
@@ -174,6 +175,7 @@ heavenlymusicassociation.com
 hermanasoblatas.org
 herta.fr
 herzchirurgie-paulvogt.ch
+hestiaaustin.com
 hetcirclespel.nl
 hitclub97.co
 holstein.cz
@@ -226,6 +228,7 @@ kssp.in
 kunv.org
 kxmx.com
 la-chapelle-saint-sulpice.fr
+labmed.org.uk
 lagaan.com
 lakeside-labs.com
 lasixas365.com
@@ -326,7 +329,6 @@ prestoncountywv.org
 primariaberceni.ro
 primeroyalmarket.com
 prismatika.games
-productledseo.com
 project-nia.org
 punttv.net
 pvb.ch
@@ -341,6 +343,7 @@ redicces.org.sv
 redmenathletics.com
 researchinstitute.at
 resova.com
+restaurantegurea.es
 resv.jp
 retroplanet.com
 rhc.aero = kamov|kamov design bureau|russian helicopters|vertolety rossii|оао «вертолёты россии»|俄罗斯直升机|俄羅斯直升機|卡莫夫公司|卡莫夫設計局
@@ -422,7 +425,6 @@ tibco.com = spotfire|the information bus company|tibco software|tibco software i
 tilray.com
 toguchin.org
 tokyofa.or.jp
-tolkiendrim.com
 tonemason.com
 totalgroup.us
 trainingvision.com.sg
@@ -436,7 +438,6 @@ tropos.com
 tubidymp3.nu
 turunraitiotie.fi
 ucistanbul.org
-ufa555sp.com
 ufayak.bet
 under-code.jp
 ungdomsmagasin.no
@@ -472,6 +473,7 @@ xzokj.com
 ycyoule.com
 yestone.com
 ysgolrhoshelyg.com
+zabbet888.com
 zainafoundationtz.org
 zapatatenor.com
 zee33particularlys.shop

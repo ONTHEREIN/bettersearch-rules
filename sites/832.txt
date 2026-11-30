@@ -1,14 +1,11 @@
 19uqc.com
-204betlike.com
 37486191.xyz
 4thservice.org
 52perfectdays.com
 5gringos-gr.net
 617.news
 76.com = union 76
-888fafax.com
 aboyandhiscomputer.music
-acmdev.org
 adoveinthebelljar.com
 adrianpijoan.net
 aecl.com
@@ -88,9 +85,10 @@ chlistov.org
 cmbussento.it
 coinscoop.org
 collistar.it
-comme-des-garcons.com
+comme-des-garcons.com = cdg|comme des garçons|若童
 compositetheatre.org
 corediceonline.nl
+cowhampshireblog.com
 cranedata.com
 cultureconsultancy.com
 cutthewood.com
@@ -105,6 +103,7 @@ densan.co.jp
 designices.com
 die-blumen-von-gestern.de
 dlawas.info
+dlrp.fr
 dobrodruh.net
 doctorsmemorial.com
 dppachecker.site
@@ -247,7 +246,6 @@ lyonne-republicaine.fr
 mafiacasinoaustria.at
 magicalgirl-ore.com
 magicprint.nl
-maiqiuapp365.com.cn
 mapsscraper.ai
 marcelnavarro.com
 mariapallini.it
@@ -257,6 +255,7 @@ megabonus.com
 megadewa88yogyakarta.com
 meisen.ac.jp
 mendel.ca
+mexmedsbuy.casa
 micap.es
 michelespecht.com
 mikroregionhvozdnice.cz
@@ -389,6 +388,7 @@ supjav.com
 svalbardfolkehogskole.no
 svchemieboehlen.com
 syltaquarium.de
+tailpartynight.com
 taktloss.de
 tannashou.com
 taqqut.com
@@ -416,6 +416,8 @@ thunderpatch.com
 timothytaylor.ca
 tlc.nl
 today-br.com
+toyota.sk
+trachtenshop.de
 tracibrimhall.wordpress.com
 tripleline.com
 triumphmotorcycles.co.uk
@@ -455,6 +457,7 @@ westmeadowsfc.com.au
 whisper.sh = whisper|whispertext
 wikikonference.cz
 wingreat.ca
+winning-streak.uk
 winstonswish.org
 wolfriveroutfitters.com
 woodheadentertainment.com
@@ -470,6 +473,7 @@ yararchive.ru
 yukongoldat.com
 yushengyi.com
 zee7suchs.shop
+zgys.org
 zhcn-blog-kaiyun.com
 zoneill.com
 zweitfrau.com

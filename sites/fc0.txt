@@ -59,6 +59,7 @@ bkksmknegeri1grati.com
 blackridgeresearch.com
 blindman.be
 bonniejudd.com
+bozwellzcatering.com
 britbingooffice.uk
 bsif.co.uk
 bvuniversity.edu.in
@@ -67,10 +68,9 @@ cadarc.co.uk
 caliendatos.com
 carefreetv.com
 caribbeanmotel.com
-casinogods.com
 cc-pays-cocagne.fr
+ccsjm.pt
 ccvaldardoux.fr
-centralwelding.com
 cga.im
 channel32.ca
 charlottehavenboliger.dk
@@ -82,7 +82,7 @@ cityofkerk.com
 cobiss.net = cobiss|cobiss.net|nuk/cobiss.sl|simacob|合作在線書目系統和服務|合作在线书目系统和服务|合作線上書目系統和服務
 complaix.io
 consorzioagrariobenevento.it
-coreftp.com
+coreftp.com = core ftp
 coronavirusecuador.com
 cousolre.fr
 cqn.com.cn
@@ -155,7 +155,6 @@ gambro.com
 gamoramedia.co.uk
 gboxlab.com
 gempthalle.de
-global-goose.com
 globalbasebase.it
 globo.tech
 gloster.com
@@ -232,7 +231,6 @@ kylehebert.com
 laboumfatale.com
 lacitedulait.com
 lagaritajalisco.com
-laurentienne.ca
 lexingtonohio.us
 liquidmindmusic.com
 lisenkahc.com
@@ -335,11 +333,13 @@ portaltransparencia.gov.br
 primeres.com
 productivity.com
 progorod33.ru
+prostheticresourcecenter.com
 protestantsdegardonnenque.blogspot.com
 psychologenie.com
 pugdogrescue.com
 puncovniurad.cz
 puremediamarket.it
+queenbet39.com
 quick.co.jp
 ramblingrose.com
 realmspins.com
@@ -431,7 +431,6 @@ venetrast.at
 venezuelatuya.com
 veronaeconomia.it
 vic88.you
-virus88play.com
 vitorgan.ru
 vng.gr
 vronlinux.org

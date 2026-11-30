@@ -7,7 +7,6 @@ acspezia.com
 actaplantarum.org
 adilsoz.kz
 adoos.fr
-adweek.it
 af-2.ru
 afrindex.com
 aghr.rw
@@ -36,7 +35,6 @@ aso-group.co.jp
 astronomytoday.com
 atlanticrecycling.co.uk
 avas.live
-baccaratlivegame.com
 bandadastaipas.com
 bcccilentoelucaniasud.it
 be-transse.com
@@ -49,7 +47,6 @@ birdlandjazz.com
 biz411.org
 bluecotton.com
 boldarenamarket.nl
-boluyankihaber.com
 bolzanoairport.it
 bookchor.com
 bookforme-store.com
@@ -103,6 +100,7 @@ destilleboot.nl
 diarioestrategia.cl
 diceshop.uk
 diocesedediamantino.com.br
+disabilitywales.org
 divadlodagmar.cz
 djimenezicot.cat
 domaindapachecker.shop
@@ -193,7 +191,6 @@ hotelepark.pl
 housingca.org
 hr.nl
 hsg-relatiegeschenken.com
-hublot.to
 hyperbettingbase.com
 i9embalagens.com.br
 iajz6.cn
@@ -225,6 +222,7 @@ jxfzdx.com
 kakifly.com
 kapalicarsi.com.tr
 katikies.com
+kayaknatureactivities.com
 kbsoosthoek.nl
 kdermzip.com
 keepshooting.com
@@ -236,11 +234,11 @@ kitristudio.com
 knoll-mb.de
 kobayashiyoko.jp
 kpra.icu
-ksdg.com.tw
 ksukabba.edu.ng
 ladybarnhouse.org
 lamabang.com
 larochesuryon.fr
+lawyaw.com
 lazar-milicevic.com
 lebedko.su
 libomysl-be.cz
@@ -290,9 +288,9 @@ mirrored.to
 mirt-med.ru
 mojeh.com
 morkov.org
-mosesianarts.org
 muryo-ji.jp
 museoarcheologicoambientale.it
+mymovingjourney.com
 naebafukushikai.com
 nayapdx.org
 nbp.com.pk
@@ -338,7 +336,7 @@ prevention.ch
 prodarom.com
 ptthegospelspitter.com
 pugjs.org
-purina.com = nestle purina petcare|nestlé purina petcare|purina|普瑞納
+purina.com = nestle purina|nestle purina petcare|nestlé purina petcare|purina|普瑞納
 qiuyte.cn
 queenplay-uk.com
 radiotaiga.com
@@ -403,8 +401,10 @@ stmarysilford.org.uk
 strokahosting.net
 supersportbet.com
 surereport.us
+sydneyuniboxing.com
 szentistvanakademia.hu
 talktaiwan.org
+tancsicsalapitvany.hu
 teamninja-studio.com = '忍者外傳3 利刃邊緣'|dead or alive 5|dead or alive 5 last round|dead or alive 5 plus|dead or alive 5 ultimate|dead or alive 5+|dead or alive 5: last round|dead or alive 6|dead or alive dimensions|dead or alive: dimensions|doa dimensions|doa5|doa5 ultimate|doa5+|doa5lr|doa5u|doa6|ng 4|ng4|ninja gaiden 3|ninja gaiden 3: razor's edge|ninja gaiden 4|nioh 2|nioh 3|wl 2|wl2|wl2: woe|wl2:woe|wl2woe|wl: fd|wl:fd|wlfd|wo long - fallen dynasty|wo long 2|wo long 2 wings of ember|wo long 2: wings of ember|wo long fallen dynasty|wo long- fallen dynasty|wo long: fallen dynasty|wolong 2|wolong 2: wings of ember|wolong fallen dynasty|wolong: fallen dynasty|仁王2|仁王3|卧龙2：凤火连天|卧龙：苍天陨落|忍者外傳3|忍者外傳3 利刃邊緣|忍者龙剑传4|死或生5 加強版|死或生5 加强版|死或生5 最后一战|死或生5 最後一戰|死或生5 終極版|死或生5 终极版|死或生：多重維度|死或生：多重维度|死或生：次元|生死格鬥5|生死格鬥6|生死格鬥：次元|臥龍2：鳳火連天
 teatrocomunalefusco.it
 techmusicschools.co.uk
@@ -418,6 +418,7 @@ thesuninnflockton.co.uk
 thetsunamiandthecherryblossom.com
 theusversusjohnlennon.com
 thoughtcatalystblog.co.uk
+thuringia.berlin
 tikitaka-es.es
 tjtiimi.fi
 tkdmag.gr
@@ -446,7 +447,6 @@ virtbox.ru
 vouecourt.fr
 vredehof-tilburg.nl
 vysnevalice.sk
-webarchief.online
 webstereagles.net
 whiskybase.com
 wikileaks.info
@@ -456,6 +456,7 @@ willstaetter-hexen.de
 win-eurasia.com
 winbeastt.com
 winocasino.com.se
+wonjuwire.com
 wordnestbuzz.com
 xn--80aaatqhbxvlf8c9gg.xn--p1ai
 yftx6688.com

@@ -318,6 +318,7 @@ ostrobramska.info
 ouanton.eu
 oudheidkamer-tiel.nl
 ourladydolours.co.uk
+pairl.dev
 pamelaflood.ie
 parliament.gov.to
 peaceberg-style.com
@@ -348,11 +349,11 @@ ransomedheart.com
 rapidcardshouse.com
 redebrasilatual.com.br
 regionbystricko.cz
+restaurantecachalote.com
 roetenbach.de
 romijnders.nl
 rongzhua.com
 rootlettergame.com = root letter|√letter|方根書簡
-rootsforthehometeam.org
 rosiesayers.com
 royscranton.net
 rslc.gop
@@ -392,7 +393,6 @@ stkonradihaus.de
 stmarysbeaudesert.com
 strandard63.de
 stripmusic.se
-stylesprinter.com
 supbuyer.com
 suzannebentonartist.com
 sv-oberwart.at
@@ -424,12 +424,10 @@ travelingcanucks.com
 treccani.it = encic. ital.|enciclopedia italiana|enciclopedia treccani|treccani|意大利百科全书
 truespherestream.com
 tsvgrolland.de
-tvmi.mt
 twfc.co.nz
 uplinkfactory.ca
 urbanspinmarket.uk
 valtourainehabitat.fr
-valuebound.com
 valujet.com
 vemonet.github.io
 versus-es.eu

@@ -62,7 +62,6 @@ cba.net.cn = china women's national basketball team|中国国家女子篮球队|
 cec.gov.cn
 cedrillas.es
 cengn.ca
-cerny-orel.eu
 certdepot.net
 ch-bagnolssurceze.fr
 chaga-chaga.ch
@@ -105,7 +104,6 @@ danbuettner.com
 dataforsyningen.dk
 dawnraffel.com
 deekshalearning.com
-definer.org
 dezwanebloem.nl
 dingdingzhineng.com
 dioezesanbibliothek-limburg.de
@@ -228,7 +226,6 @@ likepacific.com
 linyunxiang.cn
 localonenightstands.com
 lokadata.id
-longyaa.com
 losteria.net
 lovelyqueen.co.jp
 lrsd.net
@@ -240,6 +237,7 @@ magnumbetcasino-ro.com
 mairie-saintalbanday.fr
 maiziewilliams.com
 majade.de
+makrobet541.com
 maplejournal.us
 marcusmojo.com
 marionaescoda.com
@@ -272,6 +270,7 @@ mostbet-online1.ru
 movexcentral.co.uk
 mpexsolutions.com
 multicare.org
+museum-preetz.de
 mymedicus.com
 nacivt.com
 nadp.nl
@@ -336,9 +335,10 @@ pkpak888.com
 pmdp.cz
 polakkasernen.dk
 polaroid.com = polaroid|polaroid corporation|宝丽来|宝利来公司|寶麗來|拍立得
+portrait.coffee
 posenmi.org
 principlesofchaos.org
-proefpersoon.nl
+projecthood.org
 psilocybinsvamp.com
 psychsearch.net
 purargent.com
@@ -347,6 +347,7 @@ pxfuel.com
 qianan.gov.cn
 qsq.gov.cn
 queyras-montagne.com
+quinly.ai
 radio103.it
 rakudabar.com
 randersgears.dk
@@ -418,6 +419,8 @@ taekwondo.org.tw
 tagesthemen.de
 tamura-norihisa.jp
 tateyamakasei.com
+tdskorea.com
+tenantadvisors.com
 terracelta.com.br
 textmomente.ch
 theattictheatre.com

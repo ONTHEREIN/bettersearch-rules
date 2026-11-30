@@ -8,6 +8,7 @@ acciona.es
 adengad.net
 adrienmissika.com
 advenica.com
+afrikamera.de
 agen-rugby.com
 agrdc.org
 airgunungmyoboku.com
@@ -24,7 +25,6 @@ amilina.lt
 anapresedinte.ro
 ankoku-movie.jp
 anybots.com
-aos77.cc
 applian.com
 aquariumdelareunion.com
 arction.com
@@ -132,6 +132,7 @@ elvirepopesco.ro
 emhartglass.com
 emulex.com
 encyclopediaofmigration.org
+eppingfc.com
 esla.org.uk
 esmschools.org
 europahaus.at
@@ -160,6 +161,7 @@ fyskakilkis.blogspot.com
 gadaauto.lv
 gameeel.com
 gameinternals.com
+gameofbet325.com
 gayxxxvideo.icu
 geometrydash3d.io
 gfsc.gg
@@ -228,7 +230,6 @@ johannesmueller.info
 jornaldooeste.com.br
 jsap.jp
 juergenfriedrich.net
-justcoffee.coop
 kaizen-tmz.ru
 kfqzdfwzx.cn
 killingbites.com
@@ -250,7 +251,7 @@ lafontpresse.fr
 laindependentfilmchannel.com
 lampen24.nl
 lawofwar.org
-lb.lt
+lb.lt = bank of lithuania|lietuvos bankas|立陶宛银行
 lenouveaurecueil.fr
 leovegascasino.co.at
 lhl.co.kr
@@ -262,7 +263,6 @@ liquidmaps.org
 localseochecker.website
 lomagne-gersoise.com
 longstreet.org
-lucabet70.com
 lucianobarbera.com
 lucky-vegas-se.com
 luckyhillscasinocanada.com
@@ -374,6 +374,7 @@ primereelshub.nl
 prsj.or.jp
 psw-group.de
 puydedome.com
+rairies.com
 rasysa.com
 ratecity.com.au
 rbpsw.net
@@ -388,7 +389,6 @@ rhqrmp.org
 rhs.org.uk
 rocketbridgeview.it
 rocketpictures.co.uk
-roulettino.at
 royaljokerslot-be.com
 saa.co.za
 saarspektakel.de
@@ -411,7 +411,6 @@ shh.com.my
 shigakukenkyukai.jp
 shoppingeldorado.com.br
 shreecement.com
-sitesfree.com
 sjanetbijker.com
 skatewarehouse.com
 skubi-du.online
@@ -435,6 +434,7 @@ steffenlarsen.no
 stephanieadams.com
 stichtinghetstinkdier.nl
 stimpsonavepri.co.uk
+strategicstaff.com
 stuedlhuette.at
 suddenoakdeath.org
 sumy-one.com
@@ -472,8 +472,8 @@ tsg-bastheim.de
 tsiranicomplex.am
 ttp.net
 tuuletar.com
-tylebongda.fan
 ub.ua
+ubiclothes.com
 ucfsd.org
 ueber.net
 ukmc.ac.uk
@@ -513,6 +513,7 @@ wpradiant.net
 xabdfl.com
 xn--ok0b74gwrf0mqe7i.com
 ycjzzsw.com
+yellowfinrobotics.com
 yemaglobal.com
 yichengtongyicheng.cn
 yu-serizawa.com

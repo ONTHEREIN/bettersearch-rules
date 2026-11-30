@@ -49,7 +49,6 @@ bancsabadell.com = banc sabadell|banco de sabadell, s.a.|banco sabadell s.a.|ban
 bankffin.kz
 banxico.org.mx
 bapujipharmacy.org
-baricitinibphosphate.com
 bcycle.com
 bdi.fr
 bellevue.ch
@@ -72,6 +71,7 @@ bookings.nl
 bossfightmusic.com
 bpmsanrafael.blogspot.com
 bringg.com
+brutalcasina.com
 buergerstiftung-detmold.de
 byggmax.se
 capitalcollections.org.uk = capital collections
@@ -136,11 +136,11 @@ estelarsantamar.com
 ethnosport.org
 exelco.com
 expiredwixdomain.com
-eye-of-horus-free-play.top
 eyewitnesstohistory.com
 fabrik.so
 fameplay.tv
 farve.in
+fast-words.ru
 fastfreshtrendspace.nl
 fernandovelazquez.art
 fesfa.co
@@ -163,6 +163,7 @@ genplankorolev.ru
 geoffreydgiles.com
 getzilla.net
 gev-versicherung.de
+gialliappenninoreggiano.blogspot.com
 gjk.sk
 glaslaminaat.nl
 globix.com
@@ -178,7 +179,6 @@ guzet.ski
 gwm.co.za = great wall|great wall motor|great wall motor company limited|great wall motors|gwm|长城汽车
 gymhust.cz
 habitatncc.org
-haday.com
 hamptonga.gov
 hcr.hr
 headstrong-games.com
@@ -193,6 +193,7 @@ hohlebach.de
 holddesk.co.uk
 hornimyslova.cz
 hummelfc.com
+hurstvilleprivate.com.au
 i-gamer.net
 iasinet.ro
 ibet-ca.com
@@ -207,7 +208,6 @@ iomcricket.co.uk
 iontechnologies.co.uk
 istokmw.ru
 ivy-casino-mx.com
-iziskana.com
 jankiewicz.org
 jcnonweb.com
 jeffcodems.org
@@ -252,7 +252,6 @@ louiseproductions.ch
 lucalee.net
 luckyhub.us
 luckylogic.co.uk
-luzhoupools.com
 m5stack.com
 maformationimmo.fr
 magnimoo.com
@@ -348,7 +347,6 @@ proteacher.net
 puffyan.us
 pyha.fi
 python-forum.io
-qualitycustomessays.com
 radiobrocken.de
 radiotv10.rw
 radovan.mk
@@ -357,7 +355,6 @@ railstock.fi
 rajnazemlji.si
 raleighlittletheatre.org
 rbb-text.mobi
-reactcheck.com
 realsranang.com
 rebelfoods.com
 recrutement.leclerc
@@ -418,7 +415,6 @@ storybots.com
 stpaulrome.com
 str-t.com
 strawberrytours.com
-studentessaywriting.com
 sundarbanmahavidyalaya.co.in
 suomy.com
 surbl.org
@@ -426,7 +422,6 @@ susanavocalist.com
 sv-grossweismannsdorf.de
 swedish-cat-paws.se
 syadwad.org
-syntch.io
 tanjagrubnic.com
 teatrwielki.pl
 tengrinews.kz

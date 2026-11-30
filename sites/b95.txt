@@ -6,7 +6,6 @@
 89h.asia
 989thebear.com
 abc57.com
-abettercity.org
 aboutracepodcast.com
 academiabaltica.de
 accutech-it.com
@@ -42,8 +41,9 @@ baustoffwissen.de
 bbmv-online.de
 beaverdamoh.com
 besia.org
+betcio322.com
 bethesdabagels.com
-betlives.com.lv
+betsilin740.com
 biavatievents.ro
 bidyabharatighs.in
 bjchuanjian.com
@@ -134,7 +134,6 @@ ehtravels.ca
 ejevik.ru
 ekikara.jp
 electricsoftparade.co.uk
-elektrowitgoedoutlet.nl
 elgremidelapublicitat.com
 elrond.com
 ensinolugo.com
@@ -144,9 +143,7 @@ esicdentalcollegedelhi.org
 esma-artistique.com
 espnbooks.com
 essentialvision.com.au
-ethno-photo.com
 etiwanda.org
-evansale.com
 exact.nl
 f8bethv.com
 f8betsa.com
@@ -166,9 +163,9 @@ focuswagerbase.nl
 fondation-gout.org
 forefrontbooks.com
 forklift-international.com
+fresh-dk.com
 fusiongroup.it
 fw-stadthof.de
-fwvnatural-lessless.com.mx
 gadeath.jp
 gamerspotarena.us
 gamexenorise.com
@@ -187,7 +184,6 @@ godlovesrussia.com
 golubochkin.ru
 gospodarkamorska.pl
 gptforwork.com
-gralabau.de
 graphicaproartistry.com.au
 greeneration.org
 greetly.com
@@ -244,7 +240,6 @@ jjpeet.tv
 jksam.com
 jlai.lu
 john-f-kennedy.net
-jokicasino.se
 jordantrail.org
 josemeds.shop
 jrupprechtlaw.com
@@ -292,6 +287,7 @@ m2c-bremen.de
 ma-hsh.de
 maasbuell.de
 maastrichtportal.nl
+mahjong138waw.com
 malindielmore.com
 manpowerjobnet.com
 maplepulse.uk
@@ -329,7 +325,6 @@ nbfine.com
 neolurk.org
 neudata.co
 neurotucson.com
-newsone11.in
 nikolascage.com
 niph.dk
 nissanstadium.com
@@ -379,11 +374,11 @@ pxktczid.cn
 quantumwizardgame.com
 quickbrightdrivezone.nl
 raconteurgames.com
+rajatoto3wede.com
 randallwoolf.com
 rascee.net
 rawzor.com
 raylimr.com
-rdv-carnot.com
 redglobe.de
 redmoon.red
 rehobothschool-capelle.nl
@@ -450,7 +445,6 @@ stnicholaskidbrooke.org.uk
 stonehill.edu
 stonepages.com
 stonevaultslot.it
-storeitcold.com
 strongholdkingdoms.com = stronghold kingdoms
 struthers-dunn.com
 summitcityhosts.com
@@ -530,7 +524,6 @@ xmocean.cn
 xn--bmllag-jua4m.no
 xsmbmienphi.com
 xxnqjcxjo.cc
-y2kslot.online
 yamazaki-biscuits.co.jp
 yathashilpam.com
 yblib.com.cn
@@ -543,4 +536,3 @@ zender-historie.de
 zhitomir-online.com
 zintellect.com
 znayka.com.ua
-zohoflow.com

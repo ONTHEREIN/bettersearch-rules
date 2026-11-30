@@ -91,11 +91,9 @@ cenblog.org
 centraloregonfire.org
 chaozhouch.com
 chateaudeprangins.ch
-chatiw.one
 cherishedmemoriesphotography.co.uk
 chilmarkma.gov
 cinefantasy.com.br
-classicargarage.com
 claudiarex.dk
 clgaming.net
 comcom-montmarault.fr
@@ -120,7 +118,6 @@ detdom-osetia.ru
 dewalt.co.uk
 diebroers.co.za
 diocesejardim.blogspot.com
-directionsoftware.org
 dleague.co.jp
 dontkillmyapp.com
 dorothyrice.net
@@ -174,6 +171,7 @@ food-analab.jp
 forestfund.or.kr
 forstmuseum.at
 freehills.com
+frimake.com
 fudosecurity.com
 fun88casino.mx
 futdados.com
@@ -258,8 +256,6 @@ kizkiuz.com
 kln.ac.lk
 kluge.de
 kolmar.ru
-kralbetindir.com
-krav-maga.net
 krokocin.cz
 kuakini.org
 lagosjumpradio.com
@@ -363,7 +359,6 @@ pureai.com
 quinson.fr
 radiotv.cz
 radmila-mesicova.cz
-ramenbetofficial666.top
 ramonandres.info
 rapidstudiogroup.nl
 rat-kulturelle-bildung.de
@@ -382,6 +377,7 @@ romanticfloridaweddings.com
 romanwilhelmi.pl
 roundsquare.org
 royalpurpleyearbook.com
+s2kmhq.icu
 saigahans.at
 saintmartin-valleedolt.fr
 samkuzel.com
@@ -395,7 +391,7 @@ sec.gov.ph
 shillongcommerecollege.com
 shinjuku-face.com
 sierra-view.com
-siliconimage.com = silicon image
+siliconimage.com = silicon image|simg
 sirajpouro.org
 skyfest.net
 slon-5to.com
@@ -416,7 +412,6 @@ stemline.com
 stjoesmalvern.co.uk
 stonybrookschool.org
 storagearea.com
-storoni.nl
 strapatzen.be
 studentlitteratur.se
 stursulas.co.uk
@@ -494,4 +489,3 @@ ysense.com
 zak.com
 zaymy-na-30-dney.ru
 zew-entsorgung.de
-zikrulbestari.co.id

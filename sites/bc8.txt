@@ -12,7 +12,6 @@ academiaassai.com.br
 actonecinema.co.uk
 adamkuczynski.com
 adelphitech.com
-adidas-trainersuk.co.uk
 advancedbionutritionals.com
 advcollective.com
 aelphi.space
@@ -48,7 +47,6 @@ azumamakoto.com
 babymilk.jp
 ballroom-official.jp
 banquemisr.com = banque misr
-baohoabinh.com.vn
 bas-ip.com
 basictrend.us
 bassmonkeygame.com
@@ -57,6 +55,8 @@ bbcworldnews.com
 behavenet.com
 behereninfoenergie.com
 bemorekaren.com
+betnis543.com
+betpointcasino.net
 bibchef.dk
 big-essen.de
 bigblueinteractive.com
@@ -134,7 +134,6 @@ datadubai.ae
 de-bug.de
 degierstam.nl
 deltateamtactical.com
-depotogel.com
 derdritteblickwinkel.com
 devthrow.com
 dia.tv
@@ -217,6 +216,7 @@ hdzytech.com
 healthesystems.com
 helloneighborgame.com = hello neighbor|你好，邻居
 hexovara.com
+heybet286.com
 hfrost0.github.io
 highimpactgames.com
 hikcctvmedan.com
@@ -295,7 +295,6 @@ lillehammersteinerskole.no
 limacabrita.pt
 lindenhof-gastein.at
 linuxfromscratch.org = lfs|linux from scratch|杰勒德·比克曼斯
-livingarts.org
 lootbox-rpg.com
 lostplanet2game.com = lost planet 2|失落的星球2
 lpid.org
@@ -341,6 +340,7 @@ nadcab.com
 naimabrobert.co.uk
 naomichi-uramoto.jp
 narkolog-na-dom-voronezh19.ru
+nasabet507.com
 naurokax.ru
 naxostimes.gr
 nef-europe.org
@@ -359,7 +359,6 @@ olesnik.cz
 onderlinge.info
 oomagari-hanabi.com
 optaxe.com
-optimus.tech
 optincontacts.fun
 oqjav.com
 oren.ru
@@ -373,11 +372,12 @@ pdce.com
 perfios.com
 perspektivrapport.se
 pethealthmd.com
-pgslotpanda.co
+phoenixcon.com
 pinco-casino-mobile.com
 pistolo1.sk
 pknpfc.com.my
 plasmo.com
+playaviatorslot.com
 plundered-art.blogspot.com
 powerupwithpride.org
 praguemonitor.com
@@ -417,7 +417,6 @@ samplesfrommars.com
 schaeffer-poeschel.de
 school.hk
 seawarmuseum.dk
-sebetcom.com
 seikatsusoken.jp
 semaglutidetabs.shop
 sethwalker.com

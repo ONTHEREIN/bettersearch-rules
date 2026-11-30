@@ -29,6 +29,7 @@ augustenburg-gms.de
 augusteorts.be
 b1039bigrapids.com
 bagelfair.com
+bahsegel-turkiye.net
 baileynelson.com.au
 baldini-jp.com
 ballstonquarter.com
@@ -44,7 +45,6 @@ bionity.com
 biotecnopolo.it
 biradm.ru
 bitblokes.de
-bitcoinaudible.com
 bjjjjs.com
 blagoinfo.ru
 bluebetpoint.it
@@ -235,6 +235,7 @@ kaya33.com
 kellywalsh.org
 kila.or.kr
 kinnikushokudo.jp
+kjc.marketing
 kjimradio.com
 klaasdijkhoff.com
 knob.nl
@@ -310,7 +311,6 @@ nickinicole.com
 nixontapes.org
 nmhu.edu
 nodejs.org = node|node.js|nodejs
-noize.com
 nomachine.com = nomachine|nx technology
 nordmedia.de
 northlandarb.org
@@ -372,6 +372,7 @@ refer.org
 rene-descartes.fr
 reneesimms.com
 responsiblefinance.org.uk
+restbet696.com
 restorationstheband.com
 rhug.co.uk
 riskpro.co.in
@@ -459,10 +460,12 @@ touchtech.com
 toulouseic.fr
 tpdrzeszow.pl
 treiten.ch
+treklightgear.com
 trudatent.com
 trustarts.org
 tupafc.com
 turnipseed.net
+tvproperty.co.uk
 txmzong.com
 txortho.com
 tylekeonhacaiuytin.net
@@ -493,7 +496,6 @@ wakefielditem.com
 waygood.org
 wbtong.cn
 whitelabelspace.com
-windowoncyprus.com
 wissenburg.org
 wlec.com
 wolsdorff.shop

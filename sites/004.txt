@@ -25,11 +25,11 @@ androiddevtools.cn
 annabrown.nz
 anneachenbach.com
 annefrankhousevr.com
+aphasia.org.au
 apt.fr
 arcade.gov
 arcan-fe.com
 arenachampszone.us
-arez10.com.co
 art-works.it
 artistotoweb.com
 artistshomes.org
@@ -50,6 +50,7 @@ belaobec.cz
 bergondo.es
 bernardos.es
 bernardweber.be
+betifyfr-casino.com
 betnovaedge.us
 betsara.com
 bibleatlas.org
@@ -258,7 +259,6 @@ kongcasinotipsuk.com
 konyajo.com
 krasotata.ru
 ktvzone.com
-kutani-mus.jp
 kuvshinovoadm.ru
 lakehavenbeachresort.com
 landrethun-le-nord.fr
@@ -281,7 +281,6 @@ martinharley.com
 massiveworkstudio.com
 materialescolar.es
 matsu-c.com
-mcgsocew.cc
 medalerthelp.org
 meganeckert.com
 melodigrandprixfans.dk
@@ -309,7 +308,6 @@ nemo-ocean.eu
 newiridium.com
 news965.com
 newslaundry.com = newslaundry
-newvocations.org
 newyorkclassicalreview.com
 nfhs.org
 nicolefiorentino.net
@@ -329,11 +327,9 @@ omz-specialsteel.com
 onlinelucky-wavecasino.nl
 ottenschlag.com
 ozforex.com.au
-panun168.com
 pari-pro.in
 parkridge.us
 parnas42.ru
-pasaran-togel.net
 pbjss.lv
 pe.gov.br
 peterborough.ac.uk
@@ -343,6 +339,7 @@ pianoscapes.com
 pierewieten.nl
 pigulky.com
 platina-club.org
+playlifebeyond.com
 presearch.io
 primaria-tunari.ro
 primexpo.ru
@@ -437,7 +434,6 @@ syzran-drama.ru
 taalunie.org
 talschenke-eppingen.de
 telecity.it
-temancuan.net
 testclear.com
 theatrepasta.com
 thebollands.com
@@ -451,7 +447,6 @@ thought.is
 tibetnc.org
 tjgp.com
 tjsokolusti.cz
-togel178.biz
 tolgabuyukdoganay.com
 tonybet-casino.nl
 tonymacaroni.co.uk
@@ -467,6 +462,7 @@ vedrenne.fr
 veggiesbycandlelight.com
 vegogarden.com
 velvetspinsource.it
+vibrantcartcorner.shop
 vicenzatoday.it
 victorarufe.com
 villa20sopot.pl
@@ -493,7 +489,6 @@ yumikoubou.com
 zacheverson.com
 zalando.de = zalando|zalando se
 zalando.fi
-zchytfsb.com
 zebrabingo-uk1.com
 zee61lates.top
 zettaelliott.com

@@ -2,7 +2,6 @@
 1420kiti.com
 1tv.com.ua
 25eheure.com
-359timebet.com
 3kw99emx.com
 3stepsahead.nl
 7bslot.asia
@@ -95,7 +94,6 @@ coderetreat.org
 coha.org
 collegesport.co.nz
 coltonpd.org
-concanavalin-a.com
 concord.ua
 confhic.org
 conversacionsobrehistoria.info
@@ -104,7 +102,6 @@ coreblackjackmarket.com
 corneroffifth.studio
 cosmicreelsspace.com
 crepeaffaire.com
-csaf.info
 cyberastro.com
 cyberparkkerala.org
 cybertech.co.jp
@@ -114,6 +111,7 @@ dataline.eu
 date-masamune.jp
 datingmentor.org
 davidgibb.com
+dialoguebetweenathinkerandai.com
 digitalwpc.com
 diocese92.fr
 directvgo.com
@@ -192,7 +190,7 @@ gotechappliancerepairs.ca
 gotoh-museum.or.jp
 grabbys.com
 grandblackjackpro.com
-greenparty.org.uk = gpew|green party|green party of england and wales|英格兰和威尔士绿党|英格蘭和威爾士綠黨
+greenparty.org.uk = gpew|green|green party|green party of england and wales|英格兰和威尔士绿党|英格蘭和威爾士綠黨
 grrr.nl
 grundschule-haddeby.de
 gs-norderney.de
@@ -316,7 +314,6 @@ norrbotniabanan.se
 noto-sosogi.com
 novafindersmart.nl
 nps.nl
-ntzm.io
 nwds.com.hk
 obs-daltonschoolees.nl
 oceaniaparalympic.org
@@ -342,7 +339,6 @@ parter.ru
 pcspublink.com
 peelpush.nl
 petbacker.com
-peterussell.com
 pgs.ne.jp
 picpaste.com
 pikespeakalpacas.com
@@ -396,6 +392,7 @@ schlesingerassociates.com
 schmecktfestival.at
 schnalstal.com
 schoolbekveld.nl
+schs.com.au
 scorefor.de
 seattlewireless.net
 securitymagazine.com
@@ -496,6 +493,7 @@ wangsawan.com
 whocmedia.com
 wojciechtomczyk.com
 woorisusan.kr
+xmcbjy.com.cn
 xnxxvids.cc
 xqro.xyz
 yaasslogin.es
@@ -504,5 +502,4 @@ ymaws.com
 yourls.org
 zeni.it
 zeninsightmedia.nl
-zevkdolu48.com
 zh-hr.com

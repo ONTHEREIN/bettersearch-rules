@@ -35,6 +35,7 @@ ant.it
 aportmall.kz
 app.google
 appscience.com
+artmarketbudapest.hu
 asgleonberg.de
 askernlittlemoor.co.uk
 aspacegallery.org
@@ -46,7 +47,6 @@ balbino-medellin.com
 bao.am
 barbier-mueller.ch
 baumraum.de
-bc-game.si
 beogradskagroblja.rs
 bestbaltic.lv
 bestjobs.ro
@@ -60,6 +60,7 @@ billlawrence.com
 biverbanca.it
 blanquivioletas.com
 bleublanczebre.fr
+blocografico.pt
 blogsouthwest.com
 blueboat.nl
 bluemovie.net
@@ -126,7 +127,6 @@ disneyphotopass.com
 dklaw.com
 dods.co.uk
 dohertyporcelain.com
-dombetsydney.com
 donanimhaber.com
 drago-bet.co.nl
 drjuliareeve.com
@@ -149,12 +149,12 @@ faeringames.com
 faisalalmutar.com
 fcarges1953.ro
 feliciapopfestival.com
+fenixam.com
 festivalofmediastories.com
 fftnl.ca
 fintua.com
 flavorpaper.com
 fleac.fr
-floridacapitalbank.com
 foederalismus.at
 fondazioneslowfood.it
 forbetcasino.pl
@@ -171,6 +171,7 @@ fumo-shop.com
 fwpn.org.pl
 fyvie.net
 gaertnerklinik.de
+galabet227.com
 gameslabport360.com
 gaminggazette.co.uk
 gclub787.com
@@ -206,7 +207,6 @@ higeo.ru
 holasovice.eu
 honestspace.us
 horrorpedia.com
-hotelperalada.com
 htcfqc.com
 hwbna.org
 i-voyages.net
@@ -241,7 +241,6 @@ journal-ggs.com
 jrraiders.org
 kahn-harris.org
 kaiwisata.id
-kamphuismakelaars.nl
 kandkdesigns.com
 karl-may-gesellschaft.de
 kelleher-international.com
@@ -252,6 +251,7 @@ kimhoeckele.com
 knihyprozeny.cz
 kochi-seinan.co.jp
 kodileerocks.com
+kolaybet28.com
 kolon.com
 kondziella.info
 konicaminolta.de
@@ -265,7 +265,6 @@ lacanteraresort.com
 lancekennedy.com
 lanostrafamiglia.it
 lansui.cc
-lavalslux.com
 lazniky.cz
 ledvice.cz
 leprosymission.org
@@ -290,6 +289,7 @@ manton.org
 marcadefantasia.com
 marcorospocher.com
 marikahackman.com
+marke.jp
 marktullo.cl
 mattmonrojnr.com
 mauricepointner.at
@@ -354,6 +354,7 @@ peterwhite.com
 pimpinela.net
 plantationpremiumseeds.com
 platon.org
+playdoito.com.mx
 polskiesloty.com
 polyganics.com
 popularbank.com
@@ -382,6 +383,7 @@ riigikogu.ee = parliament of estonia|riigikogu|國會|愛沙尼亞單一國會|�
 ring.com = blink indoor|blink outdoor|doorbot|ring|ring camera|ring doorbell|ring inc.|ring video doorbell
 risetmandalawaluya.ac.id
 robinthede.com
+roby-casino.com.gr
 rollxoaussie.com
 rpm.ml
 rusticcanyonrestaurant.com
@@ -411,6 +413,7 @@ siftdesk.org
 silvercardspro.nl
 sine.dk
 slotmonstercasinos.co.uk
+smixer.ru
 snailgame.com
 solarmillennium.de
 spd-wuerzburg-land.de
@@ -430,6 +433,7 @@ sv-breitenbrunn.de
 svenja-schulze.de
 svenskdovidrott.se
 swast.nhs.uk
+syndicatdessylviculteursdusudouest.fr
 tabhunter.com
 taco.gov.hk
 takerufc-candyshop.com
@@ -493,6 +497,7 @@ wzer.net
 x-raydogmusic.com
 xaxkpx.com
 xindajs.com
+xn--80afiktakhjcpbl8i.xn--p1ai
 xojilicasinologin.com
 xrdpetroleum.cn
 xs83p4.cn

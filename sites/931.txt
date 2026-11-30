@@ -45,7 +45,7 @@ bielsk-hodigitria.pl
 bio-imkerei-willared.de
 birthsanddeathsbar.com
 blitzway.com
-bnpparibasfortis.com = bnp paribas fortis
+bnpparibasfortis.com = bnp paribas fortis|fortis bank|fortis banque
 boardmantra.in
 bootlegbeatles.co.uk
 bpp.gov.ng
@@ -62,12 +62,12 @@ bullischarterschool.com
 burnzozobra.com
 bustednewspaper.com
 ca7programs.de
-cadoresettidentisti.it
 canyinj.com
 capstgeorges.com
 captainfawcett.com
 careersinfood.com
 cartoondollemporium.com
+casalunabali.com
 casinoplaypress.nl
 casiqocasino.at
 ccvalleedugaron.com
@@ -87,7 +87,6 @@ cnynl.org
 co-bw.com
 codevgames.it
 coffreferoce.fr
-come2app.app
 cometosisterbay.com
 comicstriphistory.com
 commmune.com
@@ -129,6 +128,7 @@ encode.ru
 ereie-sas.fr
 erichv7thal.ch
 erste-neue.it
+estatex.eu
 eurotec.team
 exit-poesie.com
 exxpertscm.com
@@ -147,20 +147,17 @@ foothealthfacts.org
 freechatnow.onl
 frentepopulardariosantillan.org
 fullstrike.se
-galaxy-pop.com
 gasthof-thomann.at
 gdftu.org.cn
 gestureworks.com
 ggseason.com
 gilbert-roger.fr
-girismariobet.net
 globallucky122.com
 gma.org
 goapa.org
 gomaweb.net
 greenslotworks.it
 grindhouseburgers.com
-grootmeesters.nl
 gruene-verden-aller.de
 gs1ru.org
 hakomachi.com
@@ -204,7 +201,6 @@ java-gaming.org
 jhnewsandguide.com
 jiujitsux.com
 jnapc.co.jp
-jobsforastronomers.com
 johnohare.net
 jordan4.net
 joseluisbalbin.es
@@ -228,7 +224,6 @@ ksnblocal4.com
 kuswap.finance
 labolsa.com
 labottegadellarteofficial.it
-lapossavina.it
 laszlofoto.com
 latamjournalismreview.org
 lcd.lu
@@ -244,13 +239,11 @@ logicfocus.it
 logistec.com
 londonreelstoday.uk
 louferrat.com
-loughcrewmegalithiccentre.com
 lovska-zveza.si
 lprk.co
 lths.org
 lw.pl
 macspeech.com
-maddogski.com
 magitaskolan.se
 magix.info
 maidwonderland.com
@@ -372,6 +365,7 @@ sbfoods.co.jp
 scan-speak.dk
 scatters-casino-fr.com
 schaerbeek.be
+scmrn.net
 seefor.eu
 seqwater.com.au
 seupersonal.app
@@ -426,6 +420,7 @@ thevoicenewspaper.ng
 thoiry.net
 tierce.fr
 tipografiafilaret.ro
+tiswa.app
 tjandamal.com
 tnnonprofits.org
 tokyoanimecenter.jp
@@ -438,7 +433,6 @@ tripawgames.com
 tsv-druegendorf.de
 tus-kriftel.de
 ucla.edu.ve
-ukrainian-studies.ca
 uneditorial.com
 uni-sopron.hu
 unibet-norwegian.com

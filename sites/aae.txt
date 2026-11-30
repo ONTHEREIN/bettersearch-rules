@@ -15,6 +15,7 @@ aggreg8.net
 agricharts.com
 ahpa.com.au
 ahriman.com
+aifreekeyapi.com
 aisho.jp
 aitimes.com
 alabadavid-cz.biz
@@ -37,6 +38,8 @@ arrownj.com
 artsjobs.org.uk
 arzt-auskunft.de
 astribe.com
+atefiascasino.it
+australian-casino-club.info
 aut.ac.jp
 b72.no
 barmherzigeschwestern-wien.at
@@ -47,7 +50,6 @@ bcmountainresort.com
 beanstalksnow.co.jp
 beaurepaires.co.nz
 berliner-wochenmaerkte.de
-bestcrmforleads.com
 bettingjournal.co.uk
 bfj9j7.cn
 bhaptics.com
@@ -121,7 +123,7 @@ deptfordcinema.org
 der.org
 dert.hu
 dgsmbed.org
-diocesan.com
+digitalthinkerhelp.com
 djyutaka.jp
 dm.org
 doratama-anime.com
@@ -205,9 +207,11 @@ howtoshootbiggerloads.com
 hypergamblepoint.com
 i80ws.cn
 igloopol.info
+ignite.org.pk
 iletaitunefoislecinema.com
 imotorsoficial.com
 independancesetcreation.com
+indototogroup.com
 inogen.com
 insectshield.com
 insightscope.us
@@ -283,6 +287,7 @@ mobitv.com
 modresources.com.au
 monfortedemoyuela.es
 monterosaskymarathon.com
+montmorencyfootballclub.com
 morettievitali.it
 mosn.games
 mpihomevideo.com
@@ -290,7 +295,6 @@ museum-torgau.de
 musichoo.com
 nahidhagigat.com
 nambourcatholics.net
-napastyle.com
 nepternship.com
 nevadomusic.com
 nex1music.ir
@@ -325,6 +329,7 @@ porterwi.com
 priceline.com.au = priceline|priceline pharmacy
 primeluckdesk.uk
 programmez.com
+prolcc.org
 psyservice.org
 pumpkin-days.com
 purseblog.com
@@ -409,8 +414,6 @@ target-directory.com
 the-athena-x-ray-observatory.eu
 thefirstacademy.org
 thenationallocksmith.com
-thenetgallery.com
-thenewsrep.com
 thetruth.dance
 throttleworldhq.com
 thus-stadtland.nl
@@ -427,6 +430,7 @@ tradeshift.com = tradeshift|tradeshift.com
 tradingwithrayner.com
 trafford.sch.uk
 treble.ai
+tsa.org.au
 tscr.cz
 tuffree.org
 tusehui.com
@@ -474,6 +478,5 @@ zeballos.com
 zebrastraat.be
 zecken.de
 zelena-istra.hr
-zetamatic.com
 zjsxuhui.com
 zuid.com

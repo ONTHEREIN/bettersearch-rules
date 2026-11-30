@@ -85,6 +85,7 @@ degmusic.com
 derehamtimes.co.uk
 deusexmachina2.com
 dghev.de
+discoverengineering.org
 dnsimple.com
 docksfreiheit36.com
 donbaleh.com
@@ -157,7 +158,6 @@ grote.com
 groundwoodbooks.com
 gun-parts.com
 guppy.jp
-h2finance.io
 hanesbrands.com
 hatka.by
 hdtime.space
@@ -184,7 +184,9 @@ ieo-ara.com
 ifcc-ksk.org
 igorchelkovski.com
 ihu.edu.tr
+ikj.ac.id
 imlp.gr
+impressario.ee
 independent.mk
 innefu.com
 inquest.net
@@ -194,7 +196,6 @@ invillapark.com
 irta.cat
 istitutospallanzani.it
 itechnolabs.tech
-itlibra.com
 j-toloveru.com
 j8wpimd.cn
 janicegates.com
@@ -258,6 +259,7 @@ me.dm
 medbioworld.com
 media.gov.gr
 mediafieldsjournal.org
+mgcar.md
 mglunch.com
 michaelsocha.com
 micheledattanasio.it
@@ -287,7 +289,6 @@ nezlamnist.gov.ua
 ninlays-casino.de
 nonburari.jp
 northleighprimaryschool.org.uk
-nutriscore.blog
 nuvoh2o.com
 nvcasino3.ro
 oasisacademywarndon.org
@@ -303,7 +304,6 @@ originalmag.com
 osporwlodz.pl
 owlhousestudios.com
 palazzoviti.it
-paperm.jp
 partidohumanista.ar
 paulazuccotti.com
 paulvandijk-bk.nl
@@ -382,6 +382,7 @@ stroyip.ru
 studiobononi.com
 sturtlions.com.au
 subreport.de
+summitmidstream.com
 sunedisonsemi.com
 sunpass.com
 supercritical.solutions
@@ -429,7 +430,6 @@ uniqfind.com
 univ-nancy2.fr
 unt.edu.ar
 uptc.edu.co
-usacasinoforukplayers.com
 usemod.org = usemod|usemodwiki
 valeriykhalilov.com
 villagecorail.re
@@ -464,7 +464,6 @@ yorktownship.com
 yourkins.com
 ypbooks.co.kr
 ytu.edu.cn
-yu-t.com
 zdravi-kromeriz.cz
 zenb.com
 zenithcardscrim.com

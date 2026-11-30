@@ -14,7 +14,6 @@ aggronaut.com
 agracollegeagra.org
 ahzwfw.gov.cn
 ai-aflat.ro
-airt.com
 akira-o.jp
 akjs-sh.de
 allemanhighschool.org
@@ -88,12 +87,14 @@ claudiochillemi.com
 cmkp.edu.pl
 co-opmart.com.vn
 codingteam.org
+cofostudios.app
 college-duruy.fr
 collegebaseballhall.org
 collegepublishing.us
 combolab.co.uk
 companywall.rs
 comunaposaga.ro
+concordfinance.com
 condoverpc.org.uk
 coolminiornot.com
 corada.com
@@ -121,10 +122,13 @@ digitalvidya.com
 diocese-sdiego.org
 dirtytube.com
 divainteam.com
+doctoraliar.com
 dole.co.jp
+dolphinresearchaustralia.org
 dougaitkenworkshop.com
 drapaccycling.com
 drfoth.com
+dsoskotabinjai.org
 dyn.ee
 eagles-meadow.co.uk
 eastboldoninfants.co.uk
@@ -164,7 +168,6 @@ gabi.com
 gaia.be
 gavanhennigan.com
 gawkerarchives.com
-gcvcc.org
 gfrm.org
 globalluckyexpress.nl
 go-a-band.com
@@ -180,6 +183,7 @@ hashtagtreinamentos.com
 healthy.net
 hellsmart.online
 hiri.org
+hitbet113.com
 hlr.ua
 hofladen-kornblume.de
 hohlraum.ch
@@ -344,7 +348,6 @@ prolegal.com
 przewoz.org
 qsqyhsjng.com
 quayaustralia.com
-quetschklampfa.at
 quincy3.com
 quipos.net
 rapidreelsnetwork.com
@@ -369,6 +372,7 @@ rus-green.ru
 rwandagreendemocrats.org
 saibugasls.co.jp
 sanofi.com.mx
+sattavbb.online
 selvaaparicio.com
 sengit.us
 sfscaaloedu.in
@@ -386,7 +390,6 @@ skoopy.com
 slotservices296.de
 smartenergy.com
 smtnews.ir
-snbest.com
 socialmediacollective.org
 sogo.nu = sogo
 songwritingcompetition.com
@@ -449,6 +452,7 @@ uiuc-study.cn
 ungeaksjonaerer.no
 unityline.pl
 usa7evenings.shop
+usguernsey.com
 usopen.com = u.s. open|u.s. open championship|united states open championship|us open|usga|usga u.s. open|usga us open|美國高爾夫公開賽
 vandeklok.nl
 vazov-school.com
@@ -485,7 +489,6 @@ xleed.com
 xn--24-3qi4duc3a1a7o.art
 xn--d1acopbcqaig7h.xn--p1ai
 xxxgay.one
-yamano-ie.info
 yarp.it
 yoann-tiberio.com
 yukicenter.or.jp

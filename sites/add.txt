@@ -32,6 +32,7 @@ ausim3d.com
 backattacksoundsystem.eu
 backlinksreport.online
 bandhero.com = band hero|乐队英雄|樂隊英雄
+basiaweb.com
 bayard-jeunesse.com
 bbfaw.com
 bearwww.com
@@ -52,7 +53,6 @@ bildindex.de
 billionaireinc.jp
 biomasseenergia.eu
 biscottes-roger.com
-bluerabbitrx.com
 blumeglobal.com
 bohuslavicenadvlari.cz
 bookclub.ua
@@ -103,7 +103,6 @@ culturamataro.cat
 cyworld.com = cyworld
 davidbossert.com
 dbkgames.net
-dealswithdealonomyhub.com
 deepkickband.com
 delock.com
 delta-school.com
@@ -180,6 +179,7 @@ guaranteed-reviews.com
 guc.edu.cn
 guitarfetish.com
 gymogturn.no
+gzracing.at
 h11465.cn
 haikarat.com
 hanaya.ne.jp
@@ -188,7 +188,6 @@ havuwatches.com
 hconews.com
 helenejacubowitz.com
 hifk.org
-hikkoshi-line.com
 hoffmanfloorcovering.com
 hogash.com
 hogyesz.hu
@@ -244,6 +243,7 @@ lapublicidad.net
 lazi.vn
 lebatiment.fr
 legalplace.fr
+lelacstjean.com
 lemaitremusic.com
 leparislitteraire.com
 link-park.org
@@ -291,7 +291,7 @@ museolaboratoriosalussola.org
 museumgagarin.ru
 mv.com.br
 mydailyblog.org
-myfreecams.com
+myfreecams.com = mfc|myfreecams|myfreecams.com
 nacseychelles.sc
 nadia-bjorlin.com
 narasi.tv
@@ -345,7 +345,6 @@ poleungkuk.org.hk
 polskieradio24.pl
 predict.global
 predklasteri.cz
-premierbetaviator-ml.top
 prhspeakers.com
 propersoft.net
 psycatgames.com
@@ -385,6 +384,7 @@ sh-popss.gov.cn
 shbv.info
 shuzenji-kankou.com
 silentdigest.us
+skiny.com
 sleeper.app
 slidespeak.co
 smartlabel.org
@@ -433,7 +433,6 @@ thereisadayforthat.com
 theriverstarcasino.com
 thesmu.com
 thewebsiteisdown.com
-tobrut888win.space
 toripraver.com
 tothepc.com
 tourderijke.nl
@@ -497,7 +496,6 @@ xn--bx3b03fvyp.com
 xn--h1ada4af2a.xn--p1ai
 yangyiyoupin.com
 ycd.co.nz
-yoga-serenita.com
 yougenin.jp
 yrtomqw.com
 ysmart.co.jp

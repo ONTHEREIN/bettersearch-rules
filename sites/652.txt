@@ -1,5 +1,7 @@
 360cookware.com
 7af.ru
+8xbett.games
+a-too.co.jp
 abdolhamid.net
 acempro.com.br
 adnic.ae
@@ -20,7 +22,6 @@ annunciogratis.net
 antiquetaco.com
 antivirusvinfo.net
 anushkadas.com
-anzisha.org
 ao88.cx
 applefix.vn
 arborelia.net
@@ -237,7 +238,6 @@ lstc.com = ls-dyna
 lszp.ch
 lvpmexico.com
 m-iti.org
-mailroomshipandprint.com
 mallmoldova.ro
 manitese.it
 manzanesecalcio.it
@@ -303,7 +303,6 @@ nutrienagsolutions.com.au
 nv-casino-se.com
 oliveriredalesearle.co.uk
 olliseuri.com
-onepunchmanworld.com
 orangecounty-gmc.com
 original-verlag.de
 oursocialtimes.com
@@ -367,6 +366,7 @@ schabi.org
 schoolnet.na
 schuldnerberatung.de
 scuolacucina.it
+sefinancial.com
 semaglupharm.com
 sgkglobal.com
 shacmanmotor.com
@@ -382,6 +382,7 @@ slotsdjcasinos.de
 slottspalace.fr
 sm-chemistry.com
 smartbudsandcarts.com
+smartchain-h2020.eu
 smartereum.com
 smartsigma.tech
 snedstedkirke.dk
@@ -397,6 +398,7 @@ stevesedergreen.com
 stibodx.com
 stmaryscps.co.uk
 stmatthewswolves.com
+stonevegascasino-au.com
 suchebrezovo.sk
 suzannesantoro.com
 svako.lt
@@ -424,11 +426,12 @@ thediversitypledgeinstitute.org
 theheadmovie.com
 theoverbey.com
 theuxda.com
+threadneedleventures.com
 ticketstore.ro
 ticrecruitment.com
 time.ly
 timesofsandiego.com
-titancompany.in
+titancompany.in = titan|titan company|titan industries|泰坦公司
 tjidh.com
 tntech.edu
 toddbarranger.com
@@ -477,6 +480,7 @@ wissen48.net
 wizs.com
 wnoz.de
 wolastoqey.ca
+xn----8sbacidjolbgacye7ai4b.xn--p1ai
 xn----8sbkccrmcwccif4b.xn--p1ai
 xn--90absaxps.xn--p1ai
 xn--atg-t28dw52bbp3f.tw

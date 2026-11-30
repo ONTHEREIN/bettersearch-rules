@@ -10,6 +10,7 @@ accessoneinc.com
 activenow.io
 adam4adam.reviews
 adamleipzig.com
+adamstern.ca
 advocates4earth.org
 aeropons.fr
 affkly.com
@@ -67,6 +68,7 @@ businesslive.co.za
 bvb.de = borussia dortmund|borussia dortmund ii|bvb|die borussen|die schwarzgelben|dortmund|the black and yellows|多特蒙德二队|多特蒙德足球俱乐部|多特蒙德足球俱樂部|多特蒙德队|多蒙特二隊|多蒙特足球會
 bwpackaging.com
 ca61boxs.top
+cactuscasinoarena.com
 camilleroux.com
 caproasia.com
 carcraft.co.uk
@@ -75,6 +77,7 @@ carrozzieri-italiani.com
 cco-nantes.org
 cdccolumbus.it
 chancewlewis.com
+charisma.cloud
 cheznous.org
 clair-hirata.com
 claireduvivier.com
@@ -117,7 +120,6 @@ eastwestresearch.com
 easybet.co.za
 ebersbach-evangelisch.de
 edlc.co.uk
-edupet.nl
 egeria.nl
 eicherfreunde-forstern.de
 eifu.ac.jp
@@ -316,11 +318,9 @@ rabbitk.com
 raha.es
 raknet.com = raknet
 ramirent.se
-redberry.international
 reddevildrinks.com
 ref.ac.uk
 reportonline.it
-reviveactive.com
 rightclick.gg
 risho.co.jp
 rocketplayscasino.world
@@ -383,6 +383,7 @@ teachyourselfcs.com
 techacute.com
 techinterviewhandbook.org
 tecplot.com
+tg88.luxury
 thebristal.com
 thefolioprize.com
 thejimquisition.com
@@ -392,6 +393,7 @@ thewayoldfriendsdo.com
 tierparkgettorf.de
 tobiasthiel.de
 torvathix.com
+tozel.com.tr
 tpconsulting.cz
 tradingshenzhen.com
 tripod.com.br
@@ -400,6 +402,7 @@ tsv-pfofeld.de
 turkishairlines.com = dhy|thy|turkish airlines|türk hava yolları|türkiye devlet hava yolları|土耳其航空|土耳其航空公司
 tydenikhrot.cz
 ucb.edu.bo
+unitab.se
 unmer.ac.id
 upsti.fr
 usbizschool.com
@@ -411,7 +414,6 @@ visionjackpot.it
 visitfraserburgh.com
 vitalproteins.com
 volga-forum.com
-voxcasino-ro.org
 warrenton-mo.org
 watermelon.co
 wcmt.org.uk

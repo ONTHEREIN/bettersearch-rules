@@ -15,7 +15,6 @@ acm-unit.jp
 addisfortune.news
 aebentodacruz.pt
 aeroclubs-belfort.fr
-afinz.com.br
 afriex.com
 akiyoshi.co.jp
 al-mouwasat.com
@@ -25,6 +24,7 @@ alphazone.it
 americancityandcounty.com
 anarkitty.co.uk
 andysappliancestl.net
+aniv.io
 aoqumei.com.cn
 aravalifilmfestival.in
 architektroku.cz
@@ -70,7 +70,6 @@ bzw315.com
 ca33programs.shop
 cagbd.org
 capitalflasher.com
-cartagohoy.com
 castellodeltrebbio.it
 catalogaccess.com
 catholicaddis.org
@@ -110,6 +109,7 @@ csscreator.com
 cts-mbh.de
 cuma.fr
 customerservicemanager.com
+da88.reviews
 dagger.io
 daniellongillustration.co.uk
 darcypolley.com
@@ -167,6 +167,7 @@ gadi.si
 galderma.com = galderma|高德美公司
 galeriecava.com2
 galiaalbin.co
+gaoshanjixue.com
 gasi2014.co.kr
 gctemangaluru.com
 gdholz.de
@@ -199,11 +200,10 @@ harmonielaval.com
 haskellwexler.com
 hautesaonetourisme.com
 hdfx.gov.cn
-healthyparentshealthychildren.ca
 hiddemy.com
 hmt-france.com
-ho8.com
 hoddomcastle.co.uk
+holaindia.es
 hospitalsaturdayfund.org
 hudsontech.com
 hwarrenhoyt.com
@@ -249,12 +249,14 @@ koni.com
 kripaladsp.org
 kulturforum-witten.de
 kunmeido.jp
+kwap.gov.my
 kwgs.org
 kyivpress.com.ua
 lagostina.it
 lamsa.de
 lapaskediri.com
 laurentbonneau.com
+leaf.cloud
 legalbusinessnews.net
 lifesong.org
 lightpack.tv
@@ -316,7 +318,6 @@ nfu.no
 ngfoundation.nl
 nick.co.kr
 nickwyman.com
-nicoleabouttown.com
 njutsp.com
 northparkbeerco.com
 novagente.pt
@@ -324,7 +325,6 @@ npanagopoulos.gr
 nvhospital.org
 nvshenedu.com
 oar.net
-oasis4d.net
 obcina-kuzma.si
 obecsedivec.cz
 onejourney.travel
@@ -391,7 +391,6 @@ singpost.com.sg
 sirius.gr
 sit.org
 sitelinkchecker.online
-situsslotasli.com
 sloperecords.com
 slotnohu900.com
 slow-media.net
@@ -435,7 +434,6 @@ thebootinn.com
 thechapelofpeace.com
 thelightleeds.co.uk
 thelondonmotorshow.co.uk
-themansionbg.com
 thinkwy.org
 thxchat.com
 tmntmutantsinmanhattan.com = mutants in manhattan|tmnt: mutants in manhattan|忍者神龜：曼哈頓變種|忍者神龟：曼哈顿变种
@@ -444,6 +442,7 @@ tongliang123.top
 torkerusa.com
 tortuga-mobile.fr
 tracilords.com
+transpireinsight.com
 transportationops.org
 tryguys.com
 tsports7.com

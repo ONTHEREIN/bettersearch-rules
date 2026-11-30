@@ -11,7 +11,6 @@ academiahumanidades.cl
 academyprojects.org
 adathjeshurun.org
 advancedplay.ca
-afghanrahimirestaurant.com
 aitp.nl
 ajdovscina.si
 alaturka.com
@@ -27,6 +26,7 @@ ambaburkina-ga.org
 andresgarcia.com
 androidtapp.com
 anobudelip.cz
+apescan.io
 arenacenter.uk
 asao.net
 asazoo.jp
@@ -105,7 +105,6 @@ davidthomashenrywright.com
 depenalisation-homosexualite.org
 desmoineswa.gov
 deutsche-windtechnik.com
-didrov.ru
 discjamgame.com
 discountvapepen.com
 doctronic.ai
@@ -180,7 +179,6 @@ hohenschwangau.de
 homeontour.com
 honey-betz.com.pl
 horsel.fi
-hotelpms.io
 httpstatuses.com
 i72l1m.cn
 ifj.org
@@ -234,7 +232,9 @@ lilipuz.de
 linku.nl
 littledropofpoison.co.uk
 lockss.org = lockss|lots of copies keep stuff safe
+lokaalharlingen.nl
 londonrouletteworks.uk
+louissvuitton.de
 lovepreet-kaur.com
 lowbeats.de
 lowelldevilshockey.com
@@ -323,15 +323,16 @@ otoichiba.jp
 oudou-akebono.jp
 ouvrouer-les-champs.fr
 paihuacoating.com
+pantex.com
 partietmod.se
 patricegicquel.fr
 paulschick.com
 pcgroup.ru
 pctpa.net
 penrithbuildingsociety.co.uk
-pethempcompany.com
 petit-croix-90.fr
 petraperdana.com.my
+pfadi-stansstad.ch
 pfetterhouse.net
 pianos-klein.com
 pierresaintpaul.fr
@@ -387,6 +388,7 @@ sistemamusealecertaldo.it
 sliceit.com
 smartslot739.com
 smg.com
+socolivre.com
 solar-fabrik.de
 solarprotocol.net
 spectacularmag.com
@@ -401,7 +403,6 @@ stalsontheohio.org
 stanleyresearch.org
 stjohnsac.net.au
 studentsoftheworld.info
-supplementguidesg.net
 sutol.pt
 sverresborghandball.no
 svhrt.com
@@ -474,7 +475,6 @@ wpcconline.com
 wrocenter.pl
 wzmyjmc.com
 xcjinhui.com
-xn--54--8cdarc8cyaf3amr.xn--p1ai
 xn--80aaaallamnbdphbcj6aceiiak1ak0amz8b1hqf.com
 xxnry.com
 xyzverse.io

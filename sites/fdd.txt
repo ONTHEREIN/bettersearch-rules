@@ -2,7 +2,6 @@
 1xbet-link.io
 2lbvd.com
 681hk.com
-88kbet.to
 9158.com
 961bobfm.com
 a-bibliothek.org
@@ -48,7 +47,6 @@ benedettavalanzano.it
 benediktinerlexikon.de
 berliner-kindl.de
 bethsholomfrederick.org
-betlike704.com
 bibliothek-cottbus.de
 bibliothekzug.ch
 bigbasssplashslot-tr.com
@@ -79,6 +77,7 @@ bzzz.net
 ca61waits.de
 campus-provence-verte.fr
 canon.ch
+carolina-estrada.com
 cc-auzances-bellegarde.fr
 ccmonline.fr
 ccvm54.fr
@@ -100,7 +99,6 @@ comunedicastelpoto.it
 coopersvillehistoricalmuseum.org
 cosmoreviews.club
 courseadvisor.com
-cpartystore.com
 creditbot-mx.com
 crmzlin.cz
 cuba.travel
@@ -214,10 +212,12 @@ hestenesdramer.no
 hillsports.com.au
 his-china.org
 hochgepokert.com
+hodt-hessen.de
 hoosiervalley.org
 hotstreakcasino.uk
 hpsmedia-verlag.de
 iammadisonrose.com
+iamproud.com
 iccmoscow.ru
 ifaonline.co.uk
 igf-lusofonia.pt
@@ -266,8 +266,10 @@ lps.sk
 lsxleaders.com
 lucky.gives
 lukasneuss.de
+lunacasino-casino.net
 lupemba-casino.com
 m88-lianjie.shop
+macpokerrooms.nl
 majotabi.jp
 maralpromusica.com
 marianabmaggio.com
@@ -414,7 +416,7 @@ slyce.it
 sno-sgmu.ru
 spacecowboys.net
 speakpercussion.com
-spiel-des-jahres.de = spiel des jahres|spiel des jahres game of the year|德国年度游戏奖|德國年度最佳遊戲|德國年度遊戲獎
+spiel-des-jahres.de
 ssmpce.cz
 sstebrno.cz
 stahl-zeit.de
@@ -431,6 +433,7 @@ stpetershigh.com
 strategiskanalyse.no
 stsauveurdaunis.fr
 sunrisemedical.nl
+sunwin.airforce
 super-sanctum-td.com
 szallaskeres.hu
 tableo.com

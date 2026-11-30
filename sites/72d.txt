@@ -25,8 +25,8 @@ ammaf.org
 amqui.ca
 animalpaquin.com
 annibyard.co.uk
-anvilsecure.com
 aoemj.com
+apifreegrok.com
 ascancelas.es
 atelier-lm.co
 auna.org
@@ -44,6 +44,7 @@ bcg.com = bcg|boston consulting group|the boston consulting group|波士頓咨�
 bcrco.com
 belenfc.com
 berenfus-immobilier.fr
+bestsocialcasinos.net
 betfactory.co.uk
 betterthingsthefilm.co.uk
 betway-casino-nz.com
@@ -70,7 +71,6 @@ britluckyworks.uk
 broadstreetrfc.co.uk
 buradayizhatay.org
 ca7whiles.shop
-cafewebstertx.com
 cakhiazag.tv
 canadalifeplace.com
 capitolhillvillage.org
@@ -90,7 +90,6 @@ cerekvice.eu
 cert-agid.gov.it
 ceyadams.com
 cflowapps.com
-challengecoins4less.com
 chanz.com
 cibw117.com
 cik.bg
@@ -169,7 +168,6 @@ fcbstudios.com
 fediverse.to
 ferrera.ch
 ffbad.org
-filbertsrootbeer.com
 filmfest-undbitte.de
 fnbli.com
 fondazionecarlomolo.it
@@ -202,9 +200,8 @@ henriksandstad.com
 hgwinkler.de
 highkick.jp
 hohs.co.uk
-hokirajajp.com
 hotelgrandpowersparis.com
-idpa.org
+iesr-esmi.id
 inazawa-ryokufukan-h.com
 infinitegaminghub.com
 insanosmc.com.br
@@ -244,6 +241,7 @@ keithurban.com
 kidsnet.cn
 king-ai.net
 kingsbridge-today.co.uk
+kontiki.net
 kosciolwtoruniu.pl
 kssgroup.com
 kvheerenveen.nl
@@ -263,7 +261,6 @@ libraradio.com.tw
 lick.aero
 lincolnparkconservancy.org
 littletondiner.com
-lma-llc.com
 longfengzhubao.top
 loveitevents.com
 lucky-kasino.fi
@@ -305,7 +302,7 @@ needhelppayingbills.com
 nembce.cz
 nenagharts.com
 neplachov.cz
-nextblogg.se
+nerobet1.com
 nhnst.com
 nhrm.com.au
 nikhef.nl = form
@@ -364,7 +361,6 @@ roemhild.de
 ronpadgett.com
 rosengarten.de
 run3online.pro
-ruralgrocery.org
 rvshare.com
 rvw-bride.com
 ryliczander.com
@@ -431,7 +427,7 @@ tecnografica.ws
 the-wingaga.com.de
 thebeaconacademy.org
 thecuriousbards.com
-thekrogerco.com
+thekrogerco.com = kroger|kroger co.|kroger grocery and baking|the kroger co.|克羅格
 themarketingmeetup.com
 themejunction.net
 themountaineer.com
@@ -493,5 +489,6 @@ xicp.net
 xn----8sbbfnsobfnph9ae.xn--p1ai
 zazakorinteli.com
 zbcmarietta.org
+zcvalkenburg.nl
 zenfoliosite.com
 zpaul.cz

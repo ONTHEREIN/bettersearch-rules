@@ -63,7 +63,7 @@ bsctsc.cn
 ca7borns.top
 cac.edu.tw
 canjelae.com
-canonical.com = canonical|canonical group limited|canonical ltd.|canonical公司|ubuntu netbook edition|ubuntu netbook remix|科能|肯諾|英屬曼島商肯諾有限公司
+canonical.com = canonical|canonical group limited|canonical ltd.|canonical公司|launchpad|launchpad.net|ubuntu netbook edition|ubuntu netbook remix|科能|肯諾|英屬曼島商肯諾有限公司
 casino-chexx-ph.com
 castejondemonegros.es
 cc-centremosellan.com
@@ -91,6 +91,8 @@ corcentric.com
 corps-marko-guestphalia.de
 cosmopolis-rev.org
 cottonwoodmall.com
+cratosslot64.com
+cuerpomenteyespiritu.com
 danceradio.cz
 danielavetro.blogspot.com
 dapaprochecker.online
@@ -105,7 +107,6 @@ doch.se
 dr-kurscheid.de
 drinkstrade.com.au
 du-artwork.de
-duas.in
 dum-umeni.cz
 dwfiles.com
 dzt010.com
@@ -191,6 +192,7 @@ idioplatform.com
 ilasic.org
 ilgranoduro.it
 ilocomotiva.com.br
+imrsv.music
 innovationvista.com
 innove.org
 instrument-tehnika.ru
@@ -198,6 +200,8 @@ intercomcdn.eu
 inwoodcc.org
 ionly.com.cn
 ipitek.com
+j162.com
+jackbituk.co.uk
 jacksonburns.github.io
 jamiesadlowski.net
 jijonenca.es
@@ -209,6 +213,7 @@ jwl.shop
 kaiserthesage.com
 kellerei-kurtatsch.it
 kemsokha.info
+kendavenport.com
 keonhacai.college
 khersonci.com.ua
 khfjddb.com
@@ -236,6 +241,7 @@ lightcast.com
 lightfactory.org
 lilliamcenaney.com
 lotrproject.com
+lovingbet-casino.com
 lovinsoap.com
 lspb.de
 lumenscope.ca
@@ -284,6 +290,7 @@ neilross.com
 neofuturestreamworld.nl
 nestle.no
 new-club-of-paris.org
+nextfendy188.com
 niederwerth.de
 nimogiao.cn
 nmtc.com.cn
@@ -316,7 +323,7 @@ parafishcontrol.eu
 parkinn-berlin.de
 parkschooldelft.nl
 parstivald.ee
-pasarsgp4d.com
+partner-montage.nl
 patrys.com
 peatlands.org
 pedalhub.store
@@ -335,6 +342,7 @@ pursuitspirits.com
 qingk.cn
 radicalindependence.org
 radiosinaloa.com
+raffaellabarker.co.uk
 rdc-deutschland.de
 realworld.co.uk
 recruit-rds.co.jp
@@ -408,7 +416,6 @@ swiftpickcenter.shop
 systemone.com
 szasos.com
 taiguji.org
-taixiumd5.club
 tangooukoku.com
 targetx.com
 tarixorphan.com
@@ -462,6 +469,7 @@ visithull.com
 vnew88.today
 vocedipadrepio.com
 volez.com
+volumemagazine.net
 wargame-ee.com = wargame: european escalation
 warnerleisurehotels.co.uk
 wavemob.net

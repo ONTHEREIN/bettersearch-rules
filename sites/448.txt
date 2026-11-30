@@ -158,13 +158,13 @@ gov.ac
 grantown.co.uk
 grazianoromani.it
 greenhistory.ru
+greenway.care
 gross-schweinbarth.at
 gustiart.com
 guyunsworth.com
 hadesbets.de
 handball-base.com
 harthouse.de
-hataykralkofte.com
 havinenu.com
 helsingborgsmuseum.se
 hesfintech.com
@@ -193,6 +193,7 @@ insightacademybd.com
 islamicinformationcenter.org
 islamophobia.be
 iurs.org
+iyoule.com
 jadwigalegnica.pl
 janwong.ca
 jessicamichibata.com
@@ -208,7 +209,6 @@ kafetogel.net
 kagramanov.az
 kailashkher.com
 kamii.org
-kasynoonline.pl
 kayshapero.net
 kccallnews.net
 kerbalx.com
@@ -278,6 +278,7 @@ naba.lv
 nakovammaistenliitto.fi
 napoleon-be.eu
 natgeoeat.com
+nauticexpo.fr
 nchpad.org
 neechamber.co.uk
 newlikud.org
@@ -367,11 +368,9 @@ sarahmpickman.com
 satojiro.com
 schooler.biz
 sdta.cn
-sfe.legal
 sfs.gov.ua
 shinmei-net.co.jp
 shop1215.top
-siatkisamochodowe.pl
 simacworld.com
 sinor.ru
 siran-cantal.fr
@@ -391,6 +390,7 @@ stalbandemontbel.fr
 starcricket.no
 starrevelationitalia.it
 startparade.nl
+stbk-berlin.de
 stcolumban.org
 su-silistra.com
 sugarrush-nl.com
@@ -433,7 +433,6 @@ tsukumo.co.jp
 tui.fi
 tukif.porn
 tunnel3d.co.kr
-ufsot0.vip
 ukaps.org
 univ-smb.fr
 upriss.org.uk

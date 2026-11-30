@@ -1,5 +1,6 @@
 1000mosche.it
 11bets.site
+1hero.ai
 1passwordstatic.com
 24gadget.ru
 365farmnet.com
@@ -49,6 +50,7 @@ banglanews24.com = banglanews24.com
 bartlettactivitiescenter.org
 barx.es
 basildon.gov.uk
+batmancastle.com
 beitar-ks.com
 bekes-archiv.hu
 belgradefreetour.com
@@ -60,6 +62,7 @@ bgshop.ru
 billyreid.com
 biople.jp
 bjmendelson.com
+bk-lawoffice.com
 bleepingcomputer.com = bleeping computer|bleepingcomputer|bleepingcomputer.com
 bluewebgame.com
 bmbw.com
@@ -126,7 +129,6 @@ ellieai.com
 elnry.com
 emergencyemail.org
 emschwartz.me
-enchantedlivingmagazine.com
 endocrineweb.com
 enuguphotofestival.com
 enwires.com
@@ -137,7 +139,6 @@ eventfinda.com
 facethefactsusa.org
 fanniemay.com
 findagrave.com = f-a-g|fag|find a grave|find a grave cemetery|find a grave memorial|find-a-grave|findagrave|findagrave.net|findagrave.org
-firstimageus.com
 flyingsteps.com
 football-espana.net
 foreignexchange.tv
@@ -190,7 +191,6 @@ independenteap.com.br
 indhapanya.com
 indianfilminstitute.org
 infernorecords.com
-infinityfestival2020.com
 infinitygroupuae.com
 infoq.jp
 interaspa.de
@@ -261,7 +261,6 @@ mikis-theodorakis.net
 minaevlive.ru
 minus-one.be
 mirtevanduppen.nl
-mitommm.cc
 modbee.com
 mola-info.com
 mooisteroutes.nl
@@ -407,7 +406,6 @@ tdvmedya.com
 techfest.org
 techmeetups.com
 terrorhaza.hu
-testmyinternetspeed.org
 tgva.net
 thebarristergroup.co.uk
 thefancy.com

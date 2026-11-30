@@ -28,7 +28,6 @@ allgame.com = agg|all game guide|allgame|allgame.com
 alliedhpi.com
 alohagas.com
 amandusblikkfang.no
-americangateways.org
 americanjourneys.org
 amunmontcada.wordpress.com
 anacs.com
@@ -49,8 +48,8 @@ ayshmdq.com
 ayuntamientodecorullon.org
 azmiu.edu.az
 bad-freienwalde.de
+batteries.com
 beemovie.com
-beinhealth.com
 benchling.engineering
 benvj.com
 bets24ch.com
@@ -68,7 +67,6 @@ brilliantinternational.org
 britcoinzone.uk
 broadcastnow.co.uk
 buccaneermedia.com
-buffetdapepi.com
 butdoesitfloat.com
 c168.nl
 ca7pains.shop
@@ -266,16 +264,16 @@ larsbosse.eu
 lasegundaciudad.net
 laurentvoulzy.com
 lazebratulum.com
-lemoncasina.com
+ledepartement.fr
 letssearch.com
 lextenso-editions.fr
 lgservice.co.kr = lg electronics|lg electronics inc.|lge|lg電子
 lheath.net
 liatberdugo.com
+lightingtheweb.com
 lightorganrecords.com
 lightstepchronicles.com
 lilwayne-online.com
-lind.com
 littlebloomhub.baby
 littleshelter.com
 lmdctour.com
@@ -295,7 +293,6 @@ mariotozzi.it
 markhedleyjones.com
 materialculture.nl
 matthew-lewis.com
-mayfairsilk.com
 mediable.jp
 mediacultureplus.co.uk
 medicinesforchildren.org.uk
@@ -318,12 +315,12 @@ narrenverein-ebersbach.de
 nauticalventures.com
 nch.com.au = wavepad audio editor software
 neatsummary.us
+neogenixbiosciences.com
 netajinagarcollege.org
 newcasinos-canada.top
 nicholsschool.org
 nightowl.ph
 nongfuspring.com = nongfu spring|农夫山泉|农夫山泉股份有限公司|農夫山泉|農夫山泉股份有限公司
-noobgains.com
 normanrockwellvt.com
 northernfalconsfc.com
 novabasecraft.nl
@@ -343,7 +340,6 @@ outtherecolorado.com
 ovocnarska-unie.cz
 oxgzbi.com
 ozarkactorstheatre.org
-papodearquiteto.com.br
 papplaszlo.hu
 parcoulisseguzzi.com
 paulvandijk.net
@@ -457,7 +453,6 @@ vipprime.nl
 virtualtek.co.kr
 visionpointgaming.it
 visitgulf.com
-voidtr.com
 wafusa.org
 waitbutwhy.com = wait but why|waitbutwhy.com|wbw|为什么等待|為什麼等待
 wals-siezenheim.at

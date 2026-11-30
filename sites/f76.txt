@@ -27,6 +27,7 @@ antena2.com.co
 antoninkokes.cz
 archmuseum.lv
 ard-zdf-foerderpreis.de
+arevcollection.com
 arex.si
 asai.org
 ask-akiyama.co.jp
@@ -55,7 +56,6 @@ blackbeltwiki.com
 blacknewworld.com
 blushmusicrecords.com
 boldroyal145.com
-bongdalu4.my
 boxfordlibrary.org
 boxholm.se
 bracketcourt.co.uk
@@ -153,7 +153,6 @@ fulopkozseg.hu
 futakire.com
 gamesasylum.com
 gamurs.group = gamurs
-gankstars.org
 gaumina.co.uk
 gfgcsrirangapatna.co.in
 gianlucafumagalli.com
@@ -161,7 +160,6 @@ give.net
 global-change-data-lab.org
 gobennies.com
 goodaccess.com
-grainsupply.com
 greenlakecountydemocraticparty.org
 gregorycrewdsonmovie.com
 growiq.com
@@ -187,6 +185,7 @@ himalayabon.com
 hinoemata.lg.jp
 historyforsale.com
 holyfamilyvancouver.ca
+houseandgarden-discount.com
 humanvaccinesproject.org
 hysensbio.com
 ieeexplore.org
@@ -205,7 +204,6 @@ isealco.com.au
 jamescauty.com
 jameshdickerson.com
 janineturner.com
-jawahar.tech
 jcmy.net.cn
 jellyjelly.com
 jgdcollege.com
@@ -226,7 +224,6 @@ kinsau.de
 kneipenterroristen.org
 koreanbuddhism.net
 krasnozn.ru
-kreativehive.ca
 ksi.de
 ksoe.de
 kyushyu24.com
@@ -425,6 +422,7 @@ stpetersce.com
 streetmachine.com.au
 subseaworldnews.com
 supernowosci24.pl
+sushimako.com.ua
 swift-xi.com = swift xi inc.
 sxsjcy.cn
 t-so.net
@@ -453,7 +451,6 @@ transforma.global
 tranzit.org
 trustmypaper.com
 tushartenholm.de
-unicornsofdiving.com
 unihr.cn
 unitedscientificgroup.com
 urbanlucky136.com
@@ -485,6 +482,7 @@ weddingfilmz.com
 weddingrule.com
 weissratings.com
 wendys-careers.com
+wewise.fr
 wexphotovideo.com
 whsn-fm.com
 wikirate-intl.org

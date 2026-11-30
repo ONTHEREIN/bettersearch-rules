@@ -1,4 +1,3 @@
-06488.co
 103ecoute.be
 21tx.com
 360matchpro.com
@@ -45,6 +44,7 @@ bcrfm104.co.za
 beaconnight.com
 beautypie.com
 benrectormusic.com
+bestbuys.uk
 betifyplatform.co.uk
 bgl.de
 bia.edu
@@ -87,7 +87,6 @@ cinetpay.com
 clca.org
 clearsurance.com
 clevelandfilm.com
-cnam-idf.fr
 cnam-liban.fr
 cncotton.com
 coirboard.gov.in
@@ -143,6 +142,7 @@ firstlook.tools
 five88.boo
 flugplatz-muenster-telgte.de
 flyrutlandvt.com
+focalledger.com
 fondoitalia.it
 fortunemoonz.nl
 fpasurdos.pt
@@ -203,7 +203,6 @@ inr.se
 intelextrememasters.com
 invivyd.com
 inwit.it
-iptvexclusif.com
 irongrip.com
 istafrica.com
 italyperfect.com
@@ -241,6 +240,7 @@ lemaymedia.ca
 leprasociety.org
 lescommunity.de
 liardfirstnation.ca
+liefdesgedichten.net
 lifechangingradio.org
 limoblog.ir
 lindyrobbins.com
@@ -322,9 +322,7 @@ odmexpress.com.mx
 odysseycinemas.co.uk
 okvcy.com
 olivocolectivo.cl
-oma.org.ar
 orphelia-pharma.eu
-oursisterbookshops.com
 outofmemory.cn
 outsidedomain.com
 pagansmind.com
@@ -334,6 +332,7 @@ parrocchiafinalmarina.it
 paulsanchez.com
 pax.no
 peaceland.edu,ng
+perschconsult.de
 petrusenpaulusparochie.nl
 phokbetcom.com
 piepvansante.nl
@@ -380,11 +379,10 @@ robynmward.com
 rollino-casino-at.com
 ronlinden.com
 roommates.com
-rooseveltcampobello.org
+roosterbet-play.com
 rosschildress.com
 routedusud.fr
 royalladder.com
-rpmnorthwest.com
 rrfn.com
 rrrlw.github.io
 rtvemmen.nl
@@ -426,6 +424,7 @@ sundaybest.net
 suzukacircuitpark.com
 sverigeskonstforeningar.nu
 swarmites.com = swarm|虫群
+tabular.io
 takaosan.or.jp
 tammyjones.co.nz
 tapinator.com
@@ -433,6 +432,7 @@ taramcpherson.com
 taron-avia.am
 taximeyer-burbach.de
 tesaustralia.com
+thapcam.tel
 themaidendancedtodeath.com
 thescienceofeating.com
 thewestmorlandgazette.co.uk
@@ -456,7 +456,6 @@ urbanmark.us
 urv.es
 vahrushi.ru
 vanweelbethesda.nl
-veengy.com
 vertgrp.com
 viennareview.net
 viewcultureblog.uk

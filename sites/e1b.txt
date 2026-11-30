@@ -12,6 +12,7 @@ aerschmann.ch
 afutt.org
 agnesarnold-forster.com
 aisai.lg.jp
+ak-contactor.com
 akanainu.jp
 akiflow.com
 alexandre-ribot.fr
@@ -108,11 +109,9 @@ corkcitysports.ie
 coutouvre.fr
 cphpost.dk = copenhagen post|cphpost.dk|the copenhagen post|哥本哈根邮报
 cr-hotel.com
-creativeshrimp.com
 cscos.com
 cu.edu.ge
 cyberspain.com
-cycles-gitane.fr
 cynet.com
 dagr8fm.com
 datalottohk.co
@@ -169,6 +168,7 @@ folkestoneharbour.com
 fourfingerclub.com
 fragmentfactory.com
 frasunek.com
+freekeyapideepseek.com
 freetesting.hiv
 froefroe.be
 frontrangefed.com
@@ -304,7 +304,6 @@ multinet.com.tr
 murga.hu
 mvpbuilding.com
 mx-sport.ru
-mygaragedoor.ca
 naganojc.ac.jp
 nagarjunauniversity.ac.in
 nakshamastro.com
@@ -483,7 +482,6 @@ wimhofmethod.com
 winmin.in
 wiski.ru
 wolczko.com
-wooriatoz.com
 worcestervt.org
 workercn.cn
 xtixg.cn

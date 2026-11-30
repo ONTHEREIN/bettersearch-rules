@@ -69,6 +69,7 @@ cinemafoundation.com
 cleanfutures.org
 climbcredit.com
 clockarium.net
+cloudm.io
 cmentarze-zydowskie.pl
 codeit.kr
 coininvest.com.ua
@@ -101,11 +102,11 @@ drivetour.ru
 drunkonnectar.com
 dxhtvu.com
 dyjix.fr
+e27.sg
 eacsociety.org
 eastcoder.com
 ecommercetimes.com
 editionsblast.fr
-embotelladoramys.com
 energy-cnc.com
 environ.jp
 escalera.org
@@ -151,6 +152,7 @@ glavdorogadv.ru
 gloomaps.com
 gobowenschool.co.uk
 godziszow.pl
+goerdetselv.dk
 golfontheocean.com
 goodshepherdcatholicradio.net
 grundschule-am-traveplatz.de
@@ -167,6 +169,7 @@ hochspeyer.eu
 horizonclc.org
 hostos.edu
 hot102.net
+hotfrog.com.my
 hreauk.icu
 hvg-germany.de
 i-zh-kysport.com
@@ -226,6 +229,7 @@ lawgarden.net
 lawyerlxm.com
 laylavonhohensee.com
 leafletjs.com = leaflet|leaflet js|leaflet.js
+learn-portuguese-now.com
 leeleedavis.com
 levieuxport.com
 libranet.pro
@@ -279,6 +283,7 @@ naturalcapitalcoalition.org
 navalosa.es
 nc-c.jp
 ncas-cms.github.io
+ncloudstorage.com
 nestleseed.co.uk
 nfl.com = 2013 super bowl|2014 super bowl|2015 super bowl|2016 super bowl|2017 super bowl|2024 super bowl|2025 super bowl|afl–nfl world championship game|apfa|apfc|harbaugh bowl|harbowl|national football league|national football league draft|nfl|nfl draft|nfl选秀|nfl選秀|super bowl|super bowl 2013|super bowl 2014|super bowl 2015|super bowl 2016|super bowl 2017|super bowl 2024|super bowl 2025|super bowl 47|super bowl 48|super bowl 49|super bowl 50|super bowl 51|super bowl 58|super bowl 59|super bowl l|super bowl li|super bowl lix|super bowl lviii|super bowl xlix|super bowl xlvii|super bowl xlviii|the harbowl|全国橄榄球联盟|国家橄榄球联盟选秀状元|國家美式足球聯盟選秀大會|第59届超级碗|第五十一屆超級盃|第五十一屆超級碗|第五十八届超级碗|第五十屆超級盃|第四十七屆超級盃|第四十九屆超級盃|第四十八屆超級盃|超級盃|超級碗|选秀大会
 nikopartners.com
@@ -294,7 +299,6 @@ nu-vlevski-gabrovo.com
 nuyabalchevo.com
 nvkangiqsujuaq.ca
 obeczajezd.cz
-online-vulkan-vegas-pl.com
 onlinebibliotheek.nl
 onlyspinscasino.uk
 onmeda.de
@@ -363,6 +367,7 @@ sacasino.tech
 salomus.fi
 santamariadelrosario.net
 santosepolcrosicilia.it
+sanyu-seiki.com
 sardondeduero.es
 schlossboeckelheim.de
 schwarze-schlichte.com
@@ -421,7 +426,6 @@ thehopefoundation.org
 theinnonthemile.co.uk
 thejapp.org
 themedialeader.com
-themerrymakersisters.com
 tigerbrokers.com.sg
 tinsleymeadows.co.uk
 tivo.com = macrovision|rovi corporation|tivo corporation|乐威公司|樂威公司|羅維公司

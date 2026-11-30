@@ -18,7 +18,6 @@ adatv.tv
 addterra.io
 aerztebriefe.de
 agrotrade.ua
-airjordanpaschere.fr
 ajsfinefoods.com
 alloyleopard.com
 allsaintsfrindsbury.co.uk
@@ -164,6 +163,7 @@ gamblescope.co.uk
 gamedanhbai247.com
 gamefulplay.ca
 gcsngo.org
+geminifreeapikey.com
 gerickegroup.com
 getgreenspark.com
 gitready.com
@@ -214,6 +214,7 @@ jimcuddy.com
 joe-smith.co.uk
 jw-shimomura.co.jp
 k-cap2017.org
+kapelnicza-ot-pokhmelya-krasnodar-swb.ru
 kenes-rakishev.com
 kenoshacounty.org
 khra.kr
@@ -312,7 +313,6 @@ oakmotionpictures.com
 ofv.at
 oif.org
 olafkraak.nl
-omegawatches.org.uk
 onoursleeves.org
 opengdfsuez42.fr
 osg.com
@@ -322,6 +322,7 @@ pankajbhadouria.com
 parking.org
 patientpriority.com
 pays-aubigne.fr
+peipotato.org
 pelicanunderground.com
 pepto-bismol.com
 peterfgallagher.com
@@ -343,7 +344,6 @@ ptep-online.com
 pz5hw3.pw
 qdfccs.vip
 qjmotor.com = qianjiang motorcycle|qjiang|qjmotor|钱江摩托
-qqmega368.co
 queensland.foundation
 quieton.com
 radioromantika.ru
@@ -423,10 +423,8 @@ sv-halle.de
 sv-manching.de
 svarka-argonom.ru
 sxgy.cn
-sydney303box.com
 szabadszallas.hu
 taiwanonsen.com
-takahashiyuko.com
 takimotobukkodo.co.jp
 tampereenkaupunkiliikenne.fi
 tangram.jp

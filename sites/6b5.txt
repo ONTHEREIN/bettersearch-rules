@@ -29,6 +29,7 @@ ashdownarkansas.org
 ashelybiski.com
 asiasealink.com
 asmallact.com
+atlantic.ca
 atuttascuola.it
 avtrix.co.nz
 awebic.com
@@ -37,9 +38,9 @@ baconcounty.org
 bandai.com
 banerporten.se
 beiselen.de
+benrobertson.com.au
 betneozone.us
 bglug.it
-bhs4.com
 biblopaz.wordpress.com
 biysk-eparhia.ru
 blagorostov.ru
@@ -98,6 +99,7 @@ damasio.com.br
 darajapress.com
 dariusz-szwed.pl
 darkode.me
+data-drift.io
 deepjournal.uk
 deichacht-krummhoern.de
 delightfulplate.com
@@ -113,7 +115,7 @@ djchem.org
 djgpx.cn
 dorsetlscb.co.uk
 dot.la
-dpa.de = deutsche presse-agentur|dpa|dpa deutsche presse-agentur gmbh|dpa german press agency|german press agency|德国新闻社|德意志新闻社|德新社
+dpa.de
 drumspy.com
 dtiserv.com
 dutchsignaldigital.nl
@@ -183,11 +185,11 @@ helpscoutdocs.com
 henkromijnmeijer.nl
 hgt-trier.de
 hiit.fi
-hitachinoki.net
 hnyyj.com
 hollow-press.net
 holycrosschurch.co.in
 holyredeemerparish.co.uk
+honbudojo.com
 hormonalisa.com
 hotelinvestmenttoday.com
 hp.gov.in
@@ -245,6 +247,7 @@ krayenzeit.de
 ksr-group.com
 lacnic.net
 lavrejohan.com
+lcyc.site
 leadagency.dk
 learnearngive.org
 lebureau.coop
@@ -261,6 +264,7 @@ lohheide.de
 lsvdueren.de
 lucky-wins-casino.at
 lucky7-casinos.es
+luisillosa.com
 lycee-vangogh.fr
 lyceecivray.net
 magelo.com
@@ -325,7 +329,6 @@ olympedia.org = olympedia|olympedia.org|olympic order|奥林匹克勋章|奧林�
 ona-web.com
 onecritto.com
 onhn.nl
-onlyblog.io
 opcinagradac.hr
 opdagdanmark.dk
 operator-generator.com
@@ -337,7 +340,6 @@ overdoselifeline.org
 paigeuncaged.com
 paitohk6d.art
 palmbeachgardenshs.org
-pb2.com
 pbkik.hu
 pcbsdewegwijzer.nl
 pcmasters.de
@@ -391,6 +393,7 @@ safe.brussels
 sandiegofestival.org
 santaanaplumbing.org
 saturdayinthepark.com
+savaspinapp.com
 saveourstationradio.com
 sbch.org.uk
 sbuforum.com
@@ -450,7 +453,6 @@ techcongress.io
 teddysbb.com
 tedxbologna.com
 tellyvisions.org
-testosterone.pl
 textup.fr
 thinksmall.org
 tiarnie.com

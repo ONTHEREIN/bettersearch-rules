@@ -25,7 +25,7 @@ angelagheorghiu.com
 annemahon.ca
 antizapret.info
 apolloguide.com
-aptoide.com
+aptoide.com = aptoide|aptoide app|aptoide.com
 aras.nl
 archeologiamacerata.it
 architectryan.com
@@ -66,7 +66,6 @@ caderousse.fr
 caislisbon.org
 campaignasia.com
 castel.jp
-cauduong.edu.vn
 cbc.org.br
 cebma.org
 cegracia.cat
@@ -79,7 +78,6 @@ cityofforestcity.com
 clearinghouseaccucheck.com
 cloudcontainer.fun
 codeandomexico.org
-coevordenhuisaanhuis.nl
 collegeliberte.fr
 communpatrimoine.fr
 compagniedelalettre5.com
@@ -131,6 +129,7 @@ erakossa.net
 erlandanderson.com
 evp-az.org
 exceptional-minds.org
+eyeofhorusslot-hu.com
 fafa178th.net
 fanatikbike.com
 fcn.ca
@@ -176,6 +175,7 @@ hibob.com
 hightech-strategie.de
 hinomaru-zumou.com
 hml.org
+hnjinding.cn
 hockeyband.com
 hollyactive.com
 iamhawkdj.com
@@ -191,6 +191,7 @@ inseo.es
 intrend.it
 ionodds.co.uk
 ispse.com
+itvibe.com
 j-act.org
 jameswhitefilm.com
 jampaper.com
@@ -333,7 +334,6 @@ professionalsaustralia.org.au
 proxyrate.ru
 prozeny.cz
 pudzian.pl
-pylesos-dn-8.ru
 qhbhqe.cn
 qpjournal.ir
 racquetmag.com
@@ -392,6 +392,7 @@ srcincite.io
 ssvvostc.ac.in
 stappone.com
 starbanner.com
+stivio.ai
 stmaartenschool.nl
 ststephensmpls.org
 studiesweekly.com
@@ -456,6 +457,7 @@ viernheim.de
 vittoriotavernari.it
 vivechileantofagasta.com
 vladimir-ponkin.ru
+vn88.design
 volke.com
 vossloh-kiepe.de
 vyvod-iz-zapoya-krasnoyarsk64.ru
@@ -465,7 +467,6 @@ westpathwheel.it
 wheelstv.tv
 wietrzychowice.pl
 winterwatch.net
-wolkdirekt.com
 worldverse.com
 wreview.org
 writingsystems.info

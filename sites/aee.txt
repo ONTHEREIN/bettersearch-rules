@@ -13,6 +13,7 @@ acclarent.com
 acousticguitarforum.com
 afx.xyz
 agrosport.ru
+aladinkyiv.com
 alamlacademy.com
 alasaylct.com
 alexander-hoffmann.org
@@ -37,7 +38,6 @@ ayuntamientodomingoperez.es
 babben.se
 babesdirectory.online
 bacb.bg
-baishenghome.com
 bakedbyclo.com
 bakip-salzburg.at
 baseltattoo.ch
@@ -79,6 +79,7 @@ claudiocapponi.com
 cloudbriefs.au
 clydebank.ac.uk
 cnqcb.com
+codeacademy.site
 coinpokers.fr
 complexdiscovery.com
 contre-attaque.net
@@ -100,7 +101,6 @@ der-gvv.de
 der-lindenhof-gotha.de
 desdelsofa.cat
 devlierbes.be
-devopsworld.com
 dgam.gov.sy
 discoveringegypt.com
 djaba.ru
@@ -124,6 +124,7 @@ entensys.com
 era-comm.eu
 espace-sarou.co.jp
 european-cyber-resilience-act.com
+experimentalcocktailclub.com
 experttrackpro.nl
 ez1bail.com
 fagersta-posten.se
@@ -136,10 +137,8 @@ fortum.pl
 fortuna-recenze.cz
 fountaincountyneighbor.com
 fr-betting.com
-francerxnews.online
 freeview.co.uk = freeview|freeview play|freeview uk
 funasho-group.co.jp
-funs-bollywood.net
 future-play.net
 gameranger.org
 gatetheatre.co.uk
@@ -150,6 +149,7 @@ georgiatheatreconference.com
 geschichtsverein-rak.de
 getcircuit.com
 gewaltig.net
+ginabuliga.com
 gjjx.com.cn
 gnnradio.org
 goldbetiocasino.com
@@ -158,7 +158,6 @@ goldfrapp.com
 golik.com.hk
 gosia-colorist.com
 grancasinomadrid.eu
-gransino-it.org
 greencommodities.org
 greenwichpeninsula.co.uk
 greta.it
@@ -166,7 +165,6 @@ groenvanprinstererkatwijk.nl
 gust.org.pl
 haku-s.net
 haller-walsrode.de
-hautschutzengel.de
 haystacksoftware.com
 heafeyheafey.com
 hemocue.com
@@ -214,6 +212,7 @@ kimoto.com.cn
 klarakolonits.com
 kleinenete.be
 klickjagd.de
+knowledgeforagents.com
 kolua.ru
 koonings.com
 kuma-u.jp
@@ -389,13 +388,16 @@ slotmonsters-uk.uk
 slotsbrittoday.co.uk
 slotscapital-dk.com
 smart-secure.co.uk
+smdc99.com
 sohansethi.com
+soka-bunka.jp
 solarbettingstation.com
 somerolehti.fi
 southernskips.com.au
 spaceglobal.fr
 spacemancasino.net
 sshf.no
+staedtli-bibliothek.ch
 stakin.com
 stanislavs.org
 starting11.com
@@ -471,6 +473,7 @@ wsswrn.com
 wzoge.cn
 xarxaip.cat
 xii.jp
+xplay1688.com
 yesyesyes.org
 ynpress.com
 yuanshen188.cn

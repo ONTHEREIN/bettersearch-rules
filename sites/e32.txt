@@ -1,5 +1,4 @@
 059rc.com
-1win32130.icu
 2008red.com
 222thefilm.com
 33bd.io
@@ -14,7 +13,6 @@ accesshollywood.com
 accons-ardeche.fr
 acpav.ca
 adsbridge.com
-agenjudionline.co
 ainsworths.com
 alastarocircuit.fi
 aldergrovestar.com
@@ -77,7 +75,6 @@ cherrylakepublishing.com
 chestercounty.org
 chevalierfreres-serrurier-lyon.fr
 chuo-kagaku.co.jp
-cienbet365.com
 citizenlink.org
 claus-reitmaier.de
 clevedonschool.org.uk
@@ -105,11 +102,13 @@ davidchivers.co.uk
 dayspaassociation.com
 daytrippen.com
 dazaifutenmangu.or.jp
+delcomag.com
 delmagyar.hu
 denizgurzumar.com
 descendantgame.com
 diakonie-muc-obb.de
 digitrust.com.au
+dimensio.nl
 dinofumaretto.it
 dlbartar.com
 dobiagrico.com
@@ -223,6 +222,7 @@ judaskissmovie.com
 kaantransport.nl
 kbeyfm.com
 kbkfire.cz
+kcwj.nl
 keizerculinair.nl
 kekavasbulldogs.lv
 kickassfacts.com
@@ -236,7 +236,6 @@ kreuzfahrtberater.de
 kristinagligoric.github.io
 kuwinw.com
 lahermandadgallega.gal
-laolaodemao.com
 laposte.tg
 lastholidaymovie.com
 lays.com = lays|lay’s|smiths food group|乐事|樂事
@@ -246,6 +245,7 @@ lemediapourtous.fr
 lesamisderamuz.com
 letempledelaforme.fr
 levoy.net
+lfu.edu.krd
 liceymes.by
 lifepetitions.com
 lindinger.at
@@ -263,11 +263,13 @@ malimoir.com.au
 manami-sorafune.com
 mandostireservice.com
 marcel-carne.com
+mariekeschenk.nl
 marielee.net
 marlas.army
 matchboxpictures.com
 mathsolutions.com
 mattanklein.com
+maxiticket.sk
 mbaassignmenthelp.co.uk
 mcmillanwoods.co.uk
 mediaplus.com.sg
@@ -439,14 +441,12 @@ turasur.com
 txamuskina.com
 uaheroes.com
 udd.ph
-ufa038.info
 unctad.org = un trade and development|unctad|联合国贸发会议|联合国贸易及发展委员会|联合国贸易和发展|联合国贸易和发展会议|聯合國貿易及發展委員會|聯合國貿易和發展
 unmannedtechshop.co.uk
 ushistory.org
 usk-olsztyn.pl
 ustrasin.cz
 utsu12.com
-vanons.org
 ventdestrop.com
 vipvaultflowmax.com
 vitalus.com

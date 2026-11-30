@@ -11,6 +11,7 @@ aeno.nl
 afriyo.com
 aiseotech.com
 akz.by
+alloffice.se
 alzati.it
 am1460wixn.com
 amahosp.jp
@@ -35,6 +36,7 @@ atomicfabrik.com
 audunkleive.com
 avantgo.com
 b2b-games.com
+barbacoa-boise.com
 barby73.fr
 bas-darmstadt.de
 bate.hu
@@ -73,9 +75,10 @@ chemin-neuf.org
 chicor.com
 cinemateatroverdi.it
 cingles.es
+coachtreeoflife.com
 colonialfilm.org.uk
 com.it
-com.lb = mea|middle east|middle east airlines|middle east airlines - air liban|middle east airlines air liban sal|middle east airlines – air liban s.a.l.|middle east airlines – air liban sal|中东航空|中東航空
+com.lb = daily star|daily star lebanon|mea|middle east|middle east airlines|middle east airlines - air liban|middle east airlines air liban sal|middle east airlines – air liban s.a.l.|middle east airlines – air liban sal|the daily star|the daily star lebanon|中东航空|中東航空|每日星报
 comunitariojd.org
 conti-casino-at.co.at
 corporatelivewire.com
@@ -313,7 +316,6 @@ ocrnationals.com
 ofs-expo.jp
 okainsbaymuseum.co.nz
 ordumonde.com
-ourdreamaivideos.com
 overpass.es
 oxfordfriend.co.uk
 packhorseinn.co.uk
@@ -351,6 +353,7 @@ pseg.com
 puhoiheritagemuseum.co.nz
 pusselbitensskola.se
 quebec511.info
+radioalientokansas.com
 radiomaskaa.com
 raspberryshake.org
 rdherzsmartno.si
@@ -413,6 +416,7 @@ st-art.com
 subaru-sia.com
 suec.de
 superchibiknight.com
+suprabazar.be
 svartsologi.se
 swit.io
 sxqxyyl.cn
@@ -450,6 +454,7 @@ ufabet.com
 ultraroyalworld.com
 under-dogs.net
 unionagrogroup.com
+us8tv.com
 vamosmallorca.nl
 vemapostar-casino-oficial.xyz
 vhsrt.de
@@ -464,6 +469,7 @@ warmsprings.com
 wecf.ca
 weimaqi.net
 wellingtonmuseum.org.uk
+wendovernews.co.uk
 wendysharpe.com
 wentworth-nh.org
 whqsq.xyz

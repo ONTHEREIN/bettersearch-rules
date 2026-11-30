@@ -46,7 +46,6 @@ bdluxlimo.com
 bechdeltest.com
 belucci.hu
 betibetcasino-dk.com
-bigtrial.net
 birkenfeld-enzkreis.de
 blacktrans.org
 blokhuus.nl
@@ -80,6 +79,7 @@ chinawealth.com.cn
 chineseherbshealing.com
 christchurchstroudsburg.net
 chromatichq.com
+ciremeu.com
 cityinsurance.ro
 clearwateranalytics.com
 cliftonallsaintsacademy.co.uk
@@ -140,7 +140,8 @@ forthewicked.net
 framasphere.org
 friendlyrunet.ru
 frs-syltfaehre.de
-fu-berlin.de = daily med|dailymed
+fu-berlin.de
+fussballvorhersagen-de.com
 fv-faurndau-1922.de
 gabungansabah.com
 gemeindeavers.ch
@@ -154,7 +155,6 @@ gillinghammusic.com
 girlcarnivore.com
 giuliettochiesa.com
 globallongrich.com
-goldpricepak.com
 goldstationnetwork.it
 gongbaiyan.com
 gonorthwest.co.uk
@@ -174,7 +174,6 @@ hantek.com
 haraya-nami.jp
 harewoodcrematorium.co.nz
 hausen-spessart.de
-hay-88.org
 haystackeditor.com
 hbgenyuan.com
 hcdom.ru
@@ -184,7 +183,6 @@ hklive.org
 hokushinmdf.co.jp
 homecall.co.uk
 howstodo.com
-humbertorivas.com
 hussoneagles.com
 hyperjapan.co.uk
 ialcce.org
@@ -288,6 +286,7 @@ naco.gov.in
 nakladaslap.com
 nanjalawrites.com
 nativeamericacalling.com
+neindiana.com
 nemopisek.cz
 netvouchercodes.co.uk
 nextcare.com
@@ -313,7 +312,6 @@ pandaminer.com
 paolino.me
 parlaydeckbank.com
 parquearauco.cl
-partypro.nl
 paszab.hu
 pathflow.co.uk
 pazcastello.com
@@ -326,7 +324,6 @@ pikecountyil.org
 pixelfiber.us
 plan-international.org = plan|plan international|国际培幼会
 polizei.news
-pors888.com
 portalimprensa.com.br
 pr-cbs.ru
 precinct.com.au
@@ -375,7 +372,6 @@ scorewin.cz
 seifenmuseum.ch
 seinan-bus.co.jp
 seminoleisd.net
-sgp5000.com
 shabake-official.com
 sherlockiana.dk
 shimokita-mc.jp

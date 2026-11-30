@@ -28,7 +28,6 @@ alliedmovie.com
 alterno-apeldoorn.nl
 altri.pt = altri|altri sgps sa|altri, sgps, s.a.
 andreabraendli.ch
-anke-art.de
 apc.com = american power conversion|apc|apc by schneider electric|施耐德apc|美国电力转换公司
 apc.gov.tw
 apch.nl
@@ -50,7 +49,6 @@ bildungsinitiative-ferhatunvar.de
 bingolkisafilmfestivali.com
 bioaktuell.ch
 bob-an.com
-bollyhub.info
 bonus-track.net
 bostonusa.com
 brackleytownfc.com
@@ -61,10 +59,10 @@ bukyschwartz.com
 buswest.com.au
 bygopp.no
 ca7mays.shop
-cafethethao.live
 cap-collectif.com
 carolweymulleropen.com
 carstory.com
+caswino-casino-au.com
 cawlimburg.be
 cbscrangeborg.nl
 cchkuwait.com
@@ -127,8 +125,8 @@ emyo.jp
 ergovial.com.bo
 espwebsite.com
 euccan.com
-eurogenerique.com
 evolveyourfuture.co.uk
+excellence-health.com
 fantasypuckline.com
 farfetch.com = farfetch
 farne-islands.com
@@ -154,6 +152,7 @@ funny18a.com
 gambit.security
 gamiing.org
 gemeinde-kirchberg.de
+geomapapp.org
 geschriebene-geschichte.de
 getgrinds.com
 getreidemuehle-zwiefalten.de
@@ -231,7 +230,6 @@ labelleassiette.co.uk
 lamafia.com
 lanterisspace.com
 lcg.com
-lekdetectiemoorman.nl
 lemi.fr
 leorusso.com.br
 leovegascasino-ca.com
@@ -301,6 +299,7 @@ onallee.com
 onamae-desktop.com
 onestepoffthegrid.com.au
 onions-usa.org
+online-casino-pinco.ru
 openingchronicle.co.uk
 opsur.org.ar
 osecnice.cz
@@ -390,6 +389,7 @@ thecollegevoice.org
 theengineerspost.com
 theirm.org
 thememiles.com
+thewateringhole.co.uk
 thomasjung.uk
 thymeleaf.cn
 ticketportal.com.ar
@@ -415,6 +415,7 @@ usa61discovers.shop
 usahealthtips.com
 vaalit.fi
 vaseline.us
+vectorstyler.com
 verdict.de
 veridas.com
 versusapp.com
@@ -447,7 +448,6 @@ yanhuikeji.top
 yoavshemesh.com
 yogiessence.com
 yourfamilyhistorymag.co.uk
-yxs2jkv.com
 zacfox.com
 zee33reachs.shop
 zjtjmy.com

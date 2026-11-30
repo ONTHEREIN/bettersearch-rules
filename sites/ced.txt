@@ -75,6 +75,7 @@ cantook.net
 carlavall.com
 carnaldemise.com
 casino-guide-au.com
+casombie-casino.cz
 catalinaforcongress.com
 cbdoilsuk.com
 cbr.ug
@@ -85,7 +86,6 @@ cfei.es
 chateau-de-la-selve.fr
 chattanoogarehab.com
 chelanpud.org
-churchstreetdentalcare.com
 ciudadano.news
 clatsopcounty.gov
 clearpassage.com
@@ -121,9 +121,11 @@ discoveriesjournals.org
 dittelsheim-hessloch.de
 domaindachecker.online
 dossccsd.org
+drapjabdulkalam.com
 drawmeapixel.com = there is no game: wd|there is no game: wrong dimension|这儿没游戏：错误的维度|这里没有游戏：错误的维度
 drevohostice.cz
 drydentownshiplibrary.org
+dsosbrebestimur.org
 dsrs.dk
 duckyluck.ag
 earlann.net
@@ -159,6 +161,7 @@ frdmalh.com
 free-muenchen.de
 front-matter.io
 fsd1.org
+ftyaat.com
 fusionbetgroup.nl
 futami-kannonji.jp
 galgjurin.si
@@ -312,7 +315,6 @@ omnis.com
 oriprobe.com
 osdn.net = azpainter|open source development network|osdn|osdn.net|sourceforge.jp|開源開發網絡
 ou-lesura.com
-papadiddis.net
 parcapuane.it
 paroquia-corroios.pt
 pastorsunday.com
@@ -348,7 +350,6 @@ ridehudsonlink.com
 rioseo.com
 rkpctoekomst.nl
 rma-music.com
-roccityramen.org
 rodin-quartett.de
 rogersville.info
 rollstack.com
@@ -472,8 +473,8 @@ wuxiswd.com
 www2016.ca
 wyszogrodzki.pl
 x17pd.cn
-xdsy168.com
 xiaoyutai.com
+xiezzhi.com
 xn--80abe1cbjh.xn--p1ai
 xn--seitsemnthdenliike-rtbc.fi
 xxtxb.net
@@ -485,4 +486,3 @@ zeitgeist-project.com = zeitgeist|zeitgeist framework
 zgksl.org.cn
 ziplenta.ru
 zivilschutzverband.at
-zybr.io

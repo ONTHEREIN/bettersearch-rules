@@ -11,6 +11,7 @@ abj.or.jp
 ae-society.org
 afssa.net
 airmyp.com
+aiwan01.cn
 alanfreed.com
 alguenya.es
 amctheatres.com = amc cinemas|amc cines|amc entertainment|amc entertainment inc|amc entertainment incorporated|amc entertainment, inc.|amc loews|amc loews theatres|amc theater|amc theaters|amc theatre|amc theatres|amc娛樂公司|amc戲院|amc院線|amc電影院|american multi cinema|american multi cinemas|american multi-cinema|american multi-cinemas|cinema sounds|durwood theatre|durwood theatres|general cinemas|general cinemas companies inc.|planet movies|planet movies by amc
@@ -45,7 +46,6 @@ bitkingzspielothek.de
 blender.community
 boita.ro
 boldog.sk
-bong88bet.top
 bqsou.cn
 brendafroyen.be
 buffalodreamsfilmfest.com
@@ -165,7 +165,6 @@ hamasinfo.info
 hawaiiforvisitors.com
 hawthorn73.org
 haytir2.org
-healing-sounds.com
 heirinji.or.jp
 heliospectra.com
 hellomonaco.com
@@ -174,7 +173,6 @@ herbbrownartist.com
 hertswildlifetrust.org.uk
 hevizfolyoirat.hu
 hilaryboyd.com
-hkpos.world
 hohenwarth-muehlbach.at
 holicko.cz
 homeoffice.com.pl
@@ -184,7 +182,7 @@ hosplib.info
 houstontexans.com = houston texans|texans|休士頓德州人|休斯敦得克萨斯人|休斯敦得州人|休斯敦德州人|休斯頓德克薩斯人|休斯顿德州人|侯斯頓德克薩斯人
 ht-project-games.com
 hubert-burda-media.de
-humanists.international = humanists international|iheu|international humanist and ethical union|人文国际|人文國際|国际人文主义者和伦理联盟|国际人道和伦理联合会|國際人文主義者和倫理聯盟
+humanists.international
 hvidtfeldts.net
 iaph.es
 ice.ge
@@ -205,7 +203,6 @@ jaimegonzalo.com
 jalag.de
 jemartisby.com
 jempanufnik.com
-johnsad.ventures
 jordisorianoactor.com
 josephpetric.com
 journalofsing.org
@@ -224,6 +221,7 @@ khi.krd
 khumsup888.me
 kikan-roren.or.jp
 kimis-aliveriou.gr
+kinelitics.com
 klinik-mynte.dk
 koreapharma.co.kr
 korupharma.co.kr
@@ -249,8 +247,8 @@ lisaschrijft.nl
 livingandgiving.co.nz
 logisticsmgmt.in
 londonstakegate.uk
+longdrivecars.com
 lrrb.org
-lt12333.com
 luosong1.cn
 luxuryflooring.co.uk
 lystings.co.za
@@ -263,7 +261,6 @@ mendipatharcollege.com
 meridianproject.tw
 mestorudna.cz
 meurtresetmysteres.ch
-mgcc.com.cn
 michaelmcauliffe.org
 microwavebonding.com
 midwaymallshopping.com
@@ -284,11 +281,13 @@ muzsikasband.com
 naradahotels.com
 negd.gov.in
 netzwerk-homoeopathie.eu
+new-online-casinos.nz
 nicolaskhamsopha.com
 nira.or.jp
 noahs-ark.am
 nrw-tischtennis.de
 ntwrk.com.au
+nutricione.es
 oai.lu
 oakvillegrocery.com
 obec-petrovice.cz
@@ -346,6 +345,7 @@ rynekpracy.org
 sachsenhagen.de
 sadeghi.gallery
 saint-branchs.fr
+saldoplus.pl
 sanego.de
 sanfrancescopatronoditalia.it
 sannicol.it
@@ -356,6 +356,7 @@ schmidt-clemens.de
 scholpp.de
 scol.com.cn
 sekikagu.co.jp
+seniormarketsales.com
 sergiogarcia.com
 sfetd-douleur.org
 sfhistoricalsociety.org
@@ -429,7 +430,6 @@ triumgroup.com
 tropomi.eu
 truck-one.com
 tsvrol.de
-ttaxi.nl
 tvbergueda.cat
 twyfordschool.com
 ukrainianmuseumdetroit.org
@@ -482,7 +482,6 @@ yisilian.cn
 yooralla.com.au
 ysepan.com
 yverdon-rugby.ch
-yzilabs.io
 z-design.sk
 zdm.lt
 zelvek.eu

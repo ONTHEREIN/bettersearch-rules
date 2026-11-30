@@ -3,7 +3,6 @@
 3perf.com
 4newsquare.com
 7u7appapk.info
-8xx.fund
 ableto.com
 acessibilidade.gov.pt
 actionjunkhauling.com
@@ -41,6 +40,7 @@ aytobarcodeavila.com
 backlinkschecker.shop
 bankaustria.at = bank austria|ucba|unicredit bank austria|unicredit bank austria ag|奧地利銀行
 basilstrategies.com
+begad.ae
 bellevue.de
 bemissbella.com
 beneteau.com
@@ -114,7 +114,6 @@ critsend.com
 cultivatedculture.com
 cvetmir3d.ru
 cynthiadavis.net
-dabang888.com
 dacada.com
 dailyslotspoint.uk
 damhsoir.ie
@@ -184,8 +183,10 @@ gobuntu.org = gobuntu
 godfield.net
 goudsteencompany.nl
 grassicgibbon.com
+greenkogroup.com
 grondalsbatklubb.se
 grossraeschen.de
+groupe-logipresse.com
 gruene-miesbach.de
 gsopdehost.de
 hager-moss.de
@@ -324,6 +325,7 @@ mx-88.cn
 mystake.net.pl
 naa.aero
 naftmissan.com
+nagaempire.com.se
 namur.ca
 nanoentek.com
 nash959.com
@@ -379,7 +381,6 @@ peter-assmann.com
 phelps-stichting.nl
 phpeace.org
 pigsindiegames.com
-pinco-mn.net
 plata.com.mx
 plitkimnogo.ru
 ploechl-druck.at
@@ -426,7 +427,6 @@ sanktabirgitta.se
 sanluisdelapaz.com
 sapdesignguild.org
 saramayhew.com
-saulkrastuslimnica.lv
 schooladminonline.com
 scottdale.com
 senecahawk.net
@@ -504,6 +504,7 @@ twake.app
 uatp.com
 ubbo-enninga.de
 ueforum.se
+ufa15k.com
 ufs.rs
 ulniti.ru
 uniklinikum-saarland.de

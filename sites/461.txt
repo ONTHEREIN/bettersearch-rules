@@ -1,6 +1,5 @@
 7gadgets.com
 888b.soccer
-889993824.xyz
 8degreethemes.com
 98win28.net
 abortionfunds.org
@@ -11,10 +10,10 @@ adasbooks.com
 admirk.ru
 agricon.com
 aigrefeuille31.fr
+aklabs.com
 alaingree.com
 alexandersinchuk.com
 allcloudhub.com
-allos.com.br
 alphareelsmedia.it
 amagasaki-library.jp
 anbi.nl
@@ -73,6 +72,7 @@ camporaweb.it
 capemaytech.com
 carlaspearls.com
 casina.com
+casino-velobet.de
 catterickbridge.co.uk
 cavemancraig.com
 ce-soft.info
@@ -97,7 +97,6 @@ conservatoriovivaldi.it
 consulat-metz-algerie.fr
 contecprofessional.com
 contractorprosonline.com
-controversialtimes.com
 copa.dk
 crimsonridgea.com
 critterkartracing.com
@@ -126,7 +125,6 @@ drive-des-fermes-de-puisaye.fr
 drvictorpadillasanchez.com
 dtfc.co.uk
 dublekick.com
-dupontcircleyogadc.com
 easypanel.io
 ebiche.com
 ecoagricultor.com
@@ -434,6 +432,7 @@ tplogic.com
 tramway.co.uk
 transip.nl
 trudovyebudni.ru
+turkscapital.com
 tus-makkabi.de
 tvafilms.ca
 ubuntu-mate.community
@@ -444,6 +443,7 @@ unahoramasencanarias.com
 uniteagainstbookbans.org
 usa61marriagess.top
 vastavirta.net
+vavana.com
 vdwf.de
 viewpointewinery.com
 villageofandrew.net
@@ -462,6 +462,7 @@ winehq.org = mono|mono project|w.i.n.e.|windows emulator|wine|wine is not an emu
 withpoly.com
 wizajny.pl
 woodsideprimaryacademy.com
+wyoenergy.org
 wyoming-county-health.org
 xn----dtbhajdhrugk5a1kqc.xn--p1ai
 ynk3gww.cc

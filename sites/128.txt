@@ -26,6 +26,7 @@ apathbeyond.com
 appclose.com
 arccinema.ie
 arquiacapulco.org
+asheblog.com
 astridlindgrensnas.se
 astro-research.org
 atc-network.com
@@ -71,6 +72,7 @@ casarotto.co.uk
 casinowinbay.org
 cathiunsworth.co.uk
 catholique-moulins.fr
+cdbclarinos.com
 cgc-assurance.com
 chowdsp.com
 cim.co.uk
@@ -145,7 +147,6 @@ fpcnyc.org
 freefall.space
 freshmail.com
 fretex.no
-funeralalternatives.net
 fybjig.com
 gaialuna.com
 gamingchampions.de
@@ -172,6 +173,7 @@ hcn.co.kr
 heemkring-merksem.be
 heritagecenter.org
 hexer.ru
+heybet104.com
 hifkgymnastics.fi
 hitclubb.actor
 hjertingif.dk
@@ -213,7 +215,6 @@ kmetro.com
 kmpt.nhs.uk
 kokotaylor.com
 kumano.lg.jp
-kyccla.org
 laboitecarree.org
 lanecollege.edu
 latifeci.art
@@ -253,7 +254,7 @@ michellecaswell.org
 microalg.info
 miguelangelacebo.com
 missoklahomateen.org
-mnn.com
+mnn.com = mnn.com|mother nature network|大自然網站
 mockup.zone
 modernclassicpulse.uk
 moon61executives.top
@@ -310,6 +311,7 @@ pathcare.co.za
 pc-service.kz
 peopleforpaul.com
 pewsey-vale.org
+phoenixamerica.com
 phrathatchaehaeng.org
 pitango.com
 pkn-ruinen.nl
@@ -353,6 +355,7 @@ sdjubao.cn
 seemecnc.com
 seitt.es
 seminar-maulbronn.de
+shoedryerstore.com
 shoesyeezy.com
 silvertrack.it
 situoxinxi.com
@@ -411,7 +414,6 @@ transhealthcare.org
 trisports.jp
 troelsch-holzkunst.de
 troyescinema.com
-true-fortune-casino5.com
 tsurinews.co.jp
 udalmansa.com
 uknews.org.uk
@@ -461,7 +463,6 @@ xtabj.com
 y719s.cn
 yamanaka-spa.or.jp
 ychjzc.com
-yesyili.com
 ythewait.com
 yuanzugc.cn
 zalhostice.cz

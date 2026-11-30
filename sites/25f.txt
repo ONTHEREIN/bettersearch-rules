@@ -5,6 +5,7 @@
 3dfx.com
 4learn.co
 777vaultgame.fi
+7cratosslot.com
 8855betam.com
 aawaa.net
 acadiacafe.com
@@ -25,6 +26,7 @@ alphakappadelta.org
 ama.org
 angoladigital.net
 animed.co.uk
+animerush.tv
 anko.gr
 antell-md.com
 archmereacademy.com
@@ -44,6 +46,7 @@ banca-romaneasca.ro = banca românească
 baoxiniao.com
 batteryzoneuae.com
 bbnl.nl
+berthiaume-du-tremblay.com
 betrixworld.co.uk
 biznesinfo.pl
 bladerio.com
@@ -63,6 +66,7 @@ caps.fr
 carteretgeneral.com
 casadoconstrutor.com.br
 casinogoprime.us
+casinoslot895.com
 caveri.it
 cbdcoupons365.com
 celebblast.co.uk
@@ -126,7 +130,6 @@ esetsupport.ru
 esgmaroc.com
 ethangreenbaum.com
 evemaudhubeaux.com
-every-foods.com
 exagen.com
 ezarondefense.com
 fairislebirdobs.co.uk
@@ -148,7 +151,6 @@ gamevortexy.com
 gamgi.org
 georesearch.ir
 ggpo.net = ggpo|good game peace out
-giml.org
 githack.com
 gkd.de
 glassstudio-otaru.com
@@ -195,7 +197,6 @@ jensen-transformers.com
 jewellerynet.com
 jhlibrary.org
 jinai.jp
-jinka.cn
 julesajim.cz
 jurinova.sk
 kalscott.com
@@ -306,6 +307,8 @@ oceanpribor.ru
 ocsan.gov
 oita.jp
 ojika.net
+omahanewswire.com
+oneil.co.kr
 onlinepharmacyrx.ru
 opawapubliclibrary.com
 optigen.com
@@ -315,7 +318,6 @@ osnabruecker-kammermusiktage.de
 paddingtonbearexperience.com
 paupyrenees-stadeeauxvives.fr
 penziondukla.cz
-pgzeus88win.com
 pianote.com
 piddleloop.com
 piecstawow.pl
@@ -348,7 +350,6 @@ rayonpolar.com
 regiocom.com
 renaiss.ac.jp
 renpho.com
-rentle.store
 requiem-derfilm.de
 rockinger-agriculture.com
 romanremodelingllc.com
@@ -384,6 +385,7 @@ solobservatoriet.no
 sonyahollins.com
 soob.sa
 soup.io
+spam4d-id.net
 spc.pl
 spf13.com
 spiroslaskaris.com
@@ -439,7 +441,6 @@ vlees.nl
 voodoo-dreams-casino-nz.com
 voxmundi.com.br
 vwa-ms.de
-wbecanada.ca
 wcho.com
 weapon-uk.com
 whitefoxcinema.com
@@ -461,3 +462,4 @@ ytrack11.com
 zarinp.al
 zlatnatrakia.com
 zootechnie.fr
+zvox.com

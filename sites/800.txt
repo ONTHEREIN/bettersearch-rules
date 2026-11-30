@@ -23,7 +23,6 @@ ajli.org
 alansonvikings.net
 alfalahschool.org.uk
 alfresco.com = alfresco
-aliktarraf.com
 alinedanioth.ch
 alittlemarket.com
 alphacardslab.it
@@ -61,7 +60,6 @@ bip-gov.pl
 bithabitat.barcelona
 bizzmarkblog.com
 bluemarinefoundation.com
-bolaslot.io
 bolsanic.com
 bolten-brauerei.de
 bonjours.eu
@@ -69,7 +67,6 @@ boston-miso.com
 bpa.cu
 bssgroup.com
 buntingmagnetics.com
-byjc-fsa.com
 ca61firstss.shop
 cakhiatvz.live
 cameramagica.fr
@@ -112,7 +109,6 @@ ddlc.net
 deepburner.com = deepburner
 deux-sevres.fr
 digitalmatter.com
-dnpaguey.com
 dokku.com
 dooly.ai
 doyoe.com
@@ -153,6 +149,7 @@ frankkoolen.com
 franklinparkartscenter.org
 fressines.net
 fsspx.de
+fun88vietnam.tv
 futuracarbono.com
 gabriadze.com
 gamecare.org.uk
@@ -162,6 +159,7 @@ gawugy.com
 ghcf.org
 gianniparrini.com
 giremoutiers.fr
+globalbank.com.pa
 gonzalofernandezcastano.com
 graafjanvlissingen.nl
 grddd.com
@@ -252,6 +250,7 @@ learnquesty.online
 lecratere.fr
 lescitesunies.fr
 libaac.de
+liip.care
 lindenpl.org
 linq-management.com
 lockhunter.com
@@ -313,6 +312,7 @@ nymvpn.com = nym mixnet
 oberhausmuseum.de
 ohjoysextoy.com
 ongfad.org
+oriolangrill.com
 oryantiring.org
 oshanauto.com
 osloopen.no
@@ -340,6 +340,7 @@ protex.ai
 qi4dy4.cn
 qinzirongyao.com
 radiostudio1.fr
+read.solutions
 renemarik.de
 republic-news.org
 resna.org
@@ -383,6 +384,7 @@ smartgamblespace.com
 smithtea.com
 smittyscinema.com
 society.in
+soft-sng.ru
 somostv.com
 sonyayongjames.com
 soportugues.com.br
@@ -396,7 +398,6 @@ stpetersaari.fi
 sundan.com
 swissboring.com
 syngenta.co.jp
-tasis.com
 teaneckschools.org
 techlabs.by
 telemundo33.com
@@ -450,7 +451,6 @@ vivabetcasino.de
 vpmsndphss.blogspot.com
 vsof.org
 waggonathawkshaw.com
-walkproduction.com
 walmartmovie.com
 wangpiao.com
 weindorf-rech.de

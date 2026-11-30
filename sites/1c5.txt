@@ -96,7 +96,6 @@ compasshotels.co.uk
 compassionart.tv
 coocaa.com
 cory-henry.com
-cosmobet.cz
 cougargaming.com
 cpc-nyc.org
 crownplay.cz
@@ -133,7 +132,6 @@ edupsych.jp
 egyptiff.com
 eijc.de
 elazig.gov.tr
-elektrikshop.de
 elementdefense.com
 enginedown.com
 enosta.com
@@ -208,6 +206,7 @@ hellchess.com
 hema-cup-berlin.de
 honda-ri.de
 honmagolf-ec.com
+hotelformule1.in
 hotelisboa.com
 hotelsgravity.com
 hrad-landstejn.cz
@@ -225,7 +224,6 @@ idug.org
 ign.fr
 ijcrei.com
 in2013dollars.com
-indogenericexport.com
 industrialempathy.com
 industrifonden.se
 innervision-gamedev.com
@@ -272,6 +270,7 @@ lagazettefrance.fr
 lak.hu
 lancegooden.com
 landrover.co.uk
+lansky.name
 laska-lyon.fr
 latinkatolikkilisesiistanbul.com
 lb4sturgeon.eu
@@ -380,6 +379,7 @@ presbyteriancolleges.org
 prestige-irk.ru
 progressengine.click
 psu-suratthani-fc.com
+qdshengfulong.com
 qmlql.com
 qub.ac.uk
 rahlreviews.com
@@ -388,7 +388,6 @@ ravlakhempur.com
 redeemer.ca
 redmineup.com
 rgolympic.by
-rmdbike.pl
 robertpalmer.com
 ror.org
 rotateam.com
@@ -406,9 +405,11 @@ sccf.org
 scenariosuperbe.fr
 scottturman.com
 self.org
+sexdam3x.tv
 sggvw.cn
 sglmc.am
 shadowmatic.com = shadowmatic
+shkola10.ru
 shopgrove.au
 shopsucre.com
 shopviu.com
@@ -490,6 +491,7 @@ visitgeelongbellarine.com.au
 voladm.ru
 vvhumann.de
 waldemarrazniak.pl
+waldorfschule-thale.de
 waterheadacademy.co.uk
 ways-of-seeing.com
 wefls.com.cn

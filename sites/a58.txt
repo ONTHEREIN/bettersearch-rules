@@ -21,6 +21,7 @@ aglobotomie.de
 aijoining.com
 alabamanewscenter.com
 alaquacc.com
+alemannisches-institut.de
 allete.com
 almaselimovic.com
 angelika-werthmann.at
@@ -144,7 +145,6 @@ damialvarez.com
 danielboys.com
 davidianni.com
 davidicke.com
-desa-asemraja.id
 dmitrybobrov.com
 dojimariver.com
 donna4texas.com
@@ -185,6 +185,7 @@ garchinger-bauernbuehne.de
 gavion.ai
 genoauriemma.com
 gethip.com
+gg88.codes
 glasgowcathedral.org
 golden-crown.biz
 goldenspace.pl
@@ -215,15 +216,18 @@ i88vn.mom
 ibpt.org.br
 icyhot.com
 illuminationsmedia.co.uk
+inam-forchheim.de
 industrialagency.org
 ineos-abs.com
 instantdreamsmovie.com
 interactivebrokers.com = ib, interactive|interactive brokers|盈透證券
+iryxia.com
 iscrapgroup.com.au
 islamichouseofwisdom.com
 isp-control.net
 ivfmedia.org
 iws.or.kr
+iyokankou.jp
 j-coach.com
 jabra.fr
 jackpotdigest.de
@@ -252,10 +256,8 @@ karen-putzer.it
 katahdin.org
 kattenplaza.nl
 kawaso.co.jp
-kazakhstan-bettingoffersfinder.com
 kitrum.com
 kiviksmarknad.se
-kniegezonde.nl
 krpgcollege.in
 ksg.or.kr
 ktipart.hu
@@ -280,6 +282,7 @@ lifethefilm.com
 lillieharris.com
 lindsey-shaw.com
 linkvaobong88ag.club
+linkvsbet.com
 longueurdondes.com
 lorianalana.it
 lrri.org
@@ -363,6 +366,7 @@ polialmeria.es
 polkagalerie.com
 posteneger.nl
 prahareporyje.cz
+prediksipremium.com
 pri-pri.jp
 primeluxuryresort.com
 primeroyalspace.uk
@@ -379,6 +383,7 @@ pullmanweb.it
 purehomeriver.com
 puyehue.cl
 pzvnvh.cn
+qb50.eu
 qg88qg.com
 qsautorepair.com
 rachelbutera.com
@@ -428,7 +433,6 @@ soderhamnsff.se
 sofiavitoria.com
 sohjusha.co.jp
 sonika-vocaloid.com = sonika
-sonomacanopytours.com
 spa-castellane.fr
 spamartinique.fr
 spartoo.nl
@@ -467,6 +471,7 @@ thejulius.eu
 theladybugtransistor.com
 themarsh.org
 themeta.com
+theolivepress.com
 thepeoplesvoice.tv = newspunch|the people's voice|your news wire
 thesherwoodtextileworkshop.co.uk
 thunders.ai
@@ -504,7 +509,6 @@ verkopersonline.nl
 versifyer.com
 via9ra.com
 viivisekalkulaator.ee
-vikasa.com
 ville-croix.fr
 visit-mv.com
 visithemse.nu

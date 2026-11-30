@@ -30,7 +30,6 @@ arrivatrainswales.co.uk
 arts.ro
 ascatrecord.com
 asiapacbooks.com
-assetsamerica.com
 atlasspine.com
 atticaforcongress.com
 atumsoftware.ru
@@ -43,7 +42,6 @@ bacharach.de
 balieantwerpen.be
 balletdocumentary.com
 barlestoneprimaryschool.co.uk
-baybeachclub.com
 bdx.se
 beauxartsdeliege.be
 beijingsunpu.com.cn
@@ -64,6 +62,7 @@ bos.az
 brand-group.com
 brouchaud.fr
 c-e.com
+ca-grandmondial.com
 capitole-finance.com
 catholic-doc.org
 cb-asahi.co.jp
@@ -136,6 +135,7 @@ euroscan.org
 evilmadscientist.com
 exposeert.com
 eyof-maribor.com
+faairplay24.com
 fadetosilence.com = fade to silence
 faithacademy.co.in
 familiamanassero.com.ar
@@ -167,7 +167,7 @@ georgeslane.fr
 getaccn.com
 getfinn.com
 gloriarubiolargo.com
-gob.ni = president of nicaragua|尼加拉瓜总统|尼加拉瓜總統
+gob.ni = presidency of nicaragua|尼加拉瓜总统|尼加拉瓜總統
 godrejsregalpavilion.info
 gofund.me
 goyardshandbag.com
@@ -233,7 +233,6 @@ junction.co.uk
 justnow-sg.de
 jwkj8.com
 jyoubuya.co.jp
-kadentaidot.fi
 karaokekalk.de
 karing.app
 karryglobal.com
@@ -281,7 +280,6 @@ mexicancaribbean.travel
 mialeticia.com
 miaoli.gov.tw
 michelebrittany.com
-milanocard.it
 mindfuldivinginstitute.com
 mitm.institute
 moderngoldstudio.uk
@@ -460,6 +458,7 @@ winterborn.info
 withknown.com
 wjjn.net
 woodlandcemetery.ca
+worldclaw.ai
 xbepo.cn
 xn--80akodoacehigf0l.xn--p1ai
 xpfoam.com

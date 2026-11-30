@@ -44,7 +44,6 @@ bigclash.no
 bingler.com
 biomics.ru
 bithellgames.com = tron identity|tron: identity|創：身份|創：身份識別
-blindtigeralehouse.com
 boletopolis.com
 bonhamsp.com
 bonnienfield.com
@@ -208,6 +207,7 @@ jackrossopinions.blogspot.com
 jahanahayes.com
 jarisforum.no
 jessicamolaskey.com
+jfmoreiradeconegos.pt
 jgstiftung.de
 jin-aikai.com
 jizokuka-kyufu.jp
@@ -345,6 +345,7 @@ platinumarena.ru
 plcmc.org
 politiekempenland.be
 postcodegarant.nl
+powershellempire.com
 pqphan.com
 primepointzone.nl
 probl-endojournals.ru
@@ -381,9 +382,11 @@ sager.com
 sappellereviens.com
 savepic.net
 schererville.org
+scholenic.nl
 schoopedia.com
 screamageddon.com
 scsu.edu
+sdhyjx.net.cn
 sdjs.gov.cn
 seaturtles911.org
 seibuhochi.com
@@ -404,7 +407,6 @@ skfest.ng
 slashroot.in
 sleepeducation.com
 slottrack376.de
-socialcurator.com
 socialmarketstreet.nl
 soulescort.com
 southwindairlines.com
@@ -446,9 +448,7 @@ thera-bandacademy.com
 thesocialms.com
 thewickednoodle.com
 tiffaniloveart.com
-tjjironcastings.com
 tjrxch.net
-tomassini.com
 tooeleco.gov
 tour-blanche.com
 tourbitwawarszawska1920.pl
@@ -460,6 +460,7 @@ tregastel.fr
 tribunedirect.fr
 trust.org
 turnerschaft-kronach.de
+turnpike.gg
 tux.at
 tyujrtewrt.cn
 u63ekd.cn

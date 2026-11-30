@@ -16,13 +16,13 @@ afs-akademie.org
 agilitycampus.com
 agromat.ua
 ailytics.ai
-akchallenger.org
 aki.gov.hu
 akkord.az
 alex3.net
 allambicare.org.au
 allobank.com
 alpenverein-kempten.de
+alphadoctor.com.br
 amazonslotscasino-es.es
 amfibi.com
 amorphis.net
@@ -69,6 +69,7 @@ blogdailyblog.uk
 bolognawelcome.com
 bormioliroccopackaging.com
 brookwood.edu
+brunocafferata.com
 buchbinder.net
 buetschwil.ch
 buildd.co
@@ -116,6 +117,7 @@ dexi.net
 diamondbear.com
 digfingroup.com
 djuna.kr
+dntp-mixture.com
 dominik-wassenhoven.de
 donnelly.edu
 dououji.com
@@ -198,7 +200,6 @@ hfcathedral.org
 hgjoihh.com
 hillsboroindustries.com
 hitmehardandsoftmovie.com
-hizhuxue.com
 honeyheaven.co.uk
 hoodmanusa.com
 hotelwbf.com
@@ -337,7 +338,6 @@ nylottery.org
 obeckaterinice.cz
 objectflor.de
 okisemi.com
-onlineessayshelp.com
 orenday.ru
 over55club.co.uk
 paracelsus.de
@@ -362,7 +362,6 @@ pridefc.com = pride fighting championships|pride格斗锦标赛
 propagandacritic.com
 propertism.in
 prpnigeria.ng
-psajournal.org
 psirj.ir
 pslquarterlyreview.info
 qi77m.cn
@@ -464,7 +463,6 @@ tzjt58.com
 ucristianainternacional.net
 ufaz.az
 ums.ac.uk
-una888.in
 uni-trier.de = deutsches worterbuch|deutsches wörterbuch|dwb|德語詞典
 unixboard.de
 usa33churchs.top
@@ -502,6 +500,5 @@ yurimansur.com
 yuuma7.com
 zaidin.es
 zenline.it
-zigzagslot.properties
 zinc.it
 zoe-vn.com

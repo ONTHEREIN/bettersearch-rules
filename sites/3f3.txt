@@ -81,9 +81,9 @@ chandlerok.com
 chargebackstop.com
 chateaudevair.com
 chausuyama.com
+cheebow.info
 cherry-hearts.jp
 chicagoinmaps.com
-chickenroadbet.ca
 chupachups.de = chupa chups|珍宝珠|珍寶珠
 cimatron.com
 cineartfilmes.com.br
@@ -121,7 +121,6 @@ davidtwohy.com
 dbyjxc.cn
 dcnonl.com
 dcsaff.com
-defestivalmakers.nl
 design.ac.jp
 diarioficial.cl
 digitalo.de
@@ -145,6 +144,7 @@ ettlysandenamn.se
 europatherme.de
 evangreer.org
 f-gakkai.net
+fafa222kh1.com
 faronet.be
 fgdb.ro
 fhahoreca.com
@@ -182,6 +182,7 @@ gir.co
 girodellalunigiana.org
 gmh.de
 go4it.ro
+goffi.org
 goldenarenaworld.com
 gomiblog.com
 grant-thornton.co.uk
@@ -199,7 +200,6 @@ hauenstein-ifenthal.ch
 hendersonsboys.com
 hertfordshirecheetahs.co.uk
 hihaibao.com
-hillrosecolorado.org
 himure.jp
 history-of-ukraine.ru
 holepark.com
@@ -211,13 +211,12 @@ hotel-ami.de
 hotellbriggen.se
 humphreystfrancis.com
 hush.se
-ikanbot.com
 ilexfoundation.org
 impulsblog.com
 indosterlingtechnomedia.com
 inq7.net
 institute-history.tj
-interpolnyc.com
+interpolnyc.com = interpol|國際刑警樂團|音特波樂團
 iowacounciloffoundations.org
 ipp.eu
 iva-advice.co
@@ -254,6 +253,7 @@ kuaisou.com
 kultus-bw.de
 kumi-tsu.com
 kurier.at
+kuwagatower.com
 ladiespowercycling.com
 larrynickel.com
 leadville-train.com
@@ -264,8 +264,11 @@ leliaglass.com
 leschamaniers.com
 lesminimes-lyon.org
 lhmjaa.com
+liangandyu.com
 lifehacking.nl
 limousineinsanfrancisco.com
+lingolooper.com
+linksyssmartwifi.com
 lockheedmartin.com.au
 londonfruitconnect.uk
 londongamingmarket.uk
@@ -280,12 +283,14 @@ mattalt.com
 mcwcasino-zone.org
 mediengruppe-rtl.de
 mediterraneangardensociety.org
+meinlschmidt-gruppe.de
 mel.fm
 memphiswaste.org
 mi-college.net
 miamarket.it
 microassembly.com
 mikrotribologiecentrum.de
+milanobet216.com
 millenniumprize.org
 min.io = minio
 mindstorage.cn
@@ -293,7 +298,6 @@ modernwinnerservice.uk
 momentumanchorlog.co.uk
 monsters.fm
 moon7happys.top
-mostbetcasinoplay.com
 mt-spy2.net
 museodelahuerta.es
 myergani.gov.gr
@@ -317,7 +321,6 @@ obec-blazim.cz
 okinawa-bank.co.jp
 oliverdue.dk
 oliviermiliton.com
-onlinecasinosingapore.com.co
 open-file.ru
 openmindprojects.org
 originalhighwaymen.com
@@ -355,7 +358,6 @@ psychelit.com
 pt-hotels.com
 puhua.cc
 purpleocean.co.kr
-qteahealthandwealth.com
 quindio.gov.co
 qvbuy.com
 radhostice.cz
@@ -401,6 +403,7 @@ snuscore.com
 sofiedumont.nl
 solar-economy.eu
 sones.es
+speakingo.com
 spinmatrix.id
 srebrenik.ba
 sscisd.net
@@ -434,12 +437,12 @@ tafttheatre.org
 taipei2014.tw
 tandt-studios.com
 tannvern.no
-taruhanmax.com
 taylormatthewsfoundation.org
 techandsensibility.com
 techniekmeteenziel.nl
 textjournal.com.au
 teymeadow.com
+theacademic.com
 thedirectorybydesign.shop
 thef1formula.com
 thefameblogs.com
@@ -485,7 +488,6 @@ wehm.com
 whitsundaycoastguardian.com.au
 wnwb.com
 woon-boerderijmaja.nl
-wow-casino-us.com
 wt9zj.cn
 wtsenergy.com
 xn--80aaagdg6ctabtdlq.xn--p1ai
@@ -498,4 +500,3 @@ yurakuchomuseum.jp
 zee7sources.xyz
 zsh.org
 zstrjn.com
-zugucase.com

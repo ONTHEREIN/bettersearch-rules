@@ -17,6 +17,7 @@ ads2.contentabc.com
 adyen.com = adyen|adyen n.v.
 ahfa.us
 alexandralemus.com
+alfarabius.kz
 altcancer.com
 americanalpineclub.org
 americandream.de
@@ -37,6 +38,7 @@ associazionegorki.it
 astrobl.ru
 atefia-cz.cz
 aub.org.ua
+audomainecanin.com
 backlinkcheckerseo.space
 balbinoginer.fr
 bamse.se
@@ -105,6 +107,7 @@ devlinconsulting.fr
 dibodating.com
 didomi.io
 die-wehrmakers.de
+digitalradiotech.co.uk
 dirkdeklein.net
 divenewswire.com
 djmarleymarl.com
@@ -116,7 +119,6 @@ donnafugata.it
 dotstech.com
 duxbkrr.com
 duzirui.com
-egyres.com
 einverne.info
 elastinen.com
 electsuerezin.com
@@ -153,6 +155,7 @@ golfselect.com.au
 goodwillcolorado.org
 gordianrooms.com
 gov.gu
+grandivy-uk.com
 gta.world
 gunnuts.net
 halifaxseaport.com
@@ -174,12 +177,15 @@ iberdrolageneracionespana.es
 icomp.de
 ifa.com.au
 iga.ca
+ignite-japan.com
 ijailbreak.com
 ilkemarechal.com
+index-qqsports.com
 ingress.com = ingress|ingress prime|scanner [redacted]
 inppa.ro
 internet-radio.com
 introhive.com
+irriga-systems.com
 ishiyan.com
 isranalytica.com
 istanbulsenin.org
@@ -310,7 +316,6 @@ papagrowsfunk.com
 papfabrik.dk
 pasadenaheritage.org
 pedulilindungi.id = pedulilindungi
-phonepower.com
 pin-up-india.com
 piotrbaron.pl
 pixelynx.io
@@ -376,7 +381,6 @@ solkryptocasino.de
 sonofthemask.com
 sopranistka.pl
 soulboundgame.com
-sportsbet522.io
 spybett.net
 sslchecker.com
 ssyer.com
@@ -430,12 +434,12 @@ vapeaustria.com
 varnecicordel.blogspot.com
 vegebg.org
 vibrantplate.com
-vid123.top
 viewpickjournal.co.uk
 vikingsholm.com
 villamedia.nl
 ville-garches.fr
 visitsmokies.org
+vkubet.casino
 vnedu.vn
 vokks.no
 vsg-sspes.ch
@@ -449,9 +453,9 @@ wsa.com
 wsem.ru
 xjeew.cn
 xnxxcn.com
-xzyyzx.com
 yglpasia.org
 yoosookim.com
+yunoshimakan.co.jp
 zero1.org
 zoff.co.jp
 zupavodnjan.com

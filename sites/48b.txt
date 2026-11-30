@@ -16,7 +16,6 @@ allbrightlaw.com
 almau.edu.kz
 alphagamble147.com
 amb88-plus.com
-anaged.org
 anayamusic.com
 anpdm.com
 apccolombia.gov.co
@@ -32,6 +31,7 @@ averymemorialassociation.com
 axapuscointernationalfilmfestival.com.mx
 bachchorkarlsruhe.de
 baotintuc.vn
+barbershoplaclasse.com
 bashundharagroup.com
 batobesse.com
 batterijenstunter.nl
@@ -137,7 +137,6 @@ eurochambenin.com
 exodoss.com
 expo2025germany.de
 falmouthroadrace.com
-fantasycourtwhiz.com
 fastapi-admin.cn
 fastbet-fi.com
 fatimahosp.co.kr
@@ -199,7 +198,6 @@ journalprime.uk
 justnaija.com
 k12.cl
 kainumahiroshi.net
-kalebet134.com
 kalisport.com
 kasiagandor.com
 katieingram.ca
@@ -207,6 +205,7 @@ katjaverheyen.be
 kayoko.mom
 kendieveryday.com
 kennoxheadwind.co.uk
+keobongda2026.com
 kimmoelands.nl
 kindaling.de
 knockoutsbaseball.com
@@ -221,7 +220,6 @@ lauralarocca.com
 laurusfilmfestival.ru
 lavueltaaltachira.com
 lcpalbumproject.org
-lemishine.com
 lesilex.be
 liberal-arts.vip
 liferay.com = liferay portal
@@ -246,10 +244,8 @@ masalankisa.fi
 mawayy.com
 mdcn.gov.ng
 megapolisqatar.com
-melektaksi.com
 mercedes.band
 merlanfrit.net
-miami-history.com
 minercat.com
 minoanatlantis.com
 minterne.co.uk
@@ -285,7 +281,6 @@ oneid.uk
 opcina-antunovac.hr
 opumo.com
 orange.ch
-oregonhealthmart.com
 organictea-cosmetics.com
 orlandosentinel.com = orlando sentinel|orlando sentinel star|orlandosentinel.com|the orlando sentinel|the orlando sentinel star|奥兰多前哨报|奥兰多哨兵|奥兰多哨兵报|奧蘭多前哨報|奧蘭多前哨隊|奧蘭多哨兵報|奧蘭多守望報|奧蘭多衛報
 ornolac-ussat-les-bains.fr
@@ -321,6 +316,7 @@ primaria-online.ro
 pssi.in
 pulsepakistan.com
 qqmilan1.com
+qs8883.com
 rapidscale.net
 rcvabtp-terrassement.fr
 redpandanetwork.org
@@ -348,6 +344,7 @@ securejackpot.ca
 serviziocontrattipubblici.it
 seychellespostalregulator.com
 sgp4d.life
+sgsgroup.de
 shanghaiyizhi.com
 siescoms.edu
 sixtybricks.co.uk
@@ -359,6 +356,7 @@ solanacasino.se
 source1media.nl
 speak4.app
 spikestactical.com
+squidproxies.com
 st-margarets.co.uk
 star50becomes.de
 stenmans.org
@@ -447,9 +445,8 @@ yasuda-re.co.jp
 yebradebasa.es
 yhnnmaa.com
 yucl.net
-zacbrowser.app
+zacbrowser.app = zac browser
 zee33churchs.top
 zee7pains.xyz
-zipporahfilms.com
 zknives.com
 zupnija-preska.si

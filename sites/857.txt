@@ -1,6 +1,5 @@
 13612810.com
 14wall.com
-22753627.com
 50plus.or.kr
 600betlucky.net
 67n.asia
@@ -117,6 +116,7 @@ cruxis.com = houdini
 cruzverde.cl
 culips.com
 culturalcenterarts.com
+cvcn.pt
 czajkow-gmina.pl
 czs.org
 dailynews.co.zw
@@ -125,8 +125,8 @@ dallasfriday.com
 davidp.be
 dea.gov.in
 deirdreclune.ie
+den.org.au
 deshapran.com
-dewaslot9.net
 dewender.de
 dgss.de
 diamond-game-ph.com
@@ -136,9 +136,9 @@ diviofficial.com
 dobrin.cz
 dogwifhat.us
 doomwiki.org = spear of destiny|wolfenstein 3d: spear of destiny
+draemmli.info
 dsv.nl
 dustindiaz.com
-dusuyizhi.com
 dv.com
 dvddecrypter.org.uk = dvd decrypter|dvddecrypter.com|dvddecrypter.org.uk
 dynamomania.com
@@ -191,6 +191,7 @@ getauctor.com
 getddhospi.com
 getfido.com
 gingerwyrick.com
+godraughts.com
 goldsteinresearch.com
 golflagrandemotte.com
 gptcbus.com
@@ -224,7 +225,6 @@ if.tv
 imedinews.ge
 imobabics.com
 inasp.org.uk
-infobari.com
 infoglobe.cz
 infomaker.se
 inquirer.com = philadelphia inquirer|the inquirer|the philadelphia inquirer|費城問詢者|費城詢問報|费城问询报
@@ -364,6 +364,7 @@ phias.space
 pinebluffschools.org
 pinkshell.com
 pixelvegas.it
+pixme.io
 play-games.com
 podyssey.fm
 poke.com
@@ -427,7 +428,6 @@ solution.bank
 sommerrevy.dk
 spliethoffgroup.com
 spochan.ro
-sport-bets.top
 spsejecna.cz
 stanhattie.com
 stealthoptional.com
@@ -450,12 +450,10 @@ theacesforreal.com
 theglossarymagazine.com
 thehollywoodgossip.com
 thelittleclinic.com
-thetruthspy.com
 thomas-dehler-stiftung.de
 thousandtrails.com
 tiergarten-neustrelitz.de
 time2win.at
-togel08.net
 tov.be
 townofnavassa.org
 tracyoking.com
@@ -473,7 +471,6 @@ urbanweekly.us
 valsanagra.it
 vermontlaw.edu
 vibranthomehealthcare.com
-vidcore.io
 vielfalt-macht-uns-stark.de
 vik.be
 vip66.africa

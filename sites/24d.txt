@@ -41,6 +41,7 @@ autohero.com
 avioaero.com
 bartimeusfonds.nl
 bcpat.com
+bd-ev.de
 bearheartkids.ca
 benblisstenor.com
 beredskabsinfo.dk
@@ -137,13 +138,13 @@ ehengcwkj.com
 ehkirola.eus
 elydrainageboards.co.uk
 energytechsummit.com
+epeios.jp
 episcopalarchives.org
 erbak.com
 esaregistration.org
 espacetetedor.com
 eurovisionhusavik.com
 event-lab.jp
-fafa118cam.com
 farges-allichamps.fr
 fariansabahi.com
 farmersforum.com
@@ -205,7 +206,9 @@ hbsxhd.com
 hcahealthcare.com = hca|hca healthcare|hca醫療衛生機構|hospital corporation of america|美国医院集团
 headjs.com
 hello-cthulhu.com
+hiltcrc.com.au
 himalayanglacier.com
+hkfswnpq.cc
 hobiecat.com
 holyrosarytaunton.org
 homeinstead.de
@@ -217,7 +220,6 @@ iaaim.co.uk
 ice-sarunyu.com
 ihact.org.au
 ikeshita-sekkei.com
-ikouzinamas.gr
 ilmondodiadriano.it
 ilpretore.wordpress.com
 imperix.com
@@ -331,6 +333,7 @@ olb.com
 oldsaltfarm.com
 omega-digital.io
 onebaby.be
+onsale.space
 openjfx.io = javafx
 openu.in
 orrapim.com
@@ -388,6 +391,7 @@ restaurant-asiatique-esseylesnancy.fr
 rheezerwold.nl
 richardsfamousfoodpodcast.com
 richcard.in
+riift.in
 ringpower.com
 roanokeisland.com
 rollinocasino-ro.com.ro
@@ -415,7 +419,6 @@ shop3m.com
 shulginresearch.org
 sigandooreducation.com
 silentlifefilm.com
-singlesdirect.net
 slidedown.io
 slotpalace.us
 smxing.com
@@ -479,9 +482,7 @@ totovoetbalweddennl.com
 touttoutcourt.com
 tplex.co.kr
 trendbright.uk
-trophee-objets-connectes.fr
 trvernymd.com
-trymintly.com
 tubabel.com
 twinxcasino.com
 twitterandteargas.org

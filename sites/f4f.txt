@@ -1,7 +1,6 @@
 008000.com
 040000293.xyz
 108shiva.com
-111bola.info
 1crm.ru
 abannerisunfurled.com
 ac.gov.br
@@ -20,8 +19,6 @@ ampelio.fr
 analytik.news
 anime-starzz.online
 aotenergy.com
-appweb.com.co
-arihanttravel.in
 armaghcityfc.co.uk
 artdirectors.org
 artsparty.org
@@ -34,7 +31,7 @@ backlinkurlchecker.website
 badkamerxxl.nl
 bagnewsnotes.com
 bakker-postma.nl
-bancomontepio.pt
+bancomontepio.pt = banco montepio|caixa económica montepio geral|cemg
 banovcenadondavou.sk
 bantbreen.com
 bashinform.ru = bashinform
@@ -46,6 +43,7 @@ benfjones.net
 bennyturner.com
 bergslagen.se
 bestvisionnodezone.nl
+betpark3.com
 beylikduzuescort10.sbs
 bharatamatacollege.in
 biglaunch.net
@@ -95,6 +93,7 @@ comicfestival-muenchen.de
 condadoplaza.com
 congreso.gov.py
 corbisimages.com
+correiokianda.info
 corsicatech.com
 coupiacsudaveyron.fr
 cravebyrandomhouse.ca
@@ -135,7 +134,6 @@ fabian-mehring.de
 fantasticyes.com
 fatheryod.com
 festivalcinepride.com
-fezolinetantcatalog.com
 ficc.it
 fieldd.co
 finanzamt-luebbecke.de
@@ -155,6 +153,7 @@ gemfields.com
 generatorfun.com
 georgestamatakis.com
 georgetownohio.us
+getholdings.com
 ghibli-park.jp
 giornaledeinavigli.it
 gisela-varzandeh.de
@@ -208,7 +207,6 @@ ironisking.com
 islamoriente.com
 issicbenin.com
 istitutocinematografico.org
-izlemac2154.sbs
 jcsybt.com
 jdacademy.org.uk
 jens-koester-salzhausen.de
@@ -223,6 +221,7 @@ jsqjhb.com
 jxtcms.net
 jyskerealkredit.dk
 kalundborg-cc.dk
+kangaroo-88-casino-official-au.com
 keepersofthewild.org
 kelere.cn
 kellyaward.com
@@ -234,6 +233,7 @@ kiebitzensteiner.de
 kk-to-bu.co.jp
 kkagro.com
 knowlify.com
+kollwitz-moritzburg.de
 kumamoto-ymca.or.jp
 kursy-seo-1.ru
 kyushu-card.co.jp
@@ -324,7 +324,6 @@ paymentsense.com
 paywinkel.nl
 pencaritogel.com
 pepins.com
-perthgolfphysio.com
 peterverhoyen.be
 petpetmates.com
 pihtiputaanseurakunta.fi
@@ -413,7 +412,6 @@ slotspoint.co.uk
 snapfans.live
 snobe.co.uk
 sogem-omvs.org
-spectrabase.com
 spicyip.com
 sports56whbq.com
 sprecherdatei.de
@@ -436,7 +434,6 @@ swaylink.co.uk
 swayscene.co.uk
 syndicatdesjusticiables.wordpress.com
 szwqxcb.cn
-tailleurauto.com
 tame.com.ec
 tanabeconsulting.co.jp
 tausoft.org = .tta|true audio, version 1|tta
@@ -473,6 +470,7 @@ tsv-aschenau-breitenhausen.de
 tt88.locker
 udm.kz
 umenipromesto.eu
+usahaprediksitotomacau.lat
 v-nova.com
 vansonbourne.com
 vardagsarenor.se
@@ -514,10 +512,12 @@ xlysauc.com
 xn--d1acphegrfddh.xn--p1ai
 xn--dstrupkirke-ggb.dk
 yaraticidramaakademisi.com
+ydrhtz.cn
 yejiya.com
 yerlichat.net
 yesgermany.com
 yi52z.cn
+yingtao9351.cn
 yves-rocher.ua
 zenithwager.com
 zorich.ru

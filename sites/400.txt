@@ -12,7 +12,6 @@ adey.com
 adndialect.ch
 ainhoaaldanondo.com
 aireboroughcivicsociety.org.uk
-akademized.com
 alaskamagazine.com
 alesia.com
 alexanderrosenberg.net
@@ -73,6 +72,7 @@ bydgoskiezm.pl
 c55hero.com
 cachinusdecine.es
 calibudonlinestore.com
+calvlblug.cc
 campman.com
 canadansanomat.com
 carllarsson.se
@@ -84,7 +84,6 @@ ccdonline.ca
 cece.eu
 ceruleangames.com
 chaptershealth.org
-choiceammunition.com
 christinecarter.com
 chukotka.ru
 circuit-superstars.com = circuit superstars|巡回赛超级明星|环道巨星|環道巨星
@@ -163,6 +162,7 @@ goldmanbailey.com
 goochandhousego.com
 goodstoneinc.com
 googleventures.com
+gpt.nexus
 grandbaycasino-ca.com
 greeknewsonline.com
 grimminger.de
@@ -205,7 +205,6 @@ isuzu-linex.co.jp
 ivyfilmfestival.com
 izinjazam.com
 jackpotdigital360.co.uk
-jaijing888.com
 jamiawilson.org
 jasminmatzakow.de
 jerusalem-times.net
@@ -221,7 +220,6 @@ kdt.ne.jp
 keytlaw.com
 kidburg.ru
 kilianskirche-heilbronn.de
-kimzimmer.net
 kinghenryviiischool.org.uk
 knjiznica-sibenik.hr
 konicaminolta.com
@@ -247,6 +245,7 @@ magneticslotscasino.de
 malindawilliams.com
 manufakturhotel.de
 matthasselbeck.com
+max79.hair
 maxim-ic.com
 mazeyhaze.com
 medias-presse.info
@@ -313,6 +312,7 @@ ph65jili.ph
 planetwin365it.it
 pokemon-friends.jp = pokémon friends
 polaris-sewon.com
+policerecruitment.gov.ng
 politische-oekologie.com
 polymer-gruppe.de
 ppt.ai
@@ -325,7 +325,6 @@ proxysql.com
 przemo.org
 psychotherapie-wissenschaft.info
 pudogadm.ru
-putaraja.vip
 pv-magazine.fr
 quicklaunchweekly.nl
 quissama.org
@@ -405,6 +404,7 @@ sundayinbrooklyn.com
 surinderfilms.com
 surmount.ai
 susanegan.net
+swoon.com
 syh.fi
 syntx.ai
 szekhelypartner.hu
@@ -432,6 +432,7 @@ trinitywolves.org
 tsv-reischach.de
 twilightpassion.co.uk
 uaf.ua = football federation of ukraine|uaf|ukraine women's national football team|ukrainian association of football|乌克兰国家女子足球队|乌克兰足球总会|烏克蘭國家女子足球隊|烏克蘭足球總會
+uazpatriot.ru
 umisup.com
 unicef.de
 unifev.edu.br
@@ -441,6 +442,7 @@ usinternationalawards.com
 vardar.no
 vcj6qt.cn
 veikkaajille.com
+velobest.bike
 vertexvipstudio.com
 vibrantfiber.us
 vicoka.com
@@ -478,3 +480,4 @@ yttlingjazz.com
 zd-brezice.si
 zeppelinmuseum.com
 zoetispetcare.com
+zowinvips.com

@@ -29,7 +29,6 @@ art.art
 asadal.com
 asianjo.com
 asl.ie
-atpcuan.xyz
 authoroliverpapp.com
 auxilo.com
 avdet.org
@@ -39,7 +38,6 @@ avonbankbrass.co.uk
 axa-assistance.pl
 azizabrahim.com
 bangladesh.gov.bd
-banterist.com
 baojian315.com
 basketclub.ru
 basleinders.be
@@ -67,6 +65,7 @@ businta.com
 ca33bes.xyz
 caliresortandspa.com
 cambriabooks.co.uk
+canadianspacehealth.ca
 cantorasandrinha.com.br
 carltbogus.com
 casimba-no.com
@@ -113,7 +112,7 @@ dyfed-powys.police.uk
 eaogzpz.com
 easternjunior.com
 eastringtonprimaryschool.co.uk
-easycare.com
+economicus.org
 edu.gov.cz
 education.net.au
 eeemotion.se
@@ -150,6 +149,7 @@ gooddeedsglobal.com
 grandem.lv
 gregfoot.com
 grenlandrail.no
+grpcasinouk.com
 grundschule-aach-newel.de
 habele.org
 hammer-eisbaeren.de
@@ -262,7 +262,6 @@ msn.com = bing travel|internet gaming zone|live search books|msn|msn explorer|ms
 muenchner-feuilleton.de
 museomelga.com
 muziart.com
-mypurewater.com
 nacus.org
 nagatoshi-milk.co.jp
 nasir-hossain.com
@@ -337,7 +336,6 @@ sacfssp.com
 saeronbio.com
 sainte-eulalie.info
 salvadornorteshopping.com.br
-samarasatasewa.org
 sanbuke.com
 sanguisetcinis.com
 santint.com
@@ -358,6 +356,7 @@ sibri.com.cn
 siddhivinayakttcollege.com
 siminovitchprize.com
 simplismart.ai
+singaporemayson.com
 sippycupmom.com
 skillbirdsgrowth.online
 sloli-editions.com
@@ -429,12 +428,15 @@ walker.co.uk
 walterverdin.com
 wanacomba.wordpress.com
 wearemovers.co.uk
+webugol.com
 weiweihuanghuang.github.io
 wesclark.com
 westace-casino.uk
 westmidlandsmetro.com
 westvaleprimary.co.uk
 wfxnthefox.com
+wichitaliberty.org
+wissenwaswirkt.org
 wjcny.org
 woehrl.de
 wokingham.today

@@ -33,6 +33,7 @@ assiaahhatt.com
 atteatout.com.tw
 atysmedical.com
 aujodhpur.org
+availability.top
 aviamasters-official.ca
 axios.com = axios|axios media|axios media inc.|阿克西奥斯|阿克西奥斯媒体
 baggs.co
@@ -47,6 +48,7 @@ beacon.com
 beanfieldcentre.com
 bema.or.jp
 benchacehub.co.uk
+betboo297.com
 betrixspot.co.uk
 bgrci.de
 bifrost.name
@@ -100,8 +102,6 @@ countryfestcommunitycinema.ca
 coveredbridgefestival.org
 cpc.org.br
 csldf.org
-cxbtv.cn
-cybernatic.co.za
 czestochowa.it
 daiobio.co.jp
 dajiangst.cn
@@ -139,6 +139,7 @@ euskal-gorrak.org
 ew.com = entertainment weekly|ew.com|ew娛樂周刊|娛樂周刊|娛樂週刊|娱乐周刊|每週娛樂
 explosia.cz
 expominaperu.com
+extrabet106.com
 factorialhr.com
 faraday.it
 fascynacje.com
@@ -178,7 +179,6 @@ haute-saintonge.com
 heartsofoaksc.com
 heelky.com
 henrikebrueggen.de
-herrimanjournal.com
 heywatch.com
 highpark.org.uk
 hinstockprimary.co.uk
@@ -335,7 +335,6 @@ restaurangguiden.com
 rewana.com
 ridecarta.com
 ridim.org
-river-rafter.com
 rivierafc.fr
 rkmetalurg.mk
 rljae.org
@@ -437,7 +436,6 @@ visit-jy.com
 vistasolutionvault.it
 vitrea-gesundheit.de
 vlpds.ru
-vuialo.net
 vvs.finance
 vzp.cz
 walterelwoodmuseum.org

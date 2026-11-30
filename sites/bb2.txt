@@ -26,7 +26,6 @@ ambebi.ge
 americanbabies.net
 ammaandappa.com
 amnestycotedivoire.org
-anabolen.org
 analized.com
 andhrajesuitprovince.org
 angelahickssoprano.com
@@ -52,9 +51,9 @@ bertrandbelin.com
 betifyofficiel.net
 betukonline.co.uk
 bg-dorsten.de
+biblestudymagazine.com
 bisdomoudtshoorn.org
 blago.ru
-boalog.com.br
 bollywoodgreenstar.com
 boningen.info
 bonusverse.us
@@ -78,6 +77,7 @@ caen.fr
 canadianpharmaciesclub.com
 carlosluna.info
 cazeus1.net
+ccchb.de
 cedarcatholic.org
 centrapeak.com
 cetim.ch
@@ -101,6 +101,7 @@ country.ua
 covertactionmagazine.com
 craftingstore.net
 craftpokerzone.it
+cryptorinocasino-de.de
 csgopolygon.com.de
 cwitpune.com
 daily-yamazaki.jp
@@ -225,7 +226,6 @@ josemariacapricorne.org
 jslinjiang.com
 jtv.tv
 juriconnexion.fr
-jusoyam.com
 kagamino.holiday
 kauhavaseurary.wordpress.com
 kedo.gov.cn
@@ -265,7 +265,6 @@ marctasman.net
 marestaing.net
 mariamuhar.com
 marleneforohio.com
-mb708.top
 meathchronicle.ie
 medaoyavidyalaya.lk
 meerkatpress.com
@@ -286,6 +285,7 @@ moov.io
 motorsport.tv
 mountaintimes.info
 mountstmarys.org
+mpaact.org
 mpt.gov.by
 mrc.ac.za
 mtlyellmasoniclodge.com
@@ -326,7 +326,6 @@ petrsu.ru
 pistolo-casino-it.biz
 pivnilaznebbbpraha.cz
 pixmind.io
-planovidaoficial.com.br
 platinumcasinopoint.com
 platohedro.org
 playtowerrushgame.com
@@ -379,6 +378,7 @@ selfshadow.com
 sexiitrina.com
 sfpo.se
 shikitei.com
+sikkerhetsekspert.no
 silverstandard.com
 simonwright.org.uk
 simplejournal.us
@@ -423,7 +423,6 @@ thatsmaths.com
 theassociationwebsite.com
 theeasydc.co.kr
 theleaguepaper.com
-themccallumsshamrockpatch.com
 thenvcasinos.com
 theretroroomgames.com
 thetechherald.com
@@ -451,12 +450,11 @@ vaio.com = sony vaio|vaio
 vegasino-casino-fr.net
 vertexbettingstudio.nl
 videsitalia.it
-vienthong368.com
 vietle.net
 villadacrew.it
 villagera.it
 villedecomines-warneton.be
-vlaamsparlement.be = flemish council|flemish parliament|parliament of the flemish community|弗拉芒议会
+vlaamsparlement.be
 volpajola.fr
 votevitale.com
 voyagesetenfants.com

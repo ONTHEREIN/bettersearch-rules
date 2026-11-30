@@ -31,7 +31,6 @@ alpineon.com
 altekanti.ch
 alzheimer-polska.pl
 americanglassguild.org
-aminhaescola.pt
 andalusie.nl
 androidheadlines.com
 angelholmsff.se
@@ -52,9 +51,10 @@ azkrmc.com
 bamp.fr
 bassekoukouyate.com
 bazylika-limanowa.pl
+bdhtechnology.com
 bdmbetportugal.com
 beatodeosma.es
-bengay.com
+bengay.com = bengay|bengue|奔肌
 bernard-allaire.net
 bestcours.net
 bestpriceprobe.com
@@ -166,13 +166,13 @@ frotey-les-vesoul.fr
 fueleconomy.gov
 ga6789.stream
 gamemong.info
+garuda188pro.com
 gdi.net
 gemeinschaftsschule-schwarzenbek.de
 gemlife.com.au
 geostockgroup.com
 getclicky.com
 giannabottema.com
-giftcampaign.it
 goodwillakron.org
 greifensteine.com
 gricht.at
@@ -186,6 +186,7 @@ helpfixmywreck.com
 herceg.tv
 hernaniarrauna.com
 hexxeh.net
+highlandssheriff.org
 hiig.de
 hipcityveg.com
 hippodrome-zonza.fr
@@ -207,6 +208,7 @@ igorkorovin.ru
 ihszy.cn
 iljajalkanen.com
 impressjapan.jp
+incode2030.gov.pt
 indianholiday.com
 inform-t.ru
 ingridderinger.com
@@ -311,6 +313,7 @@ oeco.com.br
 oeconsortium.org
 olntv.com
 ombudsstelle-investmentfonds.de
+omcinternational.com
 openvibe.social
 operata.net
 oregoncoastscenic.org
@@ -339,18 +342,17 @@ prooffice.nl
 properstar.ch
 proximaresearch.ru
 pulse.ly
-puskesmasmedanjohor.com
 pyqfw.cn
 raa-berlin.de
 radio7.pl
 radiokwara.com
-raja328money.com
 rangefuels.com
 raster.it
 reg.place
 rentbottomline.com
 retfordcivicsociety.org.uk
 ritalevimontalcini.org
+robsmithdev.co.uk
 rokland.de
 roofingandremodelingin.com
 roselleschools.org
@@ -439,6 +441,7 @@ universityderm.com
 upne.com
 urbanbetsgroup.uk
 urbanorganicyield.com
+uspcagliari.it
 vajnainstruments.ch
 vale.com = cvrd|cvrd inco|cvrd矿业集团|doce river valley company|inco limited|vale|vale canada limited|vale inco|vale limited|vale s.a.|淡水河谷|淡水河谷公司|淡水河谷有限公司
 valternilsson.se
@@ -479,5 +482,6 @@ yurkobud.com.ua
 zahbug.com
 zazofficial.com
 zeenext.com
+zercasino-dk.com
 zhong1666.cn
 zict.co.jp

@@ -25,12 +25,12 @@ anzgita.org
 aoyagi-h.com
 apexgaragesystems.com
 apexupdate.us
-apkslot5k.com
 apotheke-neudenau.de
 arbeitszeugnis-profi.de
 arch31.com
 ariss-eu.org
 aroundspb.ru
+articlesphere.com
 astroburger.no
 atotsugi-koshien.go.jp
 auto-zuerich.ch
@@ -125,7 +125,7 @@ disastercenter.com
 dk-hostmaster.dk
 dlabaja.com
 dmusic.net
-dnb.de = deutsche nationalbibliothek|die deutsche nationalbibliothek|dnb|dnb.de|german national library|german national library in leipzig|the german national library|the german national library in leipzig|德国国家图书馆|德國國家圖書館|德意志国家图书馆|德意志图书馆|德意志國家圖書館
+dnb.de = d-nb|ddb|deutsche bibliothek|deutsche nationalbibliothek|die deutsche bibliothek|die deutsche nationalbibliothek|dnb|dnb.de|german national library|the german national library|德国国家图书馆|德國國家圖書館|德意志国家图书馆|德意志图书馆|德意志國家圖書館
 dolphinci.com
 douradosagora.com.br
 dronkert.nl
@@ -153,10 +153,10 @@ europeanroyalresidences.eu
 euweb.cz
 exoclick.com
 expertremonta.kz
-extrabet946.com
 f-hongwanji.or.jp
 faaast-penguin.com
 fabianapalladino.com
+facileskin.com
 familyfoundations.org
 filmandfurniture.com
 fimmu.com
@@ -233,7 +233,6 @@ jrbustohoku.co.jp
 jubairabachmann.com
 jupilerleague.nl
 justarrived.lu
-justgetoffyourbuttandbake.com
 kakdelat.ru
 kamagras.shop
 keats-shelley-house.org
@@ -321,7 +320,6 @@ naplab.com
 nazanoncel.net
 nchcapital.com
 nclbgc.org
-newblackmaninexile.net
 newstalk.ie
 nicolejardim.com
 njkdegreecollege.org
@@ -331,6 +329,7 @@ norbits.net
 nordfriiskfutuur.eu
 nozomanufushi-anime.jp
 oceandatalab.com
+oconeelaw.com
 onyx-nie.org
 ooosgm.ru
 open88c.com
@@ -356,7 +355,6 @@ pocketrocket.at
 polling.at
 ponly.com
 popartmachine.com
-positivedestinations.info
 postspark.app
 projectwizards.net
 propecia.site
@@ -407,7 +405,6 @@ smilepremium.com
 snie.edu.cn
 solarluckycentral.com
 sortlist.de
-sosik.me
 spd-kreis-ludwigsburg.de
 spinbritnews.co.uk
 ssno.it
@@ -471,6 +468,7 @@ vanbros.com
 vaultsoftworks.com
 velangkanni.com
 vgnastaetten.de
+vibepreview.app
 victorysouthbay.org
 vietnambrideonline.com
 vigicorp.fr
@@ -493,7 +491,8 @@ wontanet47.cn
 worldwaterday.org = world water day|世界水日
 x-holding.ru
 xn882025.online
-xpoint.bg
+xoilactv88.net
+xoilacvcl.tv
 xxxharleyraine.com
 ync.ne.jp
 yotaalexandrou.gr

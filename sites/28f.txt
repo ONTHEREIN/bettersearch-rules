@@ -11,7 +11,6 @@ aasw.asn.au
 abdulrahmanakkad.com
 abir.bm
 accountlearning.com
-adaptingsocial.com
 adspy.com
 adveniat.de
 affiliatblogger.com
@@ -32,6 +31,7 @@ apttus.com
 arcadexbase97.us
 arenaguide.co.uk
 arescre.com
+arneson.name
 artisticrevolution.org
 asfpunefestival.com
 ashgreen.info
@@ -50,10 +50,10 @@ battlefuryon.com
 bazylika-nysa.pl
 bedankjes.nu
 beergirl.net
-belezasempadrao.com
 bendera62menyala.com
 berlinomagazine.com
 besteforeldreaksjonen.no
+betflik-king.net
 bets88.biz
 bettoponeth.com
 bevinfogroup.com
@@ -121,6 +121,7 @@ dougzytko.com
 dreyfus.fr
 dziwnow.pl
 eavor.com
+eboostpartners.com
 ecometal.bg
 ectjournal.com
 eikefjord.net
@@ -140,6 +141,7 @@ executionroom.com
 exot-magazin.de
 fairfieldwa.com
 fakuma-messe.de
+fb68bet.ltd
 fedi.com.cn
 fictlax.com
 fiorenzadebernardi.it
@@ -172,7 +174,6 @@ google.ga
 greenswardacademy.org
 greentg.tv
 gruene-wandsbek.de
-grupadino.pl
 grz-krelingen.de
 gusmodern.com
 happyhomefairy.com
@@ -298,6 +299,7 @@ needsforslots.de
 netkurd.net
 neumi.com
 nexplayground.com
+nexprint.com
 nexteratrends.id
 noiaw.org
 northglenn.org
@@ -315,7 +317,6 @@ on68.online
 onedivision.ru
 onuma-guide.com
 orc-hunter.com
-orgikotakaranganyar.org
 ouderenpartijkerkrade.nl
 palmbeachnational.com
 palomarejosgolf.com
@@ -364,7 +365,6 @@ shakermuseum.org
 shikoku-cable.co.jp
 shirtlabtribe.com
 showpeople.no
-shuininet.com
 skogsmastareforbundet.se
 sloan.com
 slonz16.cc
@@ -374,7 +374,7 @@ smart-train-lease.com
 smartroyalbase.nl
 smashseason.co.uk
 smobox.cc
-snackworks.com = lefevre-utile|lefèvre-utile|lu biscuits|lu餅乾|lu饼干
+snackworks.com = lefevre-utile|lefèvre-utile|lu biscuits|lu餅乾|lu饼干|sour patch kids
 softzone.es
 spacehead.co.uk
 spacetelescopelive.org
@@ -434,13 +434,11 @@ ujz-glocksee.de
 umbriacultura.it
 universum-radolfzell.de
 uskhof.at
-uu88csn.com
 vafcs.org
 veganmagic.cc
 vikings.cz
 villanuevadelascruces.es
 vinceleach.com
-vivaweek.com
 vrm-switzerland.ch
 vsss.cz
 waca.associates

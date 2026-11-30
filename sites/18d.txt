@@ -23,7 +23,6 @@ analectica.org
 andersemilsson.se
 animalrebellion.org
 anjumanbeddedbijapur.org
-apixel.dev
 appadvice.com
 arapahoehouse.org
 ariel-pink.com
@@ -86,11 +85,12 @@ clickboarding.com
 cng-club.de
 cochn.com
 comerycrecer.com.mx
+computerchannel.de
 conceptnet.io
-concorsolorespresso.it
 confraternitadisanjacopo.it
 congregatiojesu.de
 controlium.net
+corelifeanalytics.com
 corinthiansusa.com
 corpwatchers.eu
 cozmaadrian.ro
@@ -131,7 +131,6 @@ eh-tabor.de
 elevenmenout-themovie.com
 emakozin.com
 ensorings.com
-equaleats.com
 ericbarbeau.com
 ericcressey.com
 erikm.com
@@ -209,6 +208,7 @@ iqdemy-franch.ru
 iriskohlweiss.com
 irwinsbakery.com
 isb-se.co.jp
+jackedfactory.com
 janlukas.blog
 jaramar.com.mx
 jeandesenhista.wordpress.com
@@ -237,6 +237,7 @@ kiripritchardmclean.co.uk
 klenci.cz
 klimt-foundation.com
 knak.com
+koitoto.org.uk
 konradszymanski.pl
 konsulbergh.se
 konzervatorolomouc-kea.cz
@@ -316,20 +317,18 @@ nyobserver.com
 obs-onthemove.org
 oeekoth.com
 ofm-przemysl.pl
-olavoda.ru
+okaya.me
 onegaland.ru
 onet.tv
 openrailwaymap.org
 orbitguide.de
 outdersen.com
 oxfordquidditch.com
-p7vzsyn.cc
 pacific-spins-ca.ca
 pancakemanor.com.au
 pangaea.de = pangaea|pangaea data publisher|pangaea.de|pangea.de
 parkridgehealth.com
 parlement.com
-pasacasino257.com
 penarol.com.br
 philadelphiabaptistchurchar.com
 podfeet.com
@@ -404,7 +403,6 @@ sunworld.vn
 superjetinternational.com
 surppirgic.com
 swisscore.org
-syairprediksi.co
 taccolombia.com
 talk1073.com
 techtinkering.com
@@ -420,7 +418,6 @@ thewhitehorsechineserestaurant.co.uk
 thrillsycasino.eu
 thriplow.org.uk
 tiffanymorris.ca
-tiwazon.com
 tmagames.com
 topothek.at
 torstorpsgard.se
@@ -463,6 +460,7 @@ vsk.nl
 vvau.top
 w5sudt.cn
 wanastowivjecy.cz
+waterfirst.ngo
 wbal.com
 websitealive.com
 whitethorndigital.com

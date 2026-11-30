@@ -1,4 +1,3 @@
-03848.cc
 16bitpsych.wordpress.com
 200east59.com
 360online.com
@@ -13,7 +12,6 @@ acme.ac
 actuquotidien.fr
 addico.nl
 adilahbarnes.com
-adisaf.ro
 admelizovo.ru
 agnieszkamielech.com
 agrigentooggi.it
@@ -29,6 +27,7 @@ apgn.fr
 apparent-wind.com
 archivesforblacklives.wordpress.com
 asc-aqua.org
+ashswap.io
 atalantequebec.com
 atriumotrokovice.cz
 autotouring.at
@@ -130,7 +129,6 @@ equifacs.co.uk
 escortsinmumbai.org
 esprit-media.com
 eva-mariakurz.de
-fantomrobotics.ai
 fasnacloichgunclub.com
 festambiente.it
 ff-hintereben.de
@@ -196,7 +194,6 @@ horonko.ru
 houseofsillage.com
 howtocook.recipes
 htech-labs.com
-huaqiyanglian.com
 humanikidata.org = humaniki
 hypercacher.com
 hypnotix.cz
@@ -306,6 +303,7 @@ noknorge.no
 northslotnetwork.nl
 npsu.org.tw
 nuclearstreet.com
+o-c-p.org
 oceanwp.org
 octane.rent
 oekosystem-erde.de
@@ -352,6 +350,7 @@ qarun.net
 queven.com
 qvest.com
 qz.com = quartz|qz.com|大西洋新聞|石英
+radiobalises.com
 raz.ru
 rcetuet.blogspot.com
 renatedaniels.nl
@@ -360,6 +359,7 @@ rheydter-tv.de
 ricecounty.us
 rieltor.ua
 riverdee.org.uk
+riversidesportscars.co.uk
 rivnerada.gov.ua
 riwojo.nl
 robertgeveke.nl
@@ -480,7 +480,6 @@ westspace.uk
 wettringer-sv.de
 wikimedia.ie
 williamhill.org.pl
-win168my.com
 wingswalkingwater.com
 witcontests.com
 wkav.com

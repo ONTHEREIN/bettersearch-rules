@@ -35,7 +35,6 @@ appartamento.cz
 appthemes.com
 arcadiaxr.com
 artomatic.org
-asicstw.com
 asse.co.jp
 assist-mi.com
 asv-voesendorf.at
@@ -57,12 +56,13 @@ benadovo.eu
 benefis-yelets.ru
 bentoncountydemocrats.com
 bernd-lange.de
+bestlaptop.info
 betn1-casino.it
 bettespektorov.co.uk
+betzula165.com
 bewegung.social
 bhartienviro.com
 bibigo.com
-bigshirts4bigmen.nl
 biooekonomie.de
 bjchallenger.com
 blitzbazaarmax.com
@@ -321,6 +321,7 @@ originpoint.com
 orrius.cat
 orville.com
 osg.de
+otokake.com
 oursalvation.com
 paroisse-sacre-coeur-toulon.fr
 parrocchiadiabbadialariana.it
@@ -383,6 +384,7 @@ schule-groemitz.de
 scriblorax.com
 sdruyijiaju.com
 search.bg
+selectmylevel.com
 sflworldwide.com
 sfsobor.com
 shebafilms.com
@@ -390,7 +392,6 @@ shinfuji.co.jp
 shinseijapan.com
 shonalyon.com
 sibyllebaier.com
-silverlakebeerwine.com
 simplehealth.com
 sinistrarcobaleno.it
 skaarhoj.com
@@ -404,6 +405,7 @@ sonodary.com
 sparkboats.eu
 spin-samurai.app
 spinali-design.de
+spinbaras.it
 ssvg.de
 st-aegidi.at
 steamah.com
@@ -419,12 +421,11 @@ susanalbert.com
 susanne-ehrhardt.de
 sushelnytska.com
 swiftsourcegroup.it
-switch-news.com
 tarumizu.lg.jp
 teamhope.ie
 techforum.com
 techmixer.com
-tekken-official.jp = iron fist 7|tekken 5|tekken 7|tekken 8|tekken7|tk7|tk8|鐵拳5|鐵拳8|铁拳 7|铁拳5
+tekken-official.jp = iron fist 7|tekken|tekken 5|tekken 7|tekken 8|tekken series|tekken7|tk7|tk8|鐵拳|鐵拳5|鐵拳8|鐵拳系列|铁拳 7|铁拳5|铁拳系列
 tempanydeckert.com
 termediporretta.it
 tga-gmbh.de
@@ -444,7 +445,6 @@ tmnewa.com.tw
 toaru-ossan.com
 tomanddoug.com
 toulamavridoumesser.wordpress.com
-tpsoft.by
 transponder1200.com
 tulachermet.ru
 turingtumble.com

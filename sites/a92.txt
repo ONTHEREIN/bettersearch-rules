@@ -10,7 +10,6 @@ ahewar.org
 ai-omatic.com
 ajaxpatterns.org
 akesuzw.com
-akhrecords.nl
 aksamit.info
 albertonschool.com
 alcon.ca
@@ -49,7 +48,6 @@ boldreelspro.com
 boogiewoogie.net
 boxingclub.com
 brauerei-kraus.de
-brendanball.com
 brickfanatics.com
 brouwpunt.nl
 buckriderstudio.com
@@ -77,7 +75,6 @@ chateaudedeulin.be
 chiaravalentini.net
 chickenroad-pk.ink
 chickenroadhraapp.co.cz
-chuyensigiaythethao.com
 cioinfluence.com
 cityracer.co.kr
 citysource.uk
@@ -101,7 +98,6 @@ dailyjackpotlab.uk
 damochka.ru
 danielvanbuyten.com
 daytontownandcountry.com
-demebonusu-verensiteler.vip
 der-klosterweg.de
 dfv08-judend.de
 diablea5.com
@@ -222,6 +218,7 @@ kocsord.hu
 kpes.org
 kristofbosmans.com
 lakecountydiscoverymuseum.org
+langyue.com
 lasalina.es
 lassantas.es
 learn2cope.org
@@ -265,7 +262,7 @@ metalmerchantsfestival.com
 metrosulut.com
 mge.com
 mgeeducation.com
-microsoft.com = .net compact framework|.net framework sdk|age of mythology: the titans|cairo|core fonts for the web|cryptographic api|ddk|disk cleanup|driver development kit|enhanced mitigation experience toolkit|hyper-v|internet explorer for unix|kernel-mode driver framework|kmdf|media foundation|microsoft 365 copilot|microsoft academic search|microsoft azure sql database|microsoft copilot for microsoft 365|microsoft cryptoapi|microsoft dynamics gp|microsoft interconnect|microsoft loop|microsoft mesh|microsoft money|microsoft office 2003|microsoft office 2021|microsoft office 3.0|microsoft office 92|microsoft office accounting|microsoft office forms server|microsoft office interconnect|microsoft platform sdk|microsoft power platform|microsoft safety scanner|microsoft sharepoint designer|microsoft small business accounting|microsoft visual c#|microsoft visual c♯|microsoft whiteboard|microsoft windows sdk|microsoft windows server 2022|microsoft works|ms office 3.0|office 2021|s.u.r.f.|surf|system restore|wdk|windbg|windows 11|windows azure sql database|windows copilot|windows ddk|windows driver development kit|windows driver foundation|windows driver frameworks|windows driver kit|windows dvd maker|windows dvd制作程序|windows dvd制作程式|windows dvd製作程式|windows embedded ce 6.0|windows embedded compact 7|windows embedded standard|windows firewall|windows messenger|windows mobile device center|windows mobile装置中心|windows mobile裝置中心|windows mobile设备中心|windows nashville|windows server|windows server 2003|windows server 2008|windows server 2008 r2|windows server 2012|windows server 2022|windows vista|windows workflow foundation|windows xp embedded|windows 防火墙|windows 防火牆|增强的缓解体验工具包|微軟hyper-v|微軟學術搜索|微软hyper-v|微软学术搜索|磁盘清理|磁碟清理|神話世紀：泰坦|神話時代：泰坦|神话世紀：泰坦|神话时代：泰坦|系統還原|系统还原|網頁核心字型|視窗體驗嵌入式|驅動程序開發工具包|驱动程序开发工具包
+microsoft.com = .net compact framework|.net framework sdk|age of mythology: the titans|cairo|core fonts for the web|cryptographic api|ddk|disk cleanup|driver development kit|enhanced mitigation experience toolkit|hyper-v|internet explorer for unix|kernel-mode driver framework|kmdf|media foundation|microsoft 365 copilot|microsoft academic search|microsoft copilot for microsoft 365|microsoft cryptoapi|microsoft dynamics gp|microsoft interconnect|microsoft loop|microsoft mesh|microsoft money|microsoft office 2003|microsoft office 2021|microsoft office 3.0|microsoft office 92|microsoft office accounting|microsoft office forms server|microsoft office interconnect|microsoft platform sdk|microsoft power platform|microsoft safety scanner|microsoft sharepoint designer|microsoft small business accounting|microsoft visual c#|microsoft visual c♯|microsoft whiteboard|microsoft windows 1996|microsoft windows sdk|microsoft windows server 2022|microsoft works|ms office 3.0|office 2021|s.u.r.f.|surf|system restore|wdk|windbg|windows 11|windows copilot|windows ddk|windows driver development kit|windows driver foundation|windows driver frameworks|windows driver kit|windows dvd maker|windows dvd制作程序|windows dvd制作程式|windows dvd製作程式|windows embedded ce 6.0|windows embedded compact 7|windows embedded standard|windows firewall|windows messenger|windows mobile device center|windows mobile装置中心|windows mobile裝置中心|windows mobile设备中心|windows nashville|windows sdk|windows server|windows server 2003|windows server 2008|windows server 2008 r2|windows server 2012|windows server 2022|windows vista|windows workflow foundation|windows xp embedded|windows 防火墙|windows 防火牆|增强的缓解体验工具包|微軟hyper-v|微軟學術搜索|微软hyper-v|微软学术搜索|磁盘清理|磁碟清理|神話世紀：泰坦|神話時代：泰坦|神话世紀：泰坦|神话时代：泰坦|系統還原|系统还原|網頁核心字型|視窗體驗嵌入式|驅動程序開發工具包|驱动程序开发工具包
 mikomole.com
 minamankarious.com
 mindsopen.com.tw
@@ -300,7 +297,6 @@ noendinsightmovie.com
 nomspeutetre.wordpress.com
 normasterconstruction.com
 notional.finance
-npc-cn.com
 nq6135.cn
 ns.org.cn
 nsg.nl
@@ -329,7 +325,6 @@ pdet.org.uk
 pef.pt
 perlfoundation.org
 perstima.com.my
-ph777e.bet
 pierangelovaltinoni.it
 pine-game.com
 pizzafactory.com
@@ -385,7 +380,6 @@ shahrzadmusic.com
 shecodes.io
 silex3dprint.fr
 sitiosespana.com
-situstoto303.com
 sivasfilmfestivali.com
 socialmediamagazine.org
 sollishealth.com

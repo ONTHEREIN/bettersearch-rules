@@ -8,7 +8,6 @@ agere.com
 aihv.org
 airwick.co.uk = air wick
 ajprd.com
-akita-c.ed.jp
 akulinarium.co.il
 alainberset.ch
 alexandraloras.com
@@ -45,7 +44,6 @@ beacon.org
 beaulieuschool.org.uk
 bebras.org
 berliner-geschichte.net
-betk-mx.net
 betworld24.de
 bibelstudienkolleg.de
 biela.dev
@@ -99,9 +97,11 @@ coshoctoncountyfair.org
 cqtk.com.cn
 csdk12.org
 ctt-trier.de
+cuanwinbos.com
 cumberlandco.org
 currentargus.com
 damienegan.com
+danielgal.de
 deadlyspawn.net
 dearevanhansen.com
 deathinjune.net
@@ -139,6 +139,7 @@ ericlinder.com
 esp8266.ru
 estima.ru
 estuaire.info
+everywarrior.org
 ewteacher.com
 exposurethegame.com
 expresspolymlett.com
@@ -358,7 +359,6 @@ qhtelecom.com.cn
 qnapandit.com
 quezonsciencehighschoolph.wordpress.com
 quimidroga.com
-rabbitsemiconductor.com
 rapidjackpot610.com
 rasputinmusic.com
 ratskeller-vetschau.de
@@ -398,6 +398,7 @@ simplify.hr
 sketchtoy.com
 skiveprovsti.dk
 slammiversary.com
+slot-game.info
 smolenice.com
 soapcentral.com
 socialmedia.biz
@@ -437,6 +438,7 @@ tomorrowsengineers.org.uk
 top-casino-online.de
 torstenschwarz.de
 total-slovenia-news.com
+toto123.com
 toulon-sur-allier.fr
 translator.eu
 trashhero.org
@@ -468,7 +470,6 @@ voecklabruck.at
 voicemy.ai
 vpa.ch
 walther-blohm-stiftung.de
-wearejetson.com
 weberdev.com
 westdalevillage.ca
 wij.nl

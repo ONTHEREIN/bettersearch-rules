@@ -89,7 +89,6 @@ chirpstack.io
 cidadaoparticipa.com.br
 cidresearch.org
 clhc.nl
-cloudvps.nl
 clubprive.ee
 cnergenz.com
 colinwilsonworld.co.uk
@@ -115,7 +114,6 @@ dgo-online.de
 diefilmagentur.de
 dnsbl.info
 dogfriendlyco.com
-dolgion.com
 dpsacademy.ae
 drillerkillere2.blogspot.com
 duarig.fr
@@ -316,6 +314,7 @@ nuovoimaie.it
 oddehaugen.com
 ofa.de
 officialspareparts.com
+oiler.ua
 openjournals.nl
 opepa.org
 opera.news
@@ -332,6 +331,7 @@ pensacolasjet.com
 philisense-ist.com
 pinejournal.com
 plastchim-t.com
+playlang.org
 polyglotclub.com
 primephil.net
 punaises-expert.com
@@ -361,7 +361,6 @@ rockport.com
 rodier.fr
 romanreiner.net
 rpmttc.org
-rum21.se
 rva.gov
 salapalatului.ro
 salavatsovet.ru
@@ -403,7 +402,6 @@ suninbev.ru
 suroliamarketing.com
 svtillmitsch.at
 tahoecelebritygolf.com
-taiwangz.com
 targikielce.pl
 tassos.gr
 telixpharma.com
@@ -465,6 +463,7 @@ xn--80alfbhsc7e.xn--p1ai
 xn--90achthsbkh.xn--p1ai
 xn--iiq0i10nv8l.com
 xv310q.cn
+yanhaohao.com
 yeezyoutlets.com
 zasounds.com
 zee7seess.de

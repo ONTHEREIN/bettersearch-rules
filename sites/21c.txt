@@ -15,7 +15,6 @@ allianz.hu
 aquariumofpacific.org
 arab-accreditation.org
 arcanumclub.ru
-ascensionwithearth.com
 ashe.ws
 atria.edu
 auraavis.no
@@ -25,9 +24,11 @@ axoft.ru
 bam49racing.com
 barclays-arena.de
 bestbettingclick.com
+betcup85.com
 bgiki.ru
 bike-daiwa.co.jp
 bilindibrahim.com
+bjoernsteinbrink.de
 bk-hellas.dk
 bm-science.com
 bolanarede.pt
@@ -152,6 +153,7 @@ googlecode.com = svg-edit
 gpg1.com
 grippath.co.uk
 grupodc.com
+guadalminagolf.com
 handsontable.com
 hapoel.co.il
 happyandpolly.com
@@ -203,7 +205,7 @@ jillianscudder.com
 jingu-stadium.com
 johannesschool.com
 jombs.com
-jonthebeach.com
+jugend-gruendet.de
 kantipuronline.com
 karapaia.com
 kavehkazemi.com
@@ -329,7 +331,6 @@ oradour-lefilm.com
 osbm.info
 osteria-am-see.de
 ouc.edu.cn
-p0i6fji.mom
 paoloamoroso.com
 parroquiacastelldefels.org
 partner-group.kz
@@ -355,6 +356,7 @@ primevaultdesk.uk
 proanima.fr
 problemypolitykispolecznej.pl
 productionsduraccourci.com
+promptly.cloud
 ps99k.com
 purevolume.com = purevolume
 pystgczb.com
@@ -420,7 +422,6 @@ sterns.co.za
 stevenpressfield.com
 stiftung-archaeologie.de
 stonelightemporium.shop
-streameast.beauty
 sweetmachine.com
 sydney-youngblood.eu
 syril.fr
@@ -468,7 +469,6 @@ userstyles.org = stylish
 vadimgarbuzov.com
 valesul.com.br
 valledeegues.com
-vb-gazeta.ru
 vegashero.com.pl
 velotic.com
 vibrantperformance.com
@@ -481,7 +481,6 @@ visiongamingspace.com
 vivaverve.com
 vpisglobal.com
 vpn.net = hamachi|logmein hamachi
-vtssm.org
 w-hongkong.com
 watch-nook.com
 wbscte.net

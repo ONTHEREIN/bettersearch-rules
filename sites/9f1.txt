@@ -96,12 +96,12 @@ cjcbradio.com
 cjsdn.net
 clarioniowa.com
 cleannutrition.nl
-cleanspacetechnology.com
 clomidzsu.com
 cluttonschool.com
 coastalreign.com
 cocoabuilder.com
 collonil.com
+connecticutroofingspecialist.com
 corridor-rhine-alpine.eu
 coulisses-opendata.com
 couriermonitortoday.co.uk
@@ -130,7 +130,7 @@ dougdorst.com
 dramasian.com
 durbands.com.tw
 dusweert.nl
-dxc.com = dxc|dxc technology|dxc technology services llc|dxc.technology|dxc科技|hp 企业服务|hp 企業服務
+dxc.com = dxc|dxc technology|dxc technology services llc|dxc.technology|dxc科技|迪艾克思科技
 dynamo.vc
 ei.sk
 einheit-rudolstadt.de
@@ -152,7 +152,6 @@ fcphoenixmuenchen.de
 fcshirak.am
 fju.edu.tw
 foleytales.com
-fondation-afnic.fr
 fondazioneluciofontana.it
 francoisxaviergbre.com
 francozagari.it
@@ -169,6 +168,7 @@ ghanasocietyfortheblind.org
 gitmgurgaon.com
 golisimo-casino.eu
 gorgoncity.com
+gpustack.ai
 gracewing.co.uk
 grand-casino.at
 grandreport.de
@@ -256,7 +256,6 @@ mairie-pionnat.com
 manche-nature.fr
 marinetechcentre.ca
 markuslohi.fi
-mastermpofire.com
 mds.ru
 medstargoodsam.org
 meidastouch.com
@@ -275,11 +274,11 @@ moranclubs.ir
 mostbet66604.shop
 mostbet85953.shop
 mountainartscrafts.org
-mtmza.net
 nafanepal.org
 nathanschneider.info
 navidrome.org
 neilmckaymusic.com
+neobetspielen.com.de
 nextroulette49.com
 nfydge.cn
 ninekasino.cz
@@ -298,7 +297,6 @@ okura-nikko.cn
 olivecenterbet.it
 onemeralcosports.com
 orthoillinois.com
-outsidestopgamble.ing
 pamplemousse.fr
 pandorajewelrycanada.ca
 patitofeo.tv
@@ -306,7 +304,6 @@ paulusma.nl
 paulwitcover.com
 pavesi.com
 pentathlon.or.kr
-perabet701.com
 perl.it
 peterturnley.com
 ph-education.com
@@ -329,6 +326,7 @@ question2answer.org
 quickclicks.site
 radiobauchi.com
 rechtsanwaltskammer-hamm.de
+red-dog-casinoonline-au.com
 redalkemi.com
 regionjh.se
 relationshipsvictoria.org.au
@@ -360,6 +358,7 @@ sifc.gov.pk
 sigmaforum.org
 sika.net
 simonabrizzi.ch
+simpledental.com.au
 simplified.co
 sinikkanopola.com
 sionsouslesetoiles.ch
@@ -370,7 +369,6 @@ sminn.sk
 softwarepreservationnetwork.org
 solidse.co.jp
 soniabragaonline.com
-spingranny-casino1.de
 spumonigardens.com
 st-bonifatius-wirges.de
 stamb.info
@@ -394,7 +392,6 @@ taboracademy.org
 tarachandani.com
 terdilft.be
 terri-movie.com
-testa-omega3.com
 tethys.fr
 thebeaconnews.org
 thechickenroads-game.ca
@@ -411,6 +408,7 @@ thirdhour.org
 todaysfamilylawyer.co.uk
 tokupgrade.com
 tomdore.com
+top10casinolist.org
 topgear.com = the stig|top gear|英国疯狂汽车秀|英國瘋狂汽車秀：玻利維亞特輯|試替哥|试替哥
 torrent-mass.ru
 totitoronell.com
@@ -468,13 +466,13 @@ worldofwanderlust.com
 wvuv.com
 wyyjomfx.cc
 xboxfront.de
-xhxq.com
 xiuedu.uz
 xoilacxcp.tv
 xrco.com
 y-gakugei.ac.jp
 yokocine.com
 yozone.fr
+zanantv.org
 zeit.lt
 zillingdorf.at
 zm443x.cn

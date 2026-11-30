@@ -4,7 +4,6 @@
 5419.website
 7mages.net = 7 mages
 9bc23.gyjldwds.cc
-a-mtt.ru
 afncorp.com
 agris-knowledgebase.org
 agrykola-noclegi.pl
@@ -67,7 +66,6 @@ cfconventions.org
 chanel.com = chanel|chanel no. 5|chanel n° 5|chanel nº 5|chanel s.a.|chanel sa|house of chanel|modehuis chanel|no. 5|n° 5|夏奈尔|香奈儿|香奈兒|香奈尔|香奈尔五号|香奈爾|香奈爾五號
 chessel.ch
 chevycorvette.com
-chicken-road-games-india.com
 chicoreyeparana.com.br
 chinacbm.com
 chocode.net
@@ -100,12 +98,14 @@ dareu.com
 darkeyes.com.tw
 das-kollektiv.net
 davidalonso80.com
+daybright.com
 delawareairpark.com
 dfmalan.com
 dfree.co.jp
 diepresse.at
 digitalposition.com
 disasterrelief.org
+dividedinto.one
 djamilaknopf.com
 djkt-plzen.cz
 dmt-nexus.me
@@ -121,9 +121,9 @@ edukacjaetyczna.pl
 edwm.de
 elanmotorsports.com
 elkesimonkuch.de
-embapro.com
 embracementalhealth.org.au
 emmadecaunes.com
+engineerexcel.com
 eosiya.com
 episcopalchurchphilippines.com
 ere32.org
@@ -187,13 +187,11 @@ hyattgunstore.com
 idealbetcasino.org
 ifs.org.uk
 ikrahome.ru
-illbehonest.com
 indiecinetubeawards.com
 ingeborgkvame.net
 inj.pub
 innolas-solutions.de
 inpreventie.nl
-instantwithdrawalonlinecasino.com
 int.design
 intellihub.com
 isabelzuleta.com
@@ -267,7 +265,6 @@ megaeggz.com
 meinediakonie.de
 melissacarlton.com
 mesad.org
-mhe.fm
 miastobukowno.pl
 michaelscodingspot.com
 millionairedancer.com
@@ -275,7 +272,7 @@ minocp.gov.gr
 mirafloresdelasierra.net
 missioncentre.eu
 miswritings.org
-mlb.com = american league|atlanta braves|atlantics|bombers|bridegrooms|bronx bombers|brooklyn atlantics|brooklyn bridegrooms|brooklyn dodgers|brooklyn grays|brooklyn grooms|brooklyn robins|brooklyn superbas|bums|chicago colts|chicago cubs|chicago orphans|chicago white sox|chicago white stockings|chicago whites|colts|cubbies|cubs|dodgers|giants|gothams|grays|grooms|highlanders|la dodgers|lad|los angeles dodgers|major league|major league baseball|mlb|mlb.com|new york giants|new york gothams|new york highlanders|new york yankees|north siders|ny yankees|nyy|orphans|rangers|remnants|robins|san francisco giants|seattle mariners|senators|sf giants|sfg|superbas|texas rangers|trolley dodgers|washington senators|wbc|world baseball classic|yankees|三藩市巨人|世界棒球精英赛|世界棒球經典大賽|世界棒球經典賽|世界棒球经典赛|亚特兰大勇士|亞特蘭大勇士|大聯盟|布魯克林道奇|德克萨斯巡游者|德克萨斯巡游者队|德州游骑兵|德州游骑兵队|德州遊騎兵|旧金山巨人|洋基隊|洛杉矶道奇|洛杉矶道奇队|洛杉磯道奇|洛杉磯道奇隊|甲組職棒聯盟|紐約洋基|紐約洋基隊|纽约扬基|纽约洋基|美国职业棒球大联盟|美国职棒大联盟|美國大聯盟|美國聯盟|美國職棒|美國職棒大聯盟|美國職業棒球大聯盟|舊金山巨人|芝加哥小熊|芝加哥白袜|芝加哥白襪|西雅图水手|西雅圖水手|遊騎兵隊|道奇|道奇棒球隊
+mlb.com = atlanta braves|atlantics|bombers|bridegrooms|bronx bombers|brooklyn atlantics|brooklyn bridegrooms|brooklyn dodgers|brooklyn grays|brooklyn grooms|brooklyn robins|brooklyn superbas|bums|chicago colts|chicago cubs|chicago orphans|chicago white sox|chicago white stockings|chicago whites|chisox|chw|colts|cubbies|cubs|dodgers|giants|gothams|grays|grooms|highlanders|la dodgers|lad|los angeles dodgers|major league|major league baseball|mlb|mlb.com|new york giants|new york gothams|new york highlanders|new york yankees|north siders|ny yankees|nyy|orphans|rangers|remnants|robins|san francisco giants|senators|sf giants|sfg|south siders|superbas|texas rangers|trolley dodgers|washington senators|wbc|white sox|world baseball classic|yankees|三藩市巨人|世界棒球精英赛|世界棒球經典大賽|世界棒球經典賽|世界棒球经典赛|亚特兰大勇士|大聯盟|布魯克林道奇|德克萨斯巡游者|德克萨斯巡游者队|德州游骑兵|德州游骑兵队|德州遊騎兵|旧金山巨人|洋基隊|洛杉矶道奇|洛杉矶道奇队|洛杉磯道奇|洛杉磯道奇隊|甲組職棒聯盟|紐約洋基|紐約洋基隊|纽约扬基|纽约洋基|美国职业棒球大联盟|美国职棒大联盟|美國大聯盟|美國職棒|美國職棒大聯盟|美國職業棒球大聯盟|舊金山巨人|芝加哥小熊|芝加哥白袜|芝加哥白襪|芝加哥白襪隊|遊騎兵隊|道奇|道奇棒球隊|道奇隊
 mobility.ch
 moma.cymru
 mpc-murmansk.ru
@@ -299,10 +296,10 @@ oaforward.org
 ochsenhau.de
 odtmag.com
 ojiya-jigenji.net
+olaycasino263.com
 olss.co.uk
 omkb.net
 onedayclinic.nl
-onenessboutique.com
 onera.fr
 optimusclips.com
 osaka-phil.com
@@ -363,6 +360,7 @@ sandyheribert.com
 sane.org.uk
 satone.de
 sayonamining.com.au
+sbtech.co.in
 schiedel.com
 schuetz.cc
 sciaf.org.uk
@@ -391,7 +389,6 @@ successfulpublicgovernance.com
 sudan.net
 suhkyongja-k-fineart.com
 sun.mv
-swiper.com.se
 swordshot.com
 t9studio360.com
 tagishlakekennel.com
@@ -452,6 +449,7 @@ wplistingthemes.com
 wsv-reitimwinkl.de
 xn--gemeinde-lbesse-8vb.de
 xn--ksil-fra.no
+xxxxdll.com
 yms.ru
 yoo.rs
 youthforclimate.fr

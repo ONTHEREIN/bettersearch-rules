@@ -1,6 +1,5 @@
 1013theriver.com
 545c.com
-aboutgreenify.com
 abuyerschoice.com
 actionremovesfriction.click
 adidas.com.tw
@@ -25,7 +24,6 @@ appliedenergistics.github.io
 aptos-film.info
 arriva.cz = arriva|arriva limited|arriva plc|cowie group plc|t cowie p l c|爱瑞发
 aspab.org
-asviva.de
 aterima-med.pl
 aunimeda.com
 aurorabiomed.com
@@ -88,7 +86,6 @@ cop-copine.com
 coros.com
 cravans.fr
 crystalbloommarket.shop
-daidslearningportal.com
 davincihotel.com
 deenprojectservices.nl
 diamondapproach.org
@@ -138,6 +135,7 @@ fuck-xnxx-videos.com
 fusioncasino.ca
 gapinc.com = gap|gap inc.|the gap, inc.|蓋璞
 gemstv.com
+geomechanics.io
 germanwatch.org
 ginabellman.org
 globalbettingcentral.com
@@ -168,6 +166,7 @@ hotelbalnearioalhamadearagon.com
 html-cleaner.com
 hubertbonin.fr
 humanfrailty.com.au
+ichijoh.co.jp
 idadesal.org
 iea.rs
 iffsatoronto.com
@@ -211,11 +210,9 @@ kinop.de
 kioson.com
 koleimports.com
 korinojoheki-pr.com
-kzngr.de
 lafuma-furniture.co.uk
 lahitieto.fi
 lajarne.fr
-lamdeptaitiem.com
 lamorimusic.com
 latvia.eu
 lealinster.lu
@@ -233,7 +230,6 @@ lumencity.nl
 lunaedgeline.it
 lycee-saint-john-perse.fr
 madison-casino.net
-magclone.com
 magnusditlev.dk
 mairie-salies-salat.fr
 malakos.it
@@ -261,6 +257,8 @@ mobilefokus.com
 moderngamesworld.uk
 modernslotinsight.uk
 moedavisforcongress.com
+montgras.cl
+morganratgris.fr
 moroleon.biz
 moviemistakes.com = movie mistakes|moviemistakes.com
 mqhealth.org.au
@@ -343,6 +341,7 @@ russbride.com
 salon94.com
 sanellaggenbach.com
 sanmiguelpen.com
+sanremofestivaldellacanzonecristiana.it
 santarosademocrats.org
 savetheocean.dk
 sb-sciencemanagement.com
@@ -407,7 +406,6 @@ thorntoncollege.com
 tiffany-kaluga.ru
 timemphis.org
 tincanknits.com
-tinthethao.tv
 tkts.co.uk
 tobiasgossmann.com
 tourhebdo.com
@@ -418,7 +416,6 @@ trevelez.es
 tribeworld.com
 triological.org
 tsv-bocholt.de
-ufalao364.com
 uncivil.show
 unclejohns.ph
 unitedway-bc.org
@@ -445,7 +442,7 @@ wafrn.net
 wasps.co.uk
 wdrm.com
 westmidlandsghostclub.com
-wii.com = nintendo wii|odoru made in wario|revolution|rvl|warioware: smooth moves|wii|wwsm|手舞足蹈瓦里奥制造|舞动坏利欧|舞動壞利歐|舞動壞莉歐工作室|舞動瓦利歐製造
+wii.com = nintendo revolution|nintendo wii|odoru made in wario|revolution|rvl|warioware: smooth moves|wii|wwsm|手舞足蹈瓦里奥制造|舞动坏利欧|舞動壞利歐|舞動壞莉歐工作室|舞動瓦利歐製造
 wildcoast.net
 winamax-bonus.es
 winnersandwhiners.com

@@ -58,7 +58,7 @@ brafim.cat
 brechthaus-augsburg.de
 bridgetoeverywhere.org
 btschool.co.uk
-bwfc.co.uk = bolton|bolton wanderers|bolton wanderers f.c.|bolton wanderers fc|bolton wanderers football club|bwfc|the trotters|wanderers|博尔顿漫游者足球俱乐部|博尔顿足球俱乐部|博爾頓足球俱樂部
+bwfc.co.uk
 calmtopics.us
 capciudaddemurcia.com
 carlespratvives.com
@@ -124,7 +124,6 @@ etbrooking.com
 euskalpen.eus
 explorechinatown.com
 fairgobonuscode.net
-feconmg.org.br
 feilitzsch.de
 felicearena.com
 ferragamoshoesoutlet.net
@@ -151,9 +150,11 @@ giacintofacchetti.org
 gigadevice.com.cn
 gmc.or.jp
 go-zh.org
+godstonefarm.co.uk
 goldlifemag.co.uk
 goodbyekansas.com
 gracefuldecay.com
+grandcafeorient.cz
 grandfallswindsor.com
 granny2.io
 grassrootseast.org
@@ -245,7 +246,6 @@ luquet-duranton.fr
 lzgdjt.cn
 m2guard.de
 magoturbonucleo.it
-mallofgiftmy.vip
 manaratitech.com
 manayunk.com
 manchestertimes.com

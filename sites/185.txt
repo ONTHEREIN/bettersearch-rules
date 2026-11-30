@@ -67,7 +67,7 @@ buenosairesbus.com
 builddfamilyream.cn
 burlingame.org
 c-net.org
-calsky.com
+calsky.com = calsky
 carwashmag.com
 casinoluckyhills.it
 cbs3.com
@@ -102,7 +102,6 @@ dasiataylor.com
 dbem.ws
 declarations-juridiques.fr
 deere.ca
-deksia.com
 delair.com
 destinationcanada.com
 dice.se = dice|digital illusions|digital illusions ce|digital illusions creative entertainment|ea dice|ea digital illusions ce|藝電戴斯
@@ -218,11 +217,13 @@ kj52.com
 kkdc.org
 klondike-online.com
 kmts.or.kr
+knjiga.ba
 knoxgarden.org
 komplettgroup.com
 krigsvidenskab.dk
 ksctox.or.kr
 lafetedesvoisins.fr
+laosbet888.com
 lawrina.org
 lazoo.org
 lbschools.net
@@ -295,7 +296,9 @@ nichibei.org
 niedertiefenbach.de
 nielsenmassey.com
 nilento.se
+nltdigital.com
 nmgtx.gov.cn
+norfolksoccer.org
 nrioftheyear.com
 nuwavenow.com
 obecvrchovany.cz
@@ -344,6 +347,7 @@ pradagroup.com = prada|prada group|prada s.p.a.|prada spa|普拉达|普拉達
 premiumbeat.com
 pro-clinic.jp
 proceq.com
+ptm1bt8.mom
 pulsecardsstudio.com
 pulseplaza.jp
 puntagalea.com
@@ -411,7 +415,6 @@ studiecycle.nl
 summitkingdom.de
 summitwagerexpress.com
 supremecasinobase.com
-surfnexora.surf
 suub.ro
 swaplab.io
 sway-dance.ru
@@ -426,7 +429,6 @@ telekom.mk = macedonian telekom|makedonski telekom|马其顿电信
 tenri.org
 terabyteshop.com.br
 thedukeofwellington.london
-theflowonline.com
 thehammadtariq.com
 thehappyfits.com
 theinvisibledog.org

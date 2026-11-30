@@ -194,7 +194,6 @@ hldj.org
 hoplite-research.com
 hotelchelsea.com
 houzz.co.uk = houzz|houzz.com
-hugobet.org
 hutchdano.com
 hutchisonports.com
 illusiontheatre.com
@@ -213,7 +212,6 @@ jordanrakei.com
 jszx.gov.cn
 juliomarioottino.com
 jussikniemela.blogspot.com
-kaasinoo.nl
 kacst.edu.sa
 kailynnjiangart.com
 kanal5.com.mk
@@ -225,6 +223,7 @@ kitchhike.com
 kkwindsolutions.com
 koboldizsar.hu
 kokkeriet.dk
+kolaydagitim.com
 kolot.info
 koreltunador.com
 kosa.lg.jp
@@ -252,7 +251,6 @@ linkloop.com
 livigno.eu
 logodesign.net
 londonbridgehospital.com
-louisvuittonoutlet.ca
 machinoeki.com
 macrologic.pl
 madisonga.org
@@ -317,12 +315,14 @@ operasoftware.com
 opeth.com = opeth|月之城|残月魔都|殘月魔都|殘月魔都樂團
 optixblackjack.co.uk
 orcid.org = open researcher and contributor id|orcid|orcid id|orcid 标识符|开放的研究员和贡献者标识符|开放研究者与贡献者身份识别码|研究者和贡献者开源识别|開放的研究員和貢獻者識別碼
+oregonrebate.org
 oreillyseniorhighschool.com
 osv.io
 outdoo.ai
 oxfordenergy.org
 oxfordplastics.com
 oy7u5w.cn
+paitoonline.net
 pakistanrollerhockey.blogspot.com
 parcdesvolcans.fr
 park-jihoon.co.kr
@@ -467,6 +467,7 @@ vegaslab.de
 veritaslifesciences.com.br
 vfb-hallbergmoos.de
 vgmconcerts.com
+vigilift.app
 vincentlam.ca
 vitria.com
 vividworldzone.it

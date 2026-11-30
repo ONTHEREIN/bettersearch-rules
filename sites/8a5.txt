@@ -26,6 +26,7 @@ animalfactsencyclopedia.com
 animatedgif.net
 ankiposthumus.nl
 apexbet247.com
+apkdownld.com
 appia-d.ch
 apromisetoanimals.org
 arbas.fr
@@ -38,8 +39,6 @@ artistshousemusic.com
 asefehtayebani.com
 ashtarcommandcrew.net
 atlaspalletservices.com
-atletikgiyim.com
-attractiony-spb.ru
 aurskog-sparebank.no
 austroflamm.com
 awkward-array.org
@@ -50,6 +49,7 @@ belgischealliantie-alliancebelge.be
 benirredra.es
 bethesdafoundation.ca
 betmodernplus.co.uk
+betper643.com
 betplaycasinos.com
 bixoloneu.com
 bk-ninja.com
@@ -98,7 +98,6 @@ convergences.org
 cookmuseumwhitby.co.uk
 cosmoderma.it
 craiggoldman.org
-creatide.ai
 crescens-collective.com
 cri-paris.org
 cura.tours
@@ -118,6 +117,7 @@ diefer.de
 dkz-nsk.ru
 dq-dai.com
 drlauracala.com
+dsosblitar.org
 dubaifashionweek.me
 dwyer.co.za
 eaa.ee
@@ -141,7 +141,6 @@ espace-lumiere.fr
 euracoal.eu
 eviltwin.dk
 evptv.net
-ewsstagging.com
 exchangela.com
 ezg.com
 faenzaceramics.com
@@ -203,13 +202,11 @@ inkamarti.com
 innobasque.eus
 innocentiagapovo.com
 insitu-chur.ch
-institutogourmet.com
 intelfreepress.com
 internazionaliumbria.com
 interstellarum.de
 iranoa.org
 irndorf.de
-istanbulescortport.com
 iwt.ie
 j-l.com
 ja-implemental.eu
@@ -250,7 +247,7 @@ kruzhkov.net
 kulturschuppn.de
 kwva.us
 kystled.no
-ladybird.org = ladybird|ladybird browser
+ladybird.org = ladybird
 lafite.com
 lakeeustisartmuseum.org
 laluzdecristofm.com
@@ -265,6 +262,7 @@ letsgoicc.com
 leviton.com
 liesbethjongkind.nl
 lizey8.kz
+llmtomato.com
 lofficielbaltic.com
 lslxdd.com
 lucid.co = lucid software, inc|lucidchart
@@ -282,8 +280,8 @@ meliagrove.com
 menoire.fr
 mentalhealthsf.org
 mightystudios.com
+mirmanlawyers.com
 monaazar.com
-morganprestwich.com
 mrcparty.net
 mskovarska.cz
 my.na
@@ -292,7 +290,6 @@ myrockshows.com
 namibmills.com
 nana10.co.il
 narrenzunft-neuravensburg.de
-nationalcapacd.org
 nexabar.com
 nextdoormover.com
 nfljapan.com
@@ -318,6 +315,7 @@ palomayoung.com
 paomochengxingji.com
 parafiawojcice.pl
 pawnbet.cz
+paycell.com.tr
 peakpharmacy.shop
 pector.se
 pensando.io
@@ -335,7 +333,6 @@ prenatalmedicine.it
 prism-astro.com
 proctors.org
 prodvizhenie-sajtov-v-moskve18.ru
-proxyshare.com
 ptittraindunord.com
 ptsecurity.com
 qplhk.com
@@ -368,7 +365,6 @@ samerstall.at
 sareggia.it
 scolar.pl
 scrapcreativereuse.org
-self-sufficiency.org
 semiconsea.org
 senegal-rugby.com
 serioustrouble.show
@@ -455,6 +451,7 @@ wildbookmarks.com
 wimbachgrieshuette.de
 winonafighter.com
 wirehead.com.au
+wit.edu.pl
 wnu.edu.cn
 wo39r.cn
 wordle2.io

@@ -24,7 +24,6 @@ aleph.to
 alims.gov.rs
 alka.co.jp
 alnas-hospital.com
-alpatoto.com
 altran.com
 alutite.se
 alvaromarzan.com
@@ -239,6 +238,8 @@ laurenmariecreative.com
 lavie.bio
 learningaccelerator.org
 leco.com
+levabet131.com
+levensster.com
 liamdineen.com
 lifescience.co.jp
 linkcloud.mu
@@ -249,6 +250,7 @@ louiscapital.com
 louisecandlish.com
 loupsdugevaudan.com
 lucianosatthemillstone.com
+lucky-treasure.eu
 luckyminning.bet
 luxunw.com
 magmafortress.com
@@ -261,10 +263,9 @@ mariakannegaard.com
 martinzak.info
 mcrathvacollege.com
 mefi.social
-megalodon.jp = megalodon|web gyotaku|web魚拓|web鱼拓|網路魚拓
+megalodon.jp = megalodon|megalodon.jp|web gyotaku|web魚拓|web鱼拓|ウェブ魚拓|網路魚拓
 meishuo-relay.com
 melhiqjobs.com
-metaverslotto.xyz
 mihakukan.com
 millimages.com
 miltonhallschool.com
@@ -297,7 +298,7 @@ nestatoys.in
 nestleaquarel.es
 nextfit.com.br
 nodebox.net = nodebox
-nohu9066.cyou
+nonprofits.org
 nordicresearchnetwork.co.uk
 northsideisd.us
 nxp.co.kr = nxp|nxp halfgeleider|nxp semiconductors|nxp semiconductors n.v.|philips semiconductors|恩智浦|恩智浦半导体|恩智浦半導體
@@ -356,6 +357,7 @@ queenkasey.com
 quoleady.com
 qwairy.co
 rabonaromania.com
+radionepal.gov.np
 reeldealtheater.com
 reipi.org
 reptarium.cz
@@ -391,7 +393,6 @@ sequart.org
 shbsdzzx.com
 shiggyjr.com
 shoyaku.ac.jp
-simonsays.ai
 sitebooster.shop
 skylineuniversity.ac.ae
 slothub348.de
@@ -476,6 +477,7 @@ waow.com
 warner.ca
 wendicthomas.com
 who.foundation
+wifistpete.com
 wijbengainstallaties.nl
 wilmingtoncares.com
 windoor168.com
@@ -491,6 +493,7 @@ xxqitz.com
 y0x0h.cn
 yic.ac.jp
 yonago-maintec.co.jp
+zahranicnionline-casino.com
 zee61ours.xyz
 zendalibros.com
 zmf.hu

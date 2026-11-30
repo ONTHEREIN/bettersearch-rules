@@ -130,10 +130,12 @@ eutsi.eu
 ev88.city
 familienkunde-nassau.de
 farcimar.pt
+farsoon.com
 fast-fun.cn
 fcneumuenster.ch
 fenix-store.com
 fesabal.org
+fightercontrol.co.uk
 findatopdoc.com
 fitago.ru
 flodeau.com
@@ -193,6 +195,7 @@ imbcams.ac.cn
 immotop.lu
 indiacorplaw.in
 indianaboro.com
+indini.com
 infotvoperator.pl
 inguardians.com
 iqlect.com
@@ -210,7 +213,6 @@ jenniferpike.com
 jfmonnard.org
 jiuqi.com.cn
 jkvolta.ee
-jobfy.pro
 journelle.com
 joyful-athleticclub.co.jp
 jpeekgf.cn
@@ -250,6 +252,7 @@ libavillavecchia.com
 lifetimegrandprix.com
 lilyandlime.com
 limpertinentmedia.com
+livetv482.me
 lluisfarre.com
 localfeeds.us
 logosystem.co
@@ -285,7 +288,6 @@ meyer.it
 mimicry.ee
 mindfoundry.ai
 mischamaisky.com
-moderiemen.nl
 molenterwalle.be
 montbeliard.fr
 mosregion.info
@@ -323,6 +325,7 @@ orezon.co
 ors.org
 ozarkic.com
 ozpzd-szczecin.pl
+p13itju.mom
 paddyscorner.com
 parafiababoszewo.com
 parmarth.com
@@ -338,6 +341,7 @@ planetariumpythagoras.com
 platinumplazalevelup.com
 post-brauerei-nesselwang.de
 povertycove.com
+preeclampsia.au
 prefeituradecaico.com.br
 preservetube.com
 pressmania.pl
@@ -387,7 +391,6 @@ sjrecords.eu
 skiatookschools.org
 skyvv.ca
 slow-joe.com
-sm-406.com
 smorefood.com
 sofiatalvik.com
 sparkstudioslotsmax.com
@@ -426,7 +429,7 @@ telus.com = telus communications|研科通信|研科通訊
 templestreetproductions.com
 theblackhorseatbyworth.com
 theramblehotel.com
-thumbnailworld.net
+thezyongrandcondo.com
 ticketstoday.com
 tobaccoreporter.com
 tobu-u-dept.jp
@@ -471,6 +474,7 @@ xacda.com
 xahaoyang.com
 xowa.org = xowa
 yara.se
+yfbudong.com
 yfs65x9.cn
 yota-system.ru
 yuutetu.com

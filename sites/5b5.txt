@@ -19,6 +19,7 @@ andreybelle.com
 anitastrandell.se
 annewieke.nl
 ap1.to
+apl-shelter.org
 apollo-media.co.uk
 arduino.cc = arduino|arduino ide|genuino
 arika.org.uk
@@ -29,7 +30,6 @@ askphil.org
 associationofmbas.com
 athens-open.com
 australianorchidfoundation.org.au
-azchutneys.net
 backlinklookuptool.online
 bancomediolanum.es
 bardez.fr
@@ -120,7 +120,6 @@ disaboom.com
 discountedwheelwarehouse.com
 divinemercydecebu.com
 dj-alice.com
-dodgycoder.net
 domaspi.com
 donbetbonus.de
 dordtcentraal.nl
@@ -145,6 +144,7 @@ eth2book.info
 exmouthdiving.com.au
 expedia.co.nz
 expmicrosys.com
+ezaduraproperty.com
 failedtorender.com
 farmingtoncc.com
 fasken.com
@@ -243,6 +243,7 @@ lifesciencezurich.ch
 lightnite.io
 liran-hasson.com
 liulinzhi.cn
+livrodemarketingpolitico.com.br
 lolamontez.ie
 lorrainele.com
 los-skalameros.de
@@ -260,7 +261,6 @@ maryduff.net
 masaya-experience.com
 masfufat-alqadar.com
 matalk.co.kr
-mcmap.cc
 mdgamblinghelp.org
 medivet.co.uk
 mendovoice.com
@@ -392,13 +392,13 @@ sslshopper.com
 sso.org.sg
 starlightprincess-au.com
 stcuthbertsprimary.com
+steadygroundbooks.com
 stephsaarduo.com
 storyjcompany.com
 strandbooks.com
 stressnomore.co.uk
 striviothemes.com
 studiocanal.com
-superhit88.club
 suzu365.com
 sveintracht-wald-michelbach.de
 swea.co.uk
@@ -411,11 +411,8 @@ teamdifferdange.com
 technopilothub.com
 testbirds.com
 theanimalprintshop.com
-thebabywearer.com
-thebay.tv
 thebeach965fm.com
 thecurfew.band
-thedesignworld.in
 theguardianfoundation.org
 thembsgroup.co.uk
 therabel.fr
@@ -464,6 +461,7 @@ whatsnewscoobydoo.com
 whsd.net
 william-bradford-gallery.org
 wwno.org
+xn------7cdbllkbphbacruek2ahnlg7cri5kn.xn--p1ai
 xoilactvv-live.com
 xscapetheaters.com
 xz7.com

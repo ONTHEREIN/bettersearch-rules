@@ -8,6 +8,7 @@ able-corp.com = chaos field|混沌边界
 ac-rennes.fr
 aclu.org = aclu|aclu national|american civil liberties union|american civil liberties union, inc.|美國公民自由聯盟
 adv-online.de
+afpf-asso.fr
 afshinshahidi.com
 aftonchemical.com
 agrecovery.co.nz
@@ -51,6 +52,7 @@ benedicteriis.dk
 bergbau-im-erzgebirge.de
 bethelbaptisthospital.org
 bethelbaptistuniontown.com
+betssonapp-it.com
 biomin.net
 bird.bg
 bishop-hoffman.net
@@ -62,7 +64,6 @@ book24.ru
 boxerdelleterredisicilia.it
 brightcityuk.com
 britarenastore.uk
-broadstone.co.uk
 brock.de
 bsd.org
 buddhism-dict.net
@@ -169,6 +170,7 @@ fpsb.us
 freaklunchbox.com
 freddyburger.ch
 freegalmusic.com
+freilichtmuseum-rlp.de
 freshgrowthhub.com
 freshluckyonline.com
 fukuoka-kango.or.jp
@@ -238,6 +240,7 @@ jordan1shoes.us
 jpiano.net
 jr-soccer.jp
 jsccid.com
+judgmentlabs.ai
 juergaltwegg.ch
 jugendschutz-niedersachsen.de
 jyyy.com.cn
@@ -247,6 +250,7 @@ kamenoi-hotels.com
 kardymovo.ru
 kindereninindia.org
 kjc.coffee
+kjchemicals.co.jp
 kmliburutegia.net
 kom.de
 krewelshof.de
@@ -303,6 +307,7 @@ musicstore.com
 n-azot.ru
 nailbook.jp
 nativetongues.ca
+neoapo.com
 neroeditions.com
 newfriarscollege.org.uk
 newingtonhistoricalsociety.org
@@ -322,6 +327,7 @@ oceanalexander.com
 odakyu-sharyo.co.jp
 onozuka.jp
 openbelgium.be
+openyard.ai
 organica-nk.ru
 ornlfcu.com
 orquestaciudaddegetafe.com
@@ -399,7 +405,6 @@ shbaoxue.com.cn
 shiffstudio.com
 shop4tech.com
 shopier.com
-shopinstlouis.com
 showjumpinghalloffame.net
 shqkxh.org
 shuswapringette.ca
@@ -417,6 +422,7 @@ smartroulettemarket.uk
 smithcenter.org
 smus.ca
 sochog.cl
+sofaclub.co.uk
 solepoint.it
 solokeys.com
 southdevon.ac.uk
@@ -475,7 +481,6 @@ turkishforum.org
 tuulihypen.com
 twinsquid.com
 ucjtuob.com
-ufa535s.com
 uietkuk.org
 ulmon.com
 ultimovacs.com
@@ -484,9 +489,11 @@ uml.org = uml|uml diagram|uml建模|unified modeling language|統一塑模語言
 unigatetr.com
 usacasinohub.com
 usemusic.com
+utahducksunlimited.org
 utteraccess.com
 vakantieland-nederland.nl
 vara.ch
+varennes31450.fr
 venezia-museum.or.jp
 vermoegenmagazin.de
 versoehnungs-gemeinde.de
@@ -523,4 +530,5 @@ zaspa-mlyniec.pl
 zee33points.de
 zhelezobeton.by
 zimplercasinos-fi.com
+ziocoin.co
 zverkhovsky.art

@@ -31,6 +31,7 @@ anttibrunni.com
 aoxinguoji.cn
 apiengr.com
 app-wps.cn
+apptaixiuuytin.org
 artlandia.com
 artnexus.com
 artstoheartsproject.com
@@ -42,7 +43,6 @@ assumptionu.ca
 atlantaopentennis.com
 atomic-band.de
 aubreyhuff.com
-audiokniga-online.net
 australianpolice.com.au
 avdel-global.com
 aveceric.com
@@ -134,6 +134,7 @@ dinafem.org
 dishainstitute.net
 district205.net
 ditext.com
+documentmsk.ru
 dollisprimary.com
 downunderberlin.de
 dragonflyenergy.com
@@ -142,7 +143,7 @@ dreslee.com
 drragnar.com
 dsers.com
 eastlampetertownship.org
-ebay.com = ebay|ebay eu liaison office|ebay inc.|ebay.com|億貝|易贝|易趣|電子灣
+ebay.com = ebay|ebay eu liaison office|ebay inc.|ebay.com|half.com|億貝|易贝|易趣|電子灣
 eidentita.cz
 elizabethlaban.com
 elvellon.net
@@ -152,6 +153,7 @@ epdata.es
 erayakpower.com
 espn995.com
 eurofirany.com.pl
+everybody.org
 excavations.ie
 ezeep.com
 factcrescendo.com
@@ -182,6 +184,7 @@ fruitinsight.uk
 fuhuajidi.com
 fvm.dk
 gaituya.com
+gameaggregator.io
 gboldambt.nl
 gcn.com
 geeksandgamers.com
@@ -248,6 +251,7 @@ k10k.net
 kactuscambodia.com
 keycloak.org = keycloak
 kisbridgingloans.co.uk
+kosgodaturtlecare.com
 kosovotwopointzero.com
 kprm.gov.pl
 kristinaolsen.net
@@ -256,6 +260,7 @@ kyoai.ac.jp
 kyoukore.tokyo
 lactalis-international.com
 lahuelladigital.com
+landoflakeslandscape.com
 landryelrumbero.com
 laurenalainaofficial.com
 lavozdetarija.com
@@ -295,6 +300,7 @@ meritone.se
 metabolit-plus.ru
 middlebury.edu
 milesevanwindsor.com
+minagine.jp
 misty-mob.com
 mmlive.fan
 momentfeed.com
@@ -335,10 +341,10 @@ paroisse-royan-cdb.fr
 patronatopanamaviejo.org
 pcfsouvenirs.com
 pcpml.net
+peoplespost.fr
 phonologist.org
 pietrobeltrami.it
 pin-it.space
-pinupcasino.net.ec
 pizzahut.com.sg
 pizzahut.com.tw
 plant-biotech.kg
@@ -353,6 +359,7 @@ ptacn.com
 quaix-en-chartreuse.fr
 qudao.blue
 quinv.io
+rafaelprimo.com.br
 rallye-roses-des-sables.com
 rechtsanwalt-metzler.de
 regenrausch.de
@@ -367,11 +374,11 @@ sakhalinmuseum.ru
 samirsirkmorato.wordpress.com
 samsungsem.com = samsung electro-mechanics|samsung electro-mechanics co., ltd.|三星电机
 sapporo-src.com
-sattaking2222.live
 schoolswire.org
 scottmansell.co.uk
 scriptmobile.com
 scullersjazz.com
+sdayjckj.com
 sdjewishworld.com
 semilly.eu
 sendaiasaichi.com
@@ -431,6 +438,7 @@ ttk.ru
 tularpsc.ru
 twenty20.nz
 u555.asia
+uao.es
 ubertomori.it
 uguiff.co.za
 ulytau-park.kz

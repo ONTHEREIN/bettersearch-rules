@@ -71,7 +71,6 @@ cbhs.com.au
 cc88b7p.vip
 ce-review.org
 cekovce.sk
-cervejamusa.com
 cestim.it
 champds.com
 chateau-vincennes.fr
@@ -140,7 +139,6 @@ exotickushonline.com
 extragum.com
 f9b25v.top
 fabero.org
-fache8.com
 familiekunde-dendermonde.be
 filmarks.com
 fmanet.org
@@ -260,6 +258,7 @@ moontwp.com
 mrcabby.in
 mrlif.com
 mrteatr.ru
+mthealthy.org
 murdochbooks.com
 museuartepopular.wordpress.com
 nancysilberkleit.com
@@ -320,7 +319,7 @@ puscifer.com
 qdma.com
 qhhuafeng.com
 quigo.com
-radicalagenda.com
+radicalagenda.com = ag 2|ag ii|ag2|agii|angry goy 2|angry goy ii
 radikal.host
 radioassembleia.com
 rauch-frei.info
@@ -366,6 +365,7 @@ skepticreport.com
 sketchflow.ai
 slovenska-bistrica.si
 smartmania.cz
+smartsurvey.com
 soininvaara.fi
 solar-fragment.com
 solvedahlgren.se
@@ -467,7 +467,6 @@ yaqrit.com
 yetutu.top
 yidacad.com
 yymwxx.cn
-zahraninonlinekasina.com
 zd-slovenskekonjice.si
 ziber.eu
 zoozavr.ru

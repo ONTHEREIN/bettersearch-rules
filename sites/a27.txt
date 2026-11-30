@@ -30,6 +30,7 @@ allcovered.com
 alzashop.com
 amazon.sa
 ambitiousaboutautism.org.uk
+amiga-shop.net
 anaalonsoyjavierpelegrin.com
 anag.me
 andrewleier.com
@@ -56,6 +57,7 @@ avecrestaurant.com
 aviatrix-game.ro
 azdem.org
 b6r24.cn
+babellabel.co.uk
 bamastatesports.com
 barbaresi.eu
 barttels.com
@@ -124,11 +126,11 @@ dalenhotel.no
 dankons.com
 dannatamentedonna.com
 dapcep.org
+darwinairline.com
 dasch.swiss
 davewalker.com
 dayfoo.com
 dayu.com
-denemebonus-yerlerimiz.vip
 di-mgt.com.au
 diamondwins.id
 digitalspotlight.com.au
@@ -199,7 +201,6 @@ genpei-mure.jp
 gestionarival.com
 gfh.com
 gilcypk.com
-gitacs.com
 gizzierskine.com
 gk88.style
 globalgrind.com
@@ -229,7 +230,6 @@ helvetia-baloise.com
 hemen.eus
 herediajorge.com
 herospincasino.net
-herospinpokies.com
 hispeed.com
 hitachi-solutions.co.jp
 hoffmeister.cz
@@ -370,8 +370,10 @@ quantummax.co.uk
 queencreektribune.com
 racetools.fr
 realmroyale.com = realm royale|realm royale reforged
+redabogados.blog
 revistasipgh.org
 rhfy.net
+rivansfraternity.github.io
 rmgthsh.com
 rntcollege.in
 robinsloan.com
@@ -440,6 +442,7 @@ theclassificationguru.com
 themediterraneandish.com
 thenewburghsting.com
 thepublica.com
+thesciongroup.com
 thestateofbrand.com
 thorwaldspangenberg.de
 tigo.com.co
@@ -461,7 +464,6 @@ tz1288.com
 unic.com
 urbantimes.co
 url01.cn
-ushs.org
 valdorgeathletic.fr
 vanessacharlot.com
 venskipov.nl
@@ -479,12 +481,13 @@ web71best.shop
 wgu.edu
 whoswholegal.com
 wikimedia.nl
-winningzrush.bet
 winnitclub.org.au
 wiseheadline.us
 wnbz.com
 wordhippo.com
+wwhs.net.au
 x6fzj9.cn
+x88.monster
 xjcxdb.com
 xn--90ahabyrilcfg0o.xn--p1ai
 yamanetekkou.co.jp

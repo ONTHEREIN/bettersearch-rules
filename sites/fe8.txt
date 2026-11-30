@@ -32,7 +32,6 @@ applescoop.org
 arctic-race-of-norway.com
 aroma.co.il
 artisancenter.net
-assetdigitalcom.com
 asstra.it
 astridhaug.dk
 asvfuerth.de
@@ -44,6 +43,7 @@ backstopsolutions.com
 badblooddocumentary.com
 bannertonsolarfarm.com.au
 barbarossahoehle.de
+batuz.eus
 bcswan.net
 beiaardgent.be
 bel-seminaria.ru
@@ -86,6 +86,7 @@ centrecatoliclh.cat
 cerai.org
 chancemaker.foundation
 charliehugheswriting.blogspot.com
+cheers.com.br
 chehlynaavto.ru
 cherry-vanilla.com
 chiapasfc.com
@@ -106,6 +107,8 @@ collegetrack.org
 coloradoedinitiative.org
 comegetfashion.com
 condenast.com = conde nast publications|conde nast publications inc|condé nast|condé nast inc.|condé nast publications|condé nast publications inc|康泰·纳仕数字公司|康泰納仕數字公司|康泰纳仕|康泰纳仕数字公司
+consciouslycrochet.com
+convergence-now.com
 cosmax.com
 cotedazur-tourisme.com
 courtesan.com
@@ -154,7 +157,6 @@ fada.es
 fair-go-casino-de.com
 fanatica.cn
 fapcom.com.br
-fapiao31.com
 faunarobotics.com
 fchertta.fi
 fede-maroc.com
@@ -220,7 +222,6 @@ jscj.com
 justaskalex.com
 kajigamori.com
 kaptur.su
-kayakaway.com
 kbie.ai
 kepco.co.jp = kansai electric power company|kepco|关西电力|關西電力|關西電力公司
 kerrygold.com
@@ -244,7 +245,6 @@ li-ran.org
 liamrussellmusic.com
 linbi.eu
 lindenberger-volkstheater.de
-linux-ata.org
 lionwap.org
 living-and-design.com
 livlab.care
@@ -257,6 +257,7 @@ lorinwalkermadsenmusic.com
 lp-escoffier.education
 ltp-naybaudreix.com
 luciabenitez.es
+lucky88.us
 luckyblock-casino-pl.com
 luckytalkdigest.co.uk
 lydiacthompsonart.com
@@ -264,7 +265,6 @@ maddnussgames.com
 maepyo.com
 maggersunited.de
 manaschoudhury.com
-mannys.com.au
 marathistars.com
 marisasilver.com
 markperryatv.com
@@ -460,7 +460,6 @@ virgendeguadalupe.mx
 visionpublicblog.uk
 visitmarfa.com
 vitap.ac.in
-vivaleuchten.de
 vsan.de
 vsau.org
 vzh.ru

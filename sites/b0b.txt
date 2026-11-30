@@ -95,11 +95,13 @@ cornplantertownship.net
 corrupt.ch
 coryheart.com
 cp-solar.com.tw
+ctfinder.com
 ctsfw.net
 cursoasb.com.br
 czapp.com
 czerneda.com
 dalitcamera.com
+danslateteduncoureur.fr
 dasimpfbuch.de
 david-miller.uk
 daylightdonuts.com
@@ -160,7 +162,7 @@ got.net
 grantcountyar.com
 graphite-note.com
 grapple-game.com
-grblog.jp
+greenchem-adblue.com
 gretametehor.com
 grtracingteam.com
 gulacarp.sk
@@ -170,7 +172,6 @@ hadres.at
 hafrenpower.com
 haiweb.org
 hallparty.app
-hamfest.org
 hanmi.co.kr
 hansrotman.com
 healthstartsinthekitchen.com
@@ -214,7 +215,6 @@ kaltblut-magazine.com
 kaninerecords.com
 karfaoqer.com
 katc.com
-kbecksart.com
 kerlig.com
 kinogo.co
 kirschon.se
@@ -243,7 +243,6 @@ linksinc.org
 llenroc.org
 lltoto4d.com
 loegwien.at
-lorenhope.com
 losinj.hr
 lt.agency
 lucky-gem-casinos1.nl
@@ -270,6 +269,7 @@ megamoolahslot-uk.com
 met.gov.na
 mfglobal.com
 michaelcruickshank.me
+microbetodds.com
 microchipdeveloper.com
 mindtide.co.uk
 minnehahacounty.org
@@ -425,7 +425,6 @@ takaratomy-arts.co.jp = kiratto pri chan|kiratto pri☆chan|pripara|puripara|星
 takingitglobal.org
 tanjabalac.com
 teamszs-pc.com
-telechat.info
 terminus.ru
 texasacademyofscience.org
 texstudio.org = texstudio
@@ -460,10 +459,10 @@ veraclinic.net
 vickybenitezblanco.com
 victorespinola.com
 villafrancadeebro.com
-virtualnews.in
 visiongaming443.com
 wallsendfc.com.au
 wazbeescasino.com
+wbahisofficial.com
 webit.org
 welcome2solutions.com
 werksite.nl

@@ -2,7 +2,6 @@
 321webmaster.com
 333vgames.app
 8473.com.cn
-90phutzi.tv
 aardvark.co.nz
 abqdsa.org
 acd-groupe.fr
@@ -14,6 +13,7 @@ aerztliche-akademie.de
 albertbifet.com
 alexflanagan.com
 alphajackpot360.com
+alvara.com
 andreasgafner.ch
 andrewsmithmp.org.uk
 anonymous-proxy-servers.net
@@ -49,6 +49,7 @@ beratungbergerfarago.com
 bernocchimilano.it
 betic-casino.org
 bgccorvallis.org
+bigpennysocial.co.uk
 birkscinema.co.uk
 blackhouserecordsinc.com
 blogechobuzzfeed.com
@@ -81,7 +82,6 @@ cgigc.com.cn
 cheapinternationalcallingcard.ru
 chem-bang.com
 chemistrynl.com
-cherry-socks.ru
 chickenroadmemory.app
 childrenshospice.yokohama
 chroniclenight.com
@@ -149,6 +149,7 @@ ericmead.org
 erome.com
 esc90.nl
 espn580orlando.com
+etchtech.io
 etonhouse.edu.sg
 eurohockey.net
 eurovelo.org
@@ -246,7 +247,6 @@ kfmg991.org
 kjdance.ca
 kk888-era5d.top
 knottstdermatology.com
-kqbd.tax
 kulturbanause.de
 kyujokowasuna.com
 labourcourt.ie
@@ -397,7 +397,6 @@ sdpt.com.cn
 sdpt.edu.cn
 securityexpo.com.au
 shaheshi.gov.cn
-shanayaresortmalang.com
 shdlzn.com
 simas.it
 skovbakken.dk
@@ -417,12 +416,12 @@ steganos.com
 stockholmwaterfoundation.org
 stromain76.fr
 sudarshancollege.com
-sunking-tech.com
 sunny1019fm.com
 superleaguetriathlon.com
 supersale.jp
 susanedgerleyglass.com
 suzuka-ct.ac.jp
+swark.app
 syowiakyambi.com
 talihinasky.com
 teachersfirst.org
@@ -477,13 +476,11 @@ uzex.uz
 v-brazil.com
 valokuvausseura.fi
 valuechampion.sg
-varroc.com
 vc9207.cn
 vega-livres.fr
 vegas.com
 vegaslucknation.us
 vetlis.no
-virtua.tech
 visionvipnetwork.nl
 vkw.be
 vogueoptical.com

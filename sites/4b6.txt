@@ -17,7 +17,6 @@ alexacentre.com
 allee-des-jahres.de
 allpravo.ru
 amityband.com
-amtar-ksa.com
 andrewweathers.com
 anugrahahospital.com
 aomori-tsukushigaoka.jp
@@ -37,6 +36,7 @@ backyardsidekick.com
 banater-schwaben.org
 battleofthebits.org
 baztab.ir
+bbboo.com
 bdor.fr
 beanballrecords.jp
 bernardin.ca
@@ -156,6 +156,7 @@ giancarlo-guerrero.com
 glimp.co.nz
 goboony.com
 godz-at.at
+golfdaro.com
 grahapenajawapos.com
 greenplus.co.kr
 grey.fail
@@ -186,6 +187,7 @@ infakt.pl
 inge-hoeger.de
 insideabizzymind.com
 institut-malgrange.fr
+interleukin-ii.com
 internationauxdetennisdeblois.fr
 ipb.su
 israelallies.org
@@ -228,7 +230,6 @@ levandekulturarv.se
 libereya.ru
 lincon.se
 lipkan.com
-livedrawtaiwan.living
 logicalexpressions.com
 londongamingsolutions.uk
 longygo.cn
@@ -305,7 +306,7 @@ okijyu.jp
 olsenhome.com
 onacig.org
 openstenoproject.org
-opensuse.org = libzypp|opensuse|xgl|yast|yet another setup tool|zypp
+opensuse.org = libzypp|opensuse|xgl|yast|yet another setup tool|zypp|zypper
 originalrudeboy.co.uk
 orthofeet.com
 ottoetraud.com
@@ -362,8 +363,6 @@ roofit.solar
 rouffignac-perigordnoir.fr
 rsd66.org
 ruz-schortens.de
-rwytyafd.cc
-s-d-g.ch
 saskwheat.ca
 sassoferratoturismo.it
 satba.gov.ir
@@ -379,6 +378,7 @@ scrnch.me
 sepc.edu.cn
 sered.net
 sgi-usa.org
+shopmesagrand.com
 shuiping80.com
 skupina-hisa.si
 slotcraft277.de
@@ -402,7 +402,6 @@ suzuki.com.ph
 swia4earth.org
 swissinternationalschool.de
 tag-germany.org
-td777pkr.com.pk
 tecepe.com.br
 teresa-mtz.com
 termatech.com
@@ -410,8 +409,10 @@ the-nvcasinos-ro1.com
 thebestnotes.com
 thebrighthousevilla.co.za
 theduckatburtle.co.uk
+theparisienne.fr
 theraggedcot.co.uk
 thetoty.com
+thetoxtechnique.com
 thetruesize.com
 thewadsworth.org
 thoddooretreatgrand.com
@@ -421,7 +422,6 @@ tinybookmarks.com
 tjhsst.edu
 tlc-worldwide.com
 tomendevices.co.jp
-tommythompsonpark.ca
 tomsnare.fr
 tuej.org
 turismoaccesibleec.org
@@ -439,6 +439,7 @@ ves-gashish-24-usdt.online
 viar-capital.ru
 viewdeco.cn
 visionmodern360.co.uk
+vivu88.yoga
 vodkabet-vb.com
 warrencountytn.gov
 wdb.co.jp
@@ -449,7 +450,6 @@ wellfedpets.co.uk
 wicprograms.org
 witoldzoladkiewicz.pl
 wroclaw-future.eu
-xn--mgmarkt5-9db.com
 xn--schtzenstadl-flb.de
 xx88.health
 xxg.com.cn

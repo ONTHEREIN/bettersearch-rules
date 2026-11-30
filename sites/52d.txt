@@ -11,7 +11,6 @@ agents.media
 agrawalkanyamahavidhyalayggc.com
 agriresearch.rw
 air-leisure.com
-aishapaal.com
 ajecr.org
 ajf-suceava.ro
 altereco.com
@@ -27,6 +26,7 @@ antropica.com.mx
 apartmanstudent.cz
 aras.org
 arasedu.com
+arboristnow.com
 arcadepub.com
 arenaboost.de
 argolikeseidhseis.gr
@@ -56,6 +56,7 @@ betninjacasinoo.com
 betplusflow.us
 betvippeak.us
 biteintomaine.com
+bl555.vegas
 bleachlondon.com
 bluegreen.com
 booklarder.com
@@ -82,7 +83,6 @@ cavesa.ch
 cbtrus.org
 cdomagazine.tech
 cecilevaneeden.nl
-cemag.co
 ceviregionzuerich.ch
 chanelnavi.com
 chatromhes.ir
@@ -208,12 +208,14 @@ iamchefkelvin.com
 icpi.org
 ifs-ev.org
 igorpresnyakov.com
+ilettercast.com
 ilsajbick.com
 imfrocket.com
 imlarisis.gr
 indenvertimes.com
 infopop.cc
 innergroundmusic.com
+insight-quality.com
 ints.co.jp
 irita-service.online
 issaplus.com
@@ -258,6 +260,7 @@ londonaceagency.uk
 louhans-chateaurenaud.fr
 lpillinois.org
 lungcanceralliance.org
+luxury138kt.com
 lvamama.com
 lxde.org = lightweight x11 desktop environment|lxde
 lystloc.com
@@ -298,6 +301,7 @@ netlifycms.org
 neuerdeutscherjazzpreis.de
 nexem.fr
 next.ink
+nextcenturycities.org
 nh-fulida.com
 nhnwetoo.com
 nicholaskripal.com
@@ -308,6 +312,7 @@ nordicroads.com
 novagamingpoint.it
 oafb.ca
 objectif-suede.com
+octaviaroodt.com
 omitori.com
 optris.com
 osyosmosis.com
@@ -387,7 +392,6 @@ smolbaby.ru
 smspoway.org
 solar-ray.net
 spartacusworld.com
-spebid.com
 sportsoddshistory.com
 spreadoasiscorner360.com
 squirrelsheath.com
@@ -419,6 +423,7 @@ thegreenparrot.org
 theproblemsite.com
 thewebhelp.com
 tonosdigital.com
+tony-spins.ca
 tonysahara.com
 toribeer.co.jp
 trailerpark.com
@@ -439,13 +444,13 @@ urbanpro.com
 uwgic.org
 vardagston.se
 varvorudejos.ro
+velobet-unitedk.com
 venue.cloud
 vertexjackpot626.com
 vetkm.cz
 vexira.id
 viadermllc.com
 ville-lca.fr
-vin88.ruhr
 viraatramayanmandir.net
 visitcostadelsol.com
 wanderlustcrew.com

@@ -5,6 +5,7 @@
 33win.team
 4kshooters.net
 8xbetwt.com
+939bet43.net
 968409.com
 a2hosted.com
 abilities.jp
@@ -46,6 +47,7 @@ beeconnect.es
 berthillon.fr
 bestbeginnermotorcycles.com
 bet-uk.uk
+bet777-casino.org
 bezugla.pro
 bjpain.org
 bk-audio.com
@@ -63,6 +65,7 @@ browsercam.com
 bspro.jp
 buckleyowen.com
 bugedo.es
+buybox.net
 cactuscompute.com
 caeddigital.net
 canon-cna.com
@@ -73,6 +76,7 @@ carpentersworkshopgallery.com
 casamerica.es
 cashpointcasino-dk.dk
 casino-1xbet-fr.com
+casinoohnelizenzdeutchland.com
 caspr.bio
 cemetech.net
 centralesante.tn
@@ -111,6 +115,7 @@ devstergames.com
 dflzm.com.cn
 diamantbrev.se
 diglloyd.com
+diliforce.com
 dlxzcz.com
 dm-biberach.de
 dobrodruzi.club
@@ -125,7 +130,6 @@ editus.lu
 egglondon.co.uk
 ehvenues.com
 ekobaby.pl
-elbitalegre.com
 elliotfoundation.co.uk
 emaxmodel.com
 encuestafacil.com
@@ -144,7 +148,6 @@ fishandgame.org.nz
 fiw-web.net
 fjellstrand-vel.no
 focusnetonline.co.uk
-forumup.info
 foundationforthehorse.org
 fqfz07.cn
 franciscoleon.com
@@ -154,6 +157,7 @@ free-spin-casino-at.at
 fsvps.ru
 fuerkang888.com
 gao-ling.gov.cn
+geekprepper.com
 globalpit.co.uk
 glop.org = sonique
 gmsh.info = gmsh|三維有限元網格生成器 gmsh
@@ -176,7 +180,6 @@ gryphonconnect.com
 grzegorznawrocki.com
 gsa.com.cn
 guiascoutsperu.com
-haikulearning.com
 hansedom.de
 heatherdorff.com
 heemkringoostkamp.be
@@ -187,8 +190,8 @@ heyash.com
 hiiibrand.com
 hjc.tw
 holyfamilyleeds.co.uk
-honolulubeerworks.com
 horrorbowlmovieawards.com
+hplush.pl
 humanistni.org
 iapt-taxon.org
 ibt.org.uk
@@ -328,7 +331,6 @@ regie-scene.com
 remitchoice.com
 renewal-massage.com
 rentreediscount.com
-resalt.biz
 riders-share.com
 righttolife.org.uk
 ringkollen.net
@@ -387,7 +389,6 @@ studiowhiterock.com
 sudburychamber.ca
 sunhwa.org
 sunn.fr
-supertogel888.com
 syberstudio.com
 syracuseut.com
 takana-zion.info
@@ -396,7 +397,6 @@ temasek.com.sg = temasek holdings|temasek holdings private limited|淡马锡控�
 teucrium.com
 tfff.earth
 thebabygrocerystore.com
-thebalancedlifeonline.com
 thebiggreenbus.com
 thebowerinn.co.uk
 thecalicosunset.com
@@ -471,10 +471,8 @@ yapayguc.com
 yoshiokabunko.or.jp
 younggays.cfd
 youxuncarservice.com
-yre.global
 yuyu-tei.jp
 zachbryan.com
-zankyou.de
 zee7movements.xyz
 zenamu.com
 zenoti.com

@@ -10,7 +10,6 @@ ahhmusic.ru
 aic-arts.edu
 aipsmedia.com
 aka.ms = calc.exe|calculator|windows calculator|windows runtime xaml framework|windows ui library|windows ui库|winrt xaml|winui|小算盤|计算器
-akinozbey.av.tr
 alazharskolan.com
 aldeanuevadeebro.org
 alexanderbergs.de
@@ -72,6 +71,7 @@ carlinkit.com
 caroma.com
 cashnetwork.uk
 casino8.co
+casinoaktif200.com
 casinomaxpro.us
 casinoohneoasisbonus.com
 cbdy15.com
@@ -108,6 +108,7 @@ daintygroup.com
 damianthefatass.com
 dancebiopharm.com
 danielmanouchehri.cl
+dareuxui.com
 dataflex-int.com
 dc-kapelka.ru
 deathpital.com
@@ -148,7 +149,6 @@ eufa.org
 everstudent.ru
 evzen.com
 ewf.be
-exvitermini.com
 fels-sofia.org
 festival.be
 festivalfife.com
@@ -162,6 +162,7 @@ foodplanetprize.org
 fotoinsight.com
 freeforgood.org.uk
 freesite.host
+frontiersales.ca
 fusionplatform.ca
 futurevisionsjournal.com
 gabrielleofficial.com
@@ -175,7 +176,6 @@ giprogor.ru
 glfcam.com
 global.sharp = sharp|sharp corporation|sharp corporation electronics|sharp electronics|sharp kabushiki kaisha|夏普|夏普公司|聲寶
 globalaffairs.ch
-go99.taxi
 gogos.com
 goldenstar-casino-app.de
 goldrun-casino-nederland.com
@@ -189,6 +189,7 @@ gurudronacharyacollege.com
 gxnyxy.edu.cn
 gzhykx.com
 habarov.today
+half-prada188.click
 hanlyndavies.com
 hauntedprisonmalta.com
 henrikstenson.com
@@ -240,7 +241,6 @@ kntummc.ru
 koka.si
 kokutaiji.com
 koninginjulianaschool.net
-kwsmdigital.com
 la-fontaine-ch-thierry.net
 laneshotel.net
 languageknow.com
@@ -321,6 +321,7 @@ pac-12.com
 pagemcconnell.com
 paleodietlifestyle.com
 park-der-gaerten.de
+patricshannon.com
 pauldunmall.com
 pcgameshardware.de
 perabet1074.com
@@ -385,10 +386,8 @@ smartvaultgroup.uk
 smilefinders.org
 smokelong.com
 sommet-elevage.fr
-song-story.ru
 songquest.co.nz
 specialisterne.com
-speelgoedbank-almelo.nl
 spin-machocasino.org.gr
 spin-pin.uk
 spiniaechtgeld.de
@@ -434,15 +433,14 @@ ulprospector.com
 ultralibrarian.com
 uniteddeadartists.com
 unitedoptics.at
-universityplan.co
 unnic.ad
+usekudu.com
 valle-ditria-film-festival.com
 valor.es
 vedamsbooks.com
 veloriftlabs.com
 verdes-villena.org
 virtualtelescope.eu
-visiondirect.fr
 visitbruges.be
 visitomaha.com
 vistatheaterhollywood.com
@@ -451,6 +449,7 @@ vrouwentijdschriften.nl
 vyvod-iz-zapoya-v-anape1.ru
 waddesdonschool.com
 warga88nihbro.com
+warzonefighters.net
 waywardgame.com
 wazoku.com
 webinarninja.com

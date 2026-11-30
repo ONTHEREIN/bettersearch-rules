@@ -1,5 +1,4 @@
 100dorog.ru
-1redy.com
 33hccj.cn
 3bee.com
 6i8hio.cn
@@ -30,12 +29,14 @@ aquafil.com
 arthritisresearch.ca
 ase-chrono.fr
 asiantrails.travel
+assabah.com.tn
 associationforiranianstudies.org
 ateneuordalenc.cat
 augustosagecountyfilm.com
 awsensors.com
 axisofhope.org
 bahceliveteriner.com
+balerocreativo.com
 baliarrain.eus
 barona.fi
 bbcs.it
@@ -54,6 +55,7 @@ bmk-watterstad.se
 boostgate.uk
 bouffere.fr
 brightlymemo.us
+brightpathdigest.com
 bsec-organization.org
 bysjy.com.cn
 cartipss.com
@@ -140,6 +142,7 @@ feliway.co.uk
 finetubes.com
 finnmarket.fi
 flcobras.com
+fluxproweb.com
 freddiehubbardmusic.com
 freedomsstruggle.com
 freightmart.com.au
@@ -147,6 +150,7 @@ freightright.com
 freshlytopics.us
 freshtoorder.com
 freudenbergstiftung.de
+freybet613.com
 friendshipcenters.org
 fright-rags.com
 fuqing.gov.cn
@@ -154,6 +158,7 @@ gabryelawasowicz.nl
 gambloria-casino.com.ro
 gamingquest.id
 garyschutt.com
+gbdpfy.com
 gearheadrpg.com
 genotipia.com
 giaovienvietnam.vn
@@ -179,7 +184,6 @@ hkcarfinder.com
 hkpueca.ca
 hobbies.co.uk
 hokkohbus.co.jp
-hpyouxuan.com
 htctw.org
 huskyrugby.com
 i.gy
@@ -211,7 +215,6 @@ juliakwon.com
 k-doe.com
 kagetsuenkanko.co.jp
 kaneyo-soy.com
-karance.me
 kbalajidirector.blogspot.com
 kempen.com
 khajaulividhansabha.com
@@ -244,7 +247,6 @@ leonore-goldschmidt-schule.de
 lifebiosciences.com
 liner.ai
 live365.com = live365
-location-et-vacances.com
 loftcinema.com
 lokcal.org
 londonplayinsight.uk
@@ -266,7 +268,7 @@ manchesterdigital.com
 mapsk12.org
 marang.nl
 marc.org
-marjane.ma
+marjane.ma = marjane group|marjane holding
 marjolaine-pauchet.fr
 martinroberts.co.uk
 masumitsu-official.com
@@ -405,7 +407,6 @@ sfhomeworld.org
 sgcollege.info
 shahnazahsan.com
 shubb.com
-shxwgy.com
 siteseochecker.shop
 sleepadvisor.org
 slots-garden-canada.com

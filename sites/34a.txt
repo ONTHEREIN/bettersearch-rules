@@ -65,6 +65,7 @@ briggen.se
 bsmith.com
 buelleblaeri-weiler.de
 butterflyslabs.com
+buyhero.nl
 carbonmajors.org
 caritas-rottenburg-stuttgart.de
 casino-1win-kz.ru
@@ -174,10 +175,10 @@ hlasprahy.cz
 hogartv.net
 hollandschap.nl
 homeboundhappiness.com
-homedesignfind.com
 homesnacks.com
 hondevilliers.fr
 horizonplayroyal.it
+hotelviumilan.com
 html-css-js.com
 html5readiness.com
 hughesandcoleman.com
@@ -188,7 +189,6 @@ ids-environnement.fr
 ijfifsa.ir
 iml.com.au
 incredibleindia.org
-indiansummeronline.com
 informajoven.org
 inklingmarkets.com
 innviertel.at
@@ -272,6 +272,7 @@ movistar.com
 mpoturbo.net
 msid.cz
 mtaw.app
+mubet.london
 munkajogilap.hu
 musicatradicional.eu
 mustr-au.com
@@ -300,7 +301,6 @@ nononsense-architecture.com
 norid.no = dot no
 novibeogradklub.rs
 nplindia.org
-npoc.info
 nsz2019.com
 nue.io
 nuno-da-camara-pereira.com
@@ -328,7 +328,6 @@ pappers.fr
 parkhotel-anapa.ru
 paullecomtemusic.com
 peakgamble.com
-pemenang77.net
 peptron.co.kr
 perfectplanetnow.nl
 petloverscentre.com
@@ -342,6 +341,7 @@ planetmark.com
 playpulse.io
 posteritati.com
 postproductionoffice.com
+potsofgoldcasino-uk.com
 powerseductionandwar.com
 pozycjonusz.pl
 pralin.xyz
@@ -388,6 +388,7 @@ sibelga.be
 sibyllegeiger.it
 similarworlds.com
 siteedit.ru
+skibiditoiletgame.co
 sleephealthjournal.org
 smartmegaagency.uk
 smmv.com
@@ -478,7 +479,6 @@ xysoftware.top
 yaletau.online
 yashwantite.in
 ycxpel.com
-ydi.cn
 yeet-casino-no.com
 yimfamilyoffice.com
 youngbo.com

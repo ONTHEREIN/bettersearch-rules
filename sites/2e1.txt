@@ -18,7 +18,6 @@ ac-dachau.de
 acmailer.jp
 adamgeczy.com
 adminkueda.ru
-aedpartner.nl
 aesdo.com
 affpilot.com
 afristay.com
@@ -40,7 +39,6 @@ asit.org
 aspensurgical.com
 autocerto.com
 automobileclubdefrance.fr
-aviator.edu
 avonhead.co.nz
 b2l.bz
 balakovo24.ru
@@ -75,7 +73,6 @@ casadrivinglicence.com
 cash2bitcoin.com
 casino-westace-fr.com
 casinoultra.ca
-casinozondercruknederland.nl
 cbexclusive.ro
 cgsa.cz
 cgsdc.in
@@ -237,7 +234,6 @@ kelkheim.de
 ketodietapp.com
 kfdz.kz
 kingdom-casinou.uk
-kingstondentalclinic.co.uk
 kirolpsikologia.eus
 kitsch.digital
 kjkj.com
@@ -426,6 +422,7 @@ telekom.si = telekom slovenije
 telemundohouston.com
 teletel.eu
 tenniscenter-ergolz.ch
+termoland.ru
 testrun.lk
 thearp.org
 thededicatedhouse.com

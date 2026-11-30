@@ -16,10 +16,12 @@ alienworlds.io
 allaryfilm.de
 allergan.com = actavis|agn|allergan|allergan plc|forest laboratories|warner chilcott|艾尔建
 alloweedy.com
+alucy888.com
 amazingchickenadventures.com
 ancescao-bologna.it
 anderssoegaard.github.io
 antimonynet.com
+apio.jp
 arquisp.org.br
 arsindependent.pl
 arthurgrid.ai
@@ -101,13 +103,14 @@ copyleaks.com
 cosmobetpartners.com
 covamanresa.cat
 cu.edu.lr
-currency.me.uk
 customfighters.com
 cys.org
 czechgranddesign.cz
 dallaschamber.org
 dalniilh.ru
 damotech.com
+datatron.com
+devices.live
 dolphinradar.com
 doublewindsorfilms.com
 dpspa.it
@@ -122,7 +125,6 @@ edtechfrance.fr
 edufire.com
 edwardcharlesfoundation.org
 edwinhaynes.com
-eezly.com
 egou.com
 ej.ru
 elmanretina.com
@@ -180,6 +182,7 @@ grandhotelparkers.it
 greenhousedevelopment.pl
 greenjackpotvault.it
 gruhl-koeln.de
+guardlocksmithgaragedoor.com
 gulisio.com
 halzephron-inn.co.uk
 handwerk-lhn.de
@@ -276,6 +279,7 @@ miltonindependent.com
 mno.hu
 monitor440scuola.it
 monor.hu
+mundopizza.fi
 mundytwp-mi.gov
 musicalprojekt86.de
 mycarmakesnoise.com
@@ -293,7 +297,6 @@ newgameural.ru
 nikan.org
 nimbelink.com
 notefirst.com
-novadoba.com.ua
 nrrfoundation.com
 nrrhospital.com
 nutrilow.com
@@ -312,7 +315,6 @@ patrick-riviere.com
 paul-young.org
 paulviaccoz.com
 pax8.com
-performancesportandfitness.co.uk
 periodicvideos.com
 philly-games.com
 phpdoc.de = phpdoc
@@ -323,6 +325,7 @@ playcorefactory.co.uk
 polarklubben.org
 poliforumleon.com.mx
 poloterradibari.it
+pozdravishka.ru
 ppoomm.va
 prehistodino.com
 primepokerpoint.nl
@@ -374,6 +377,7 @@ snaptechlabs.id
 sneaky-dees.com
 sokkia.co.jp
 south-atlantic-research.org
+southernedge.org.au
 southmoonunder.com
 spens.rs
 spielen-ohne-oasis.de
@@ -404,7 +408,6 @@ thehumansolution.com
 thewhitecrowfilm.co.uk
 threebestrated.in
 tobaccoasia.com
-tomoevalve.com
 torrelacarcel.es
 total-se.se
 toyobody.co.jp
@@ -412,6 +415,7 @@ trashfilmfest-kassel.de
 travelaway.me
 trippini.it
 tsvampfing.de
+ttcl.co.tz
 u-power.it
 u48ynj.cn
 ukeeconstruction.ca
@@ -433,7 +437,6 @@ vegastarscasino-australia.com
 vegetalcity.net
 venktcxt.cn
 vergeetbarbara.be
-victo-ngai.com
 villalivet.se
 villers-les-luxeuil.com
 vipview.ca

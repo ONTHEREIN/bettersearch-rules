@@ -12,6 +12,7 @@
 abbaye-lucerne.fr
 abeiai.com
 acercame.es
+acparqca.com
 adelaidetour.bike
 adosjob.ch
 afriso.pl
@@ -40,6 +41,7 @@ aussieskates.com
 aviatrixgame-mx.com
 avoncompany.com
 aylaturanart.com
+b0j3iqw.com
 bahaullah.org
 banjaluka.com
 bariloche.gov.ar
@@ -105,6 +107,7 @@ dj6.asia
 doks-schulte.de
 dondon.co.jp
 donjonderouen.com
+doughboysbakery.co.nz
 ducatiforum.co.uk
 dvdrumgame.com
 ebbapettersson.se
@@ -128,7 +131,6 @@ feliceto-filicetu.com
 fenderrhodes.com
 fengtang.com
 fiaticorti.it
-filmiwood.in
 finreglab.org
 firstconsultinggrp.com
 fischverband.de
@@ -220,6 +222,7 @@ kingdomofbhutan.com
 knihovna-hazlov.cz
 kram967.com
 krazzy4gangaur.com
+kuenstlerhaus.de
 kunsthochzwei.com
 kvateka.ru
 kvsvradio.com
@@ -254,7 +257,6 @@ mcalesternews.com
 meijo-u.ac.jp
 memoriestearooms.co.uk
 mendocinosheriff.org
-menla.org
 merk-echt.nl
 mesaba.com
 meteocentrum.cz
@@ -331,6 +333,7 @@ rembrandtinstituut.nl
 renewitour.com
 reynardgame.com
 rifugiosev.it
+riseupcoffee.com
 ritterim.com
 rmcplus.fr
 rmm.co.nz
@@ -344,7 +347,6 @@ sacredheartbasilicasyr.org
 safewise.com
 saint-guilhem-le-desert.com
 saitama-toyopet.co.jp
-say88.center
 schmalkalden.com
 schumann-zwickau.de
 scotiadirect.co.uk
@@ -372,6 +374,7 @@ solveigmm.com
 southpointehospital.org
 sovahhealth.com
 sovgavan-rayon.ru
+sp8bet.cfd
 spela-casino-utan-svensk-licens.org
 spinnboden.de
 sportinnovation.fr
@@ -402,6 +405,7 @@ theexeter.com.au
 theharvardvoice.com
 thetenthwatch.com
 thevancougar.com
+thevillagebarber-ickenham.co.uk
 thevoiceofholland.com
 thisdeveloperslife.com
 tianyuantuku.com
@@ -418,7 +422,6 @@ ugczany.cn
 uknibc.co.uk
 umn.edu = movielens|movielens.org|搜索引擎数据
 urbangoldtoday.uk
-us-ysense.com
 usa7markets.top
 valledelsol.com
 vectorfield.ca

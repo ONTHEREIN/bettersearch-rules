@@ -1,5 +1,4 @@
 11win.promo
-123-communique-de-presse.com
 24hoursoflemons.com
 69041458.com
 8ballpool3d.com
@@ -59,6 +58,7 @@ bodyfluids.org
 bombchickengame.com = bomb chicken|炸弹鸡
 bonpote.com
 bonuspalace.ca
+bookkeepersincapetown.co.za
 bosoxinjection.com
 boule-damont.fr
 bridgeforbillions.org
@@ -91,6 +91,7 @@ cineclubolot.cat
 cinemaexcentris.com
 cityofwhitesburg.com
 clxca.cn
+colaos.ai
 consip.it
 consuladoangolaenuruguay.com
 contactlenses.co.uk
@@ -98,7 +99,6 @@ cosmos.lt
 coudoux.fr
 cowichanmusicfestival.com
 croteam.com = football glory|serious engine|serious engine 1|serious sam|serious sam 2|serious sam 3: bfe|serious sam classic: the first encounter|serious sam ii|serious sam vr: the last hope|serious sam: the first encounter|serious sam: the second encounter|talos|the talos principle|塔洛斯法则|塔洛斯法則|塔洛斯的法則|塔罗斯的法则|特劳斯的原则|英雄萨姆|英雄萨姆2|英雄萨姆3|英雄萨姆3：bfe|重装武力2|重装武力3|重裝武力|重裝武力2|重裝武力3|重裝武力vr：最後希望
-crowe-peak.nl
 crvenajabuka.com
 cyhg.gov.tw
 d24am.com
@@ -175,9 +175,9 @@ funfam.net
 fuzhou-air.cn
 gaffatapesandy.co.uk
 gaiamuseum.dk
+gaigutv11.uk
 gailtredwell.com
 gartenheim.de
-gemwinvn.net
 georgeanddragonalrewas.co.uk
 ghibuoradea.ro
 giet.edu
@@ -189,7 +189,6 @@ go.theatre
 goldclubgroup.nl
 goldenluckcentral.nl
 goldenproject.uk
-gonnievastenburg.nl
 gopetition.com
 gram-news.com.ua
 grande-chaumiere.fr
@@ -317,7 +316,9 @@ moravskebranice.cz
 moridhalcollege.in
 moscowshorts.com
 mtlm.ru
+mubet.fans
 mutoh-hd.co.jp
+myant.ca
 mydarknetmarketsonline.com
 nachbarschaft-clouth.de
 namura.cc
@@ -374,7 +375,6 @@ primereport.us
 przegladpediatryczny.pl
 psyneuen-journal.com
 pumaautomoveis.com.br
-qq88.casino
 quinetime.co.uk
 rashwe.com
 ravgmo.cn
@@ -473,18 +473,21 @@ urbanaillinois.us
 vahabalizadeh.ir
 valor.digital
 vandadundee.org
+vboxx.eu
+veeds.com
 verinode.ai
 verlagdrkovac.de
 viata.nl
-vicclub.shop
 videolightbox.com
 villaverbeelding.be
 vipcorecentral.co.uk
+vitruve.fit
 voba-sbh.de
 voicebunny.com
 vr-obm.de
 vstart-casino.it
 vuxu.org
+wakasa-mihama.jp
 weallsew.com
 westtisburyfreepubliclibrary.org
 wiperandtrue.com
@@ -497,7 +500,6 @@ yf-group.cn
 ymyhmj.com
 youcan.com
 yunsuenpai.com
-yzbom.com
 z34hze.cn
 zapravki-s-benzinom.ru
 zenithroulette.com

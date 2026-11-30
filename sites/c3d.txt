@@ -1,6 +1,5 @@
 01bim.com
 0898window.com
-1828uk.com
 1pra1.info
 20bet-pl.net
 abrainc.org.br
@@ -16,6 +15,7 @@ albinism.org
 all-andorra.com
 alphasoftware.com
 amarcordfest.com
+amaterasu.fi
 americafutebolclube.com.br
 americanrights.org
 amerinursery-digital.com
@@ -30,6 +30,7 @@ atomic-brides.org
 augrenoise.com
 aze-41.fr
 bacalia.com
+bavarius-ptz.ru
 bcwolves.com
 beelen-tolbert.nl
 belgacom.be
@@ -51,6 +52,7 @@ bridge.no
 britvipmarket.uk
 britzone.uk
 brnensky-lunapark.cz
+bruceedwardsfoundation.org
 bwincasino-de.com
 ca61nones.xyz
 camer.be
@@ -120,7 +122,9 @@ etl.fi
 eugeneseowmusic.com
 fatallisto.com
 fb-handball.com
+fenixbooks.ru
 ferro-group.com
+festivaldeballons.ch
 ffessm.fr
 ffgym-regionsud.fr
 fghomeandclosets.com
@@ -151,6 +155,7 @@ gamingcypher.com
 gelesis.com
 genebaur.org
 geste.fr
+getcanari.io
 getitupamerica.com
 getwhy.io
 giftofideas.store
@@ -163,7 +168,6 @@ goldas.com
 golisimo1.eu
 gouldfarm.org
 grandboardzwolle.nl
-gravoc.com
 gregorio-project.github.io = gregorio
 gticlub.lv
 gxfdy.edu.cn
@@ -176,7 +180,6 @@ heyabby.com
 hippoleasing.co.uk
 hiro-tsuitokinenkan.go.jp
 hisaus.org
-hnmtny.com
 hoehenkirchen-siegertsbrunn.de
 hotel-angelika.com
 hotelesnerja.com
@@ -236,8 +239,6 @@ kingvalleyfootballcommunity.com.au
 klakerlof.org
 klaster-kadan.cz
 kncutanzania.com
-knifemerchant.com
-koning-casino.com
 kyca.info
 la21jeju.or.kr
 labollenevesubie.fr
@@ -350,6 +351,7 @@ peppermillchepstow.co.uk
 perryfilms.com
 photoethnography.com
 pipiads.com
+pixer.tv
 playtodayblog.co.uk
 polskacerekiew.pl
 porrentruy.ch
@@ -362,7 +364,6 @@ psalminfinity.com
 pure-fm.de
 qaasuitsup.gl
 rabenau.de
-radiometrix.com
 randa.jp
 rapidjackpotarena.nl
 rayduffey.com
@@ -420,7 +421,6 @@ southreview.uk
 spacecowsgame.com
 spingobase.us
 spinmayacasinos-nl.nl
-spinnaus.fi
 spinobonscasino.com
 sreekrishnacollege.org
 srk-aargau.ch
@@ -454,7 +454,7 @@ tftcentral.co.uk
 the-nvcasino-romania.com
 thecvc.ca
 thesunpaperzaus.com
-tickx.com
+ticketmaster.cy
 tidningen.nu
 timberlineventuresllc.com
 timetowine.ee
@@ -484,7 +484,6 @@ updatehubmedia.nl
 urbancasinolounge.com
 urwald.lu
 utisugo.hu
-uvegplafon.hu
 uvlist.net
 uxstudioteam.com
 vcreations.nl
